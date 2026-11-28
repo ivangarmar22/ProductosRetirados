@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-06-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e2*2007/46*0537*15"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 16 April and 30 April 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Año de modelo: 2021",
-   "fechasTexto": "The affected vehicles were manufactured between 16 April and 30 April 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 16 April and 30 April 2021.",
+   "envase": "Códigos de marco: MDZ122, MDZ142, MDZ341, MDZ342, MDZ343, MDZ361, MDZ362, MDZ363, MDZ442, MDZ443, MDZ462, MDZ463, MDZ542, MDZ543, MDZ562, MDZ563, MDZ822, MDZ842, MDZ862, MDZS22, MDZS42, MDZZ42, MDZZ62, MDZZ63, MPY121, MPY141, MPY161, MPY461, MPY541, MPY561, MPYA41, MPYA61, MPYS21, MPYS41, MPYZ41, MPYZ61."
   }
  ],
  "riesgo": {
@@ -62,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Bélgica",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01101/21",
-   "mm:toyota:e2-2007-46-0537-15"
+   "mm:toyota:e2-2007-46-0537-15",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-16-april-and-30-april-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c62e72605c5ab14b"
+  "enriquecido": true,
+  "hashContenido": "b3924005d0def7bc"
  },
  "slug": "turismos-toyota-safety-gate-10004171"
 }

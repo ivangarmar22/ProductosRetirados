@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,8 +27,7 @@
     "Fillikid"
    ],
    "modelos": [
-    "CC8727",
-    "CC87XX"
+    "CC8727 / CC87XX"
    ],
    "lotes": [
     {
@@ -37,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Listo para construir una carpa de juego, destinada a los bebés, que comprende varios accesorios y juguetes para su desarrollo psicométrico, con un espejo, un reloj de juguete, tres figuras de animales, un cojín, cinco anillos de fijación y varias bolas de plástico y un móvil colgante para bebés.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El set se vende en una caja de cartón."
   }
  ],
  "riesgo": {
@@ -67,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Austria",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -91,17 +93,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00980/21",
-   "mm:fillikid:cc8727",
-   "mm:fillikid:cc87xx",
+   "mm:fillikid:cc8727-cc87xx",
    "ml:fillikid:the-affected-units-were-sold-from-13-5-2020-to-2-6-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a994ed52fcce39bc"
+  "enriquecido": true,
+  "hashContenido": "62c949db9311af44"
  },
  "slug": "juega-a-la-tienda-fillikid-safety-gate-10003831"
 }

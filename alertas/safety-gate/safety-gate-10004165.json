@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-05-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Infiniti"
    ],
    "modelos": [
-    "e11*2007/46*2977*03",
-    "Type: H15"
+    "e11*2007/46*2977*03; Type: H15"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 January 2016 and 31 December 2017"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 1 January 2016 and 31 December 2017"
+   "fechasTexto": "The affected vehicles were manufactured between 1 January 2016 and 31 December 2017",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01099/21",
-   "mm:infiniti:e11-2007-46-2977-03",
-   "mm:infiniti:type-h15"
+   "mm:infiniti:e11-2007-46-2977-03-type-h15",
+   "ml:infiniti:the-affected-vehicles-were-manufactured-between-1-january-2016-and-31-december-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "360be25f848e1810"
+  "enriquecido": true,
+  "hashContenido": "e5c39504f884d288"
  },
  "slug": "turismos-infiniti-safety-gate-10004165"
 }

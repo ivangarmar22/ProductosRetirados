@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-06-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,17 @@
     "Renault"
    ],
    "modelos": [
-    "e2*2007/46*0016*42",
-    "e2*2007/46*0019*37",
-    "e2*2007/46*0019*38",
-    "e2*2007/46*0022*30",
-    "e2*2007/46*0047*37",
-    "e2*2007/46*0049*40"
+    "e2*2007/46*0016*42, e2*2007/46*0019*37, e2*2007/46*0019*38, e2*2007/46*0022*30, e2*2007/46*0047*37, e2*2007/46*0049*40"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Between 10 and 23 February 2021 and between 25 and 26 February 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Master III toda la versión TRTRAC (tracción), fabricada en la fábrica BATILLY.",
-   "fechasTexto": "Between 10 and 23 February 2021 and between 25 and 26 February 2021."
+   "fechasTexto": "Between 10 and 23 February 2021 and between 25 and 26 February 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01145/21",
-   "mm:renault:e2-2007-46-0016-42",
-   "mm:renault:e2-2007-46-0019-37",
-   "mm:renault:e2-2007-46-0019-38",
-   "mm:renault:e2-2007-46-0022-30",
-   "mm:renault:e2-2007-46-0047-37",
-   "mm:renault:e2-2007-46-0049-40"
+   "mm:renault:e2-2007-46-0016-42-e2-2007-46-0019-37-e2-2007-46-0019-38-e2-2007-46-0022-30-e2-2007-46-0047-37-e2-2007-46-0049-40",
+   "ml:renault:between-10-and-23-february-2021-and-between-25-and-26-february-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "273a504f8613ba18"
+  "enriquecido": true,
+  "hashContenido": "2e86f31b89d0114f"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-renault-safety-gate-10004221"
 }

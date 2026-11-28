@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-05"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,15 +27,15 @@
     "HMS"
    ],
    "modelos": [
-    "PDM3125",
-    "Power charger : HC-122002"
+    "PDM3125, Power charger : HC-122002"
    ],
    "lotes": [],
    "ean": [
     "5907695574234"
    ],
    "descripcion": "Pistola de masaje con un cargador de energía. Cargador de potencia Especificaciones eléctricas: entrada: 100-240VAC, 50/60 Hz de salida: 12VDC, 1A",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Se vende en una caja de cartón marrón."
   }
  ],
  "riesgo": {
@@ -65,7 +65,9 @@
   "ccaa": [],
   "paisNotificante": "Finlandia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -93,16 +95,15 @@
   "claves": [
    "ref:A12/00897/21",
    "ean:5907695574234",
-   "mm:hms:pdm3125",
-   "mm:hms:power-charger-hc-122002"
+   "mm:hms:pdm3125-power-charger-hc-122002"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c7ba888a94e876c8"
+  "enriquecido": true,
+  "hashContenido": "69a911bd6d1f7558"
  },
  "slug": "pistola-de-masaje-hms-safety-gate-10003955"
 }

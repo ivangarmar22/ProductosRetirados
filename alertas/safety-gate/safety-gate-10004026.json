@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e6*2007/46*0253*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 May and 22 November 2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Suzuki Jimny fabricó entre 09.05.2018 y 22.11.2018.",
-   "fechasTexto": "The affected vehicles were manufactured between 9 May and 22 November 2018"
+   "fechasTexto": "The affected vehicles were manufactured between 9 May and 22 November 2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "GR",
+   "HR",
+   "HU",
+   "LU",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00956/21",
-   "mm:suzuki:e6-2007-46-0253-00"
+   "mm:suzuki:e6-2007-46-0253-00",
+   "ml:suzuki:the-affected-vehicles-were-manufactured-between-9-may-and-22-november-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "52bed4c082b1cbd3"
+  "enriquecido": true,
+  "hashContenido": "d7c042b70667bb90"
  },
  "slug": "coche-de-pasajeros-suzuki-safety-gate-10004026"
 }

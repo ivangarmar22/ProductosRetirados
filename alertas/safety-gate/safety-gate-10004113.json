@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "DS"
    ],
    "modelos": [
-    "e2*2007/46*0601*08",
-    "e2*2007/46*0601*09"
+    "e2*2007/46*0601*08, e2*2007/46*0601*09"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 October and 12 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 9 October and 12 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 9 October and 12 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NO",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01031/21",
-   "mm:ds:e2-2007-46-0601-08",
-   "mm:ds:e2-2007-46-0601-09"
+   "mm:ds:e2-2007-46-0601-08-e2-2007-46-0601-09",
+   "ml:ds:the-affected-vehicles-were-manufactured-between-9-october-and-12-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ce00ce06761ea600"
+  "enriquecido": true,
+  "hashContenido": "6d89a1902588be5b"
  },
  "slug": "turismos-ds-safety-gate-10004113"
 }

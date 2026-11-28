@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,14 +28,18 @@
    ],
    "modelos": [
     "Model year 2021",
-    "Type approval number: e3*2007/46*0224*16-19",
-    "*23",
+    "Type approval number: e3*2007/46*0224*16-19, *23",
     "Type: M156"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured until the 09.04.2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured until the 09.04.2021."
+   "fechasTexto": "The affected vehicles were manufactured until the 09.04.2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +69,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "NO"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,16 +84,17 @@
   "claves": [
    "ref:A12/00972/21",
    "mm:maserati:model-year-2021",
-   "mm:maserati:type-approval-number-e3-2007-46-0224-16-19",
-   "mm:maserati:type-m156"
+   "mm:maserati:type-approval-number-e3-2007-46-0224-16-19-23",
+   "mm:maserati:type-m156",
+   "ml:maserati:the-affected-vehicles-were-manufactured-until-the-09-04-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d6d0e69a1e64453b"
+  "enriquecido": true,
+  "hashContenido": "d8754f334cc4943e"
  },
  "slug": "turismos-maserati-safety-gate-10003982"
 }

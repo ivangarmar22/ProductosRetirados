@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,18 @@
    "modelos": [
     "e1*168/2013*00066*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2018-2020 (Vitpilen)"
+    },
+    {
+     "numero": "2019-2020 (Svartpilen)"
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "2018-2020 (Vitpilen)2019-2020 (Svartpilen)"
+   "fechasTexto": "2018-2020 (Vitpilen)2019-2020 (Svartpilen)",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +70,20 @@
   "ccaa": [],
   "paisNotificante": "Austria",
   "paisOrigen": "Austria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "NO",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,15 +98,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01004/21",
-   "mm:husqvarna:e1-168-2013-00066-00"
+   "mm:husqvarna:e1-168-2013-00066-00",
+   "ml:husqvarna:2018-2020-vitpilen",
+   "ml:husqvarna:2019-2020-svartpilen"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6f8b45486ff664e1"
+  "enriquecido": true,
+  "hashContenido": "6edf85c345960241"
  },
  "slug": "motocicleta-husqvarna-safety-gate-10004057"
 }

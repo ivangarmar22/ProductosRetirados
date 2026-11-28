@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-01"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,14 +27,13 @@
     "HX"
    ],
    "modelos": [
-    "HX101 (on the product)",
-    "XH-101 (on the packaging)",
-    "XH-101C (on the label)"
+    "HX101 (on the product); XH-101 (on the packaging); XH-101C (on the label)"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Fuente de alimentación USB blanca y negra con dos puertos y cable de conexión.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón con ventana transparente."
   }
  ],
  "riesgo": {
@@ -103,17 +102,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00966/21",
-   "mm:hx:hx101-on-the-product",
-   "mm:hx:xh-101-on-the-packaging",
-   "mm:hx:xh-101c-on-the-label"
+   "mm:hx:hx101-on-the-product-xh-101-on-the-packaging-xh-101c-on-the-label"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a3736f722668446a"
+  "enriquecido": true,
+  "hashContenido": "37fe85f4562cd707"
  },
  "slug": "cargador-usb-hx-safety-gate-10003973"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Mercedes- Benz"
    ],
    "modelos": [
-    "Types: 204",
-    "204AMG",
-    "R1EC",
-    "e1*2001/116*0431*62",
-    "e1*2001/116*0464*20",
-    "*22",
-    "e1*2007/46*1666*20",
-    "*21"
+    "Types: 204, 204AMG,R1EC",
+    "e1*2001/116*0431*62, e1*2001/116*0464*20, *22, e1*2007/46*1666*20, *21"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 January and 22 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Cabriolet clase C (BR 205) y Cabriolet de clase E (BR 238).",
-   "fechasTexto": "The affected vehicles were manufactured between 29 January and 22 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 29 January and 22 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,20 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00888/21",
-   "mm:mercedes-benz:types-204",
-   "mm:mercedes-benz:204amg",
-   "mm:mercedes-benz:r1ec",
-   "mm:mercedes-benz:e1-2001-116-0431-62",
-   "mm:mercedes-benz:e1-2001-116-0464-20",
-   "mm:mercedes-benz:e1-2007-46-1666-20"
+   "mm:mercedes-benz:types-204-204amg-r1ec",
+   "mm:mercedes-benz:e1-2001-116-0431-62-e1-2001-116-0464-20-22-e1-2007-46-1666-20-21",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-29-january-and-22-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "99cde258dea7cf2b"
+  "enriquecido": true,
+  "hashContenido": "5d2f55376a2e3778"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003945"
 }

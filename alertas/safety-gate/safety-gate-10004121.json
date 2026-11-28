@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-10"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -33,7 +33,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Casco de motocicleta negro con inscripción blanca/gris ‘NOX’, tamaño XXL (63-64 cm). También existe en azul, gris, negro y naranja, y blanco. El producto también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +64,9 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -103,11 +106,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bf77dba7379510b1"
+  "enriquecido": true,
+  "hashContenido": "79c91e537079cf4a"
  },
  "slug": "casco-de-moto-nox-helmets-safety-gate-10004121"
 }

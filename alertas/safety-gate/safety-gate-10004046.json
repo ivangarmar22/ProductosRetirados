@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-13"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "CLATRONIC"
    ],
    "modelos": [
-    "Model: ST 3628",
-    "Art Nr: 263 735"
+    "Model: ST 3628, Art Nr: 263 735"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Parrilla de contacto cubierta de plástico negro para hacer sándwiches. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón colorida."
   }
  ],
  "riesgo": {
@@ -63,7 +63,10 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LT",
+   "LV"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -98,16 +101,15 @@
  "dedup": {
   "claves": [
    "ref:A11/00051/21",
-   "mm:clatronic:model-st-3628",
-   "mm:clatronic:art-nr-263-735"
+   "mm:clatronic:model-st-3628-art-nr-263-735"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "240d055c3407c7a5"
+  "enriquecido": true,
+  "hashContenido": "8afb514ae470ae83"
  },
  "slug": "fabricante-de-sandwiches-clatronic-safety-gate-10004046"
 }

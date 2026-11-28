@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: 451",
     "e1*2001/116*0413*44-45"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 June and 11 December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Smart EQ Fortwo, serie de modelos: BR 453.",
-   "fechasTexto": "The affected vehicles were manufactured between 26 June and 11 December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 26 June and 11 December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +82,16 @@
   "claves": [
    "ref:A12/01071/21",
    "mm:smart:type-451",
-   "mm:smart:e1-2001-116-0413-44-45"
+   "mm:smart:e1-2001-116-0413-44-45",
+   "ml:smart:the-affected-vehicles-were-manufactured-between-26-june-and-11-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b96228c86a7f9fcf"
+  "enriquecido": true,
+  "hashContenido": "023647e2d70d2f9d"
  },
  "slug": "turismos-smart-safety-gate-10004157"
 }

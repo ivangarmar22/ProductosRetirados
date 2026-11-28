@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-06-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Renault"
    ],
    "modelos": [
-    "Types: MF",
-    "VF",
-    "VG",
-    "e2*2007/46*0023*41",
-    "*42",
-    "e2*2007/46*0051*36",
-    "e2*2007/46*0053*40",
-    "*41"
+    "Types: MF, VF, VG",
+    "e2*2007/46*0023*41, *42; e2*2007/46*0051*36; e2*2007/46*0053*40, *41"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between May and July 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between May and July 2021."
+   "fechasTexto": "The affected vehicles were manufactured between May and July 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,18 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01158/21",
-   "mm:renault:types-mf",
-   "mm:renault:e2-2007-46-0023-41",
-   "mm:renault:e2-2007-46-0051-36",
-   "mm:renault:e2-2007-46-0053-40"
+   "mm:renault:types-mf-vf-vg",
+   "mm:renault:e2-2007-46-0023-41-42-e2-2007-46-0051-36-e2-2007-46-0053-40-41",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-may-and-july-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "70182ffc9e219294"
+  "enriquecido": true,
+  "hashContenido": "9d652fcdb4962f1c"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-renault-safety-gate-10004235"
 }

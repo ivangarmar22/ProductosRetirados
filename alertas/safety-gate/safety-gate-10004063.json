@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Opel"
    ],
    "modelos": [
-    "e2*2007/46*0639*12",
-    "Type: U"
+    "e2*2007/46*0639*12; Type: U"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 and 24 February 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 11 and 24 February 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 11 and 24 February 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,16 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01011/21",
-   "mm:opel:e2-2007-46-0639-12",
-   "mm:opel:type-u"
+   "mm:opel:e2-2007-46-0639-12-type-u",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-11-and-24-february-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "52ab40ed16aa1fe8"
+  "enriquecido": true,
+  "hashContenido": "b2ab20e46b063837"
  },
  "slug": "turismos-opel-safety-gate-10004063"
 }

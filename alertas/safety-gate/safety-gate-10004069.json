@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-03"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -35,7 +35,8 @@
     "5901779361260"
    ],
    "descripcion": "El juego de juguetes incluye elementos plásticos de diferentes colores con imanes incorporados en sus extremos, y bolsas con dos bolas de metal de diferentes tamaños que no son imanes. El producto también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Los componentes del juego de juguetes se embalan en una caja de cartón impresa en color."
   }
  ],
  "riesgo": {
@@ -65,7 +66,10 @@
   "ccaa": [],
   "paisNotificante": "Letonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LT",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,11 +94,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f67162d4850b87d6"
+  "enriquecido": true,
+  "hashContenido": "d298296b7159f61e"
  },
  "slug": "juego-de-juguetes-magneticos-de-construccion-witka-safety-gate-10004069"
 }

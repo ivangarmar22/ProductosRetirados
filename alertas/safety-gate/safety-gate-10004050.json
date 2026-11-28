@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-19"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -27,20 +27,24 @@
     "Anarchist"
    ],
    "modelos": [
-    "Flavour: Mango",
-    "Watermelon",
-    "Grapefruit",
-    "Cinnamon or Fruity Cereal",
+    "Flavour: Mango, Watermelon, Grapefruit, Cinnamon or Fruity Cereal",
     "Nicotine content: 20 mg/ml"
    ],
    "lotes": [
     {
-     "numero": "Cinnamon: N200803Grapefruit: N200804Mango: N200805"
+     "numero": "Cinnamon: N200803"
+    },
+    {
+     "numero": "Grapefruit: N200804"
+    },
+    {
+     "numero": "Mango: N200805"
     }
    ],
    "ean": [],
    "descripcion": "Rellene el recipiente con 10 ml de líquido para cigarrillos electrónicos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envasa en una botella de plástico con una tapa de tornillo negro y un etiquetado que coincide con el sabor específico y también se vende en línea."
   }
  ],
  "riesgo": {
@@ -93,20 +97,19 @@
  "dedup": {
   "claves": [
    "ref:A12/01090/21",
-   "mm:anarchist:flavour-mango",
-   "mm:anarchist:watermelon",
-   "mm:anarchist:grapefruit",
-   "mm:anarchist:cinnamon-or-fruity-cereal",
+   "mm:anarchist:flavour-mango-watermelon-grapefruit-cinnamon-or-fruity-cereal",
    "mm:anarchist:nicotine-content-20-mg-ml",
-   "ml:anarchist:cinnamon-n200803grapefruit-n200804mango-n200805"
+   "ml:anarchist:cinnamon-n200803",
+   "ml:anarchist:grapefruit-n200804",
+   "ml:anarchist:mango-n200805"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "234a16535c459fea"
+  "enriquecido": true,
+  "hashContenido": "7470bc37fb0d6f80"
  },
  "slug": "liquido-para-cigarrillos-electronicos-anarchist-safety-gate-10004050"
 }

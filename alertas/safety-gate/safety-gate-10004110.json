@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-18"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,19 @@
    ],
    "lotes": [
     {
-     "numero": "P-6011 (M)P-6013 (XXL)P-6070 (S)"
+     "numero": "P-6011 (M)"
+    },
+    {
+     "numero": "P-6013 (XXL)"
+    },
+    {
+     "numero": "P-6070 (S)"
     }
    ],
    "ean": [],
    "descripcion": "Casco completo de moto con visera. El producto también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón marrón."
   }
  ],
  "riesgo": {
@@ -70,7 +77,9 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -110,15 +119,17 @@
   "claves": [
    "ref:A12/01026/21",
    "mm:biltwell:1002-201",
-   "ml:biltwell:p-6011-m-p-6013-xxl-p-6070-s"
+   "ml:biltwell:p-6011-m",
+   "ml:biltwell:p-6013-xxl",
+   "ml:biltwell:p-6070-s"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1e2b5a33b24744a6"
+  "enriquecido": true,
+  "hashContenido": "29d26d0d3fd16269"
  },
  "slug": "casco-de-moto-biltwell-safety-gate-10004110"
 }

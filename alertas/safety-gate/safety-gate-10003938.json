@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-13"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,20 +27,17 @@
     "Volvo"
    ],
    "modelos": [
-    "Type: 224",
-    "225",
-    "227",
-    "234",
-    "235",
-    "236",
-    "238",
-    "246",
-    "256"
+    "Type: 224, 225, 227, 234, 235, 236, 238, 246, 256."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in 2019 and 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Tipo (Chasis): 224 (0000146-0056564), 225 (0002219-0372524), 227 (0000461-0041330), 234 (0063113-0083763), 235 (0097111-0134603), 236 (0078477-0110020), 238 (0102246-0167533), 246 (0279852-0541849), 256 (0463538-0585584).",
-   "fechasTexto": "The affected vehicles were manufactured in 2019 and 2020."
+   "fechasTexto": "The affected vehicles were manufactured in 2019 and 2020.",
+   "envase": "Vehículos S60, V60, V60CC, S90, V90, V90CC, S90L, XC60 y XC90 equipados con el motor 08 (B4204T20), 10 (B4204T23), 25 (B4204T26), A2 (B4204T27), A3 (B4204T29), AK (B4204T31), AL (B4204T44), AM (B4204T50), BA (B1APHEV), BF (B1CPHEV), BG (B1DPHEV), BM (B1EPHEV) y BR (B1FPHEV)."
   }
  ],
  "riesgo": {
@@ -70,7 +67,23 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,23 +93,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00894/21",
-   "mm:volvo:type-224",
-   "mm:volvo:225",
-   "mm:volvo:227",
-   "mm:volvo:234",
-   "mm:volvo:235",
-   "mm:volvo:236",
-   "mm:volvo:238",
-   "mm:volvo:246",
-   "mm:volvo:256"
+   "mm:volvo:type-224-225-227-234-235-236-238-246-256",
+   "ml:volvo:the-affected-vehicles-were-manufactured-in-2019-and-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "acc5427f0dc28f3f"
+  "enriquecido": true,
+  "hashContenido": "829b0444149c53e6"
  },
  "slug": "turismos-volvo-safety-gate-10003938"
 }

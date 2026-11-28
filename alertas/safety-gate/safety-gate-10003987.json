@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-28"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,17 +29,18 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "2005F 08.20"
+     "numero": "2005"
     },
     {
-     "numero": "E 08.22"
+     "numero": "F 08.20, E 08.22"
     }
    ],
    "ean": [
     "6181100321500"
    ],
    "descripcion": "Crema para aclarar la piel",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico verde con un embalaje exterior de cartón verde y dorado."
   }
  ],
  "riesgo": {
@@ -113,16 +114,16 @@
   "claves": [
    "ref:A12/01151/21",
    "ean:6181100321500",
-   "ml:gold-skin:2005f-08-20",
-   "ml:gold-skin:e-08-22"
+   "ml:gold-skin:2005",
+   "ml:gold-skin:f-08-20-e-08-22"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e2d6373d99aed6bf"
+  "enriquecido": true,
+  "hashContenido": "7e947b3c4b0e0ec7"
  },
  "slug": "crema-para-aclarar-la-piel-gold-skin-safety-gate-10003987"
 }

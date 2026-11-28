@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,28 +27,30 @@
     "Mitsubishi"
    ],
    "modelos": [
-    "e1*2001/116*0406*29",
-    "e1*2001/116*0406*31",
-    "e1*2001/116*0406*32",
-    "e1*2001/116*0406*33",
-    "e1*2007/46*0368*15",
-    "e1*2007/46*0368*19",
-    "e1*2007/46*0368*21",
-    "e1*2007/46*0368*22",
-    "e1*2007/46*1769*00",
-    "e1*2007/46*1769*01",
-    "e1*2007/46*1769*02",
-    "e1*2007/46*1769*04",
-    "e1*2007/46*1769*05",
-    "e1*2007/46*1769*06",
-    "e1*2007/46*1769*07",
-    "e1*2007/46*1769*11",
-    "e1*2007/46*1769*12"
+    "e1*2001/116*0406*29; e1*2001/116*0406*31; e1*2001/116*0406*32; e1*2001/116*0406*33; e1*2007/46*0368*15; e1*2007/46*0368*19; e1*2007/46*0368*21; e1*2007/46*0368*22; e1*2007/46*1769*00;",
+    "e1*2007/46*1769*01; e1*2007/46*1769*02; e1*2007/46*1769*04; e1*2007/46*1769*05; e1*2007/46*1769*06; e1*2007/46*1769*07; e1*2007/46*1769*11; e1*2007/46*1769*12"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "ASX: Model Year 2018-2020"
+    },
+    {
+     "numero": "Eclipse Cross PHEV: Model Year 2021,"
+    },
+    {
+     "numero": "Eclipse Cross: Model Year 2018-2021"
+    },
+    {
+     "numero": "Outlander PHEV: Model Year 2020"
+    },
+    {
+     "numero": "Outlander: Model Year 2017-2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Códigos de modelo: ASX (GA0W), Eclipse Cross (GK0W), Eclipse Cross PHEV (GL3W), Outlander (GF0W), Outlander PHEV (GG0W)",
-   "fechasTexto": "ASX: Model Year 2018-2020Eclipse Cross PHEV: Model Year 2021,Eclipse Cross: Model Year 2018-2021Outlander PHEV: Model Year 2020Outlander: Model Year 2017-2020"
+   "fechasTexto": "ASX: Model Year 2018-2020Eclipse Cross PHEV: Model Year 2021,Eclipse Cross: Model Year 2018-2021Outlander PHEV: Model Year 2020Outlander: Model Year 2017-2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,7 +81,22 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,31 +106,21 @@
  "dedup": {
   "claves": [
    "ref:A12/00923/21",
-   "mm:mitsubishi:e1-2001-116-0406-29",
-   "mm:mitsubishi:e1-2001-116-0406-31",
-   "mm:mitsubishi:e1-2001-116-0406-32",
-   "mm:mitsubishi:e1-2001-116-0406-33",
-   "mm:mitsubishi:e1-2007-46-0368-15",
-   "mm:mitsubishi:e1-2007-46-0368-19",
-   "mm:mitsubishi:e1-2007-46-0368-21",
-   "mm:mitsubishi:e1-2007-46-0368-22",
-   "mm:mitsubishi:e1-2007-46-1769-00",
-   "mm:mitsubishi:e1-2007-46-1769-01",
-   "mm:mitsubishi:e1-2007-46-1769-02",
-   "mm:mitsubishi:e1-2007-46-1769-04",
-   "mm:mitsubishi:e1-2007-46-1769-05",
-   "mm:mitsubishi:e1-2007-46-1769-06",
-   "mm:mitsubishi:e1-2007-46-1769-07",
-   "mm:mitsubishi:e1-2007-46-1769-11",
-   "mm:mitsubishi:e1-2007-46-1769-12"
+   "mm:mitsubishi:e1-2001-116-0406-29-e1-2001-116-0406-31-e1-2001-116-0406-32-e1-2001-116-0406-33-e1-2007-46-0368-15-e1-2007-46-0368-19-e1-2007-46-0368-21-e1-2007-46-0368-22-e1-2007-46-1769-00",
+   "mm:mitsubishi:e1-2007-46-1769-01-e1-2007-46-1769-02-e1-2007-46-1769-04-e1-2007-46-1769-05-e1-2007-46-1769-06-e1-2007-46-1769-07-e1-2007-46-1769-11-e1-2007-46-1769-12",
+   "ml:mitsubishi:asx-model-year-2018-2020",
+   "ml:mitsubishi:eclipse-cross-phev-model-year-2021",
+   "ml:mitsubishi:eclipse-cross-model-year-2018-2021",
+   "ml:mitsubishi:outlander-phev-model-year-2020",
+   "ml:mitsubishi:outlander-model-year-2017-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c0c3bf2c1d4957a0"
+  "enriquecido": true,
+  "hashContenido": "191ed2baef3bb454"
  },
  "slug": "coche-de-pasajeros-mitsubishi-safety-gate-10003971"
 }

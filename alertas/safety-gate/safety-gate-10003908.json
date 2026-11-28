@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-05-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,17 @@
     "Ford"
    ],
    "modelos": [
-    "e9*2007/46*3142*18",
-    "*19",
-    "e9*2007/46*0092*32",
-    "Types: JHH",
-    "JK8"
+    "e9*2007/46*3142*18, *19, e9*2007/46*0092*32, Types: JHH, JK8"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 5 February and 9 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 5 February and 9 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 5 February and 9 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "GR",
+   "HU",
+   "IE",
+   "IS",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,18 +93,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00885/21",
-   "mm:ford:e9-2007-46-3142-18",
-   "mm:ford:e9-2007-46-0092-32",
-   "mm:ford:types-jhh",
-   "mm:ford:jk8"
+   "mm:ford:e9-2007-46-3142-18-19-e9-2007-46-0092-32-types-jhh-jk8",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-5-february-and-9-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a93e2c6ac3d22697"
+  "enriquecido": true,
+  "hashContenido": "1a13478fea08dce9"
  },
  "slug": "turismos-ford-safety-gate-10003908"
 }

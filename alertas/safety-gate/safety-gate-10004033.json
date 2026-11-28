@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "VW"
    ],
    "modelos": [
-    "e1*2001/116*0450*55",
-    "*56",
-    "Type: 5N"
+    "e1*2001/116*0450*55, *56, Type: 5N"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 13 January and 11 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo híbrido.",
-   "fechasTexto": "The affected vehicles were manufactured between 13 January and 11 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 13 January and 11 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "NO",
+   "PL",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,16 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00971/21",
-   "mm:vw:e1-2001-116-0450-55",
-   "mm:vw:type-5n"
+   "mm:vw:e1-2001-116-0450-55-56-type-5n",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-13-january-and-11-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c132b13f14413543"
+  "enriquecido": true,
+  "hashContenido": "23c271a57ae17a2d"
  },
  "slug": "turismos-vw-safety-gate-10004033"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-01"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "202101AProduction date: 20210120"
+     "numero": "202101A"
+    },
+    {
+     "numero": "Production date: 20210120"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de filtración respiratoria protectora negra de la mitad de la cara. El producto también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en bolsas de plástico púrpura que contienen 1 artículo, con referencia a la norma EN 149 y las alegaciones de FFP2; el producto lleva el marcado CE."
   }
  ],
  "riesgo": {
@@ -86,15 +90,16 @@
   "claves": [
    "ref:A12/00964/21",
    "mm:ywsh:sh-zk12",
-   "ml:ywsh:202101aproduction-date-20210120"
+   "ml:ywsh:202101a",
+   "ml:ywsh:production-date-20210120"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "184776eef180f943"
+  "enriquecido": true,
+  "hashContenido": "fba17a32d375c7b0"
  },
  "slug": "mascara-de-filtro-de-particulas-ywsh-safety-gate-10004042"
 }

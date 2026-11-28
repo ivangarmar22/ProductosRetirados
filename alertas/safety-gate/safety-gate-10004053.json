@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-31"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Dodge"
    ],
    "modelos": [
-    "Individual approval",
-    "Type: WD"
+    "Individual approval; Type: WD"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 March 2020 and 3 April 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 1 March 2020 and 3 April 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 1 March 2020 and 3 April 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01005/21",
-   "mm:dodge:individual-approval",
-   "mm:dodge:type-wd"
+   "mm:dodge:individual-approval-type-wd",
+   "ml:dodge:the-affected-vehicles-were-manufactured-between-1-march-2020-and-3-april-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "110ace52262c65a1"
+  "enriquecido": true,
+  "hashContenido": "f22815cc71a84759"
  },
  "slug": "turismos-dodge-safety-gate-10004053"
 }

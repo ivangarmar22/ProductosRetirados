@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-14"
  },
  "categoria": {
   "literal": "Guirnaldas luminosas",
@@ -27,13 +27,13 @@
     "Kik Textilien und Non-Food GmbH."
    ],
    "modelos": [
-    "1.Model: TX20L",
-    "2. Model: TX50L"
+    "1.Model: TX20L, 2. Model: TX50L"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Cadena de iluminación con lámparas en miniatura reemplazables y coloridas 20/50.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón."
   }
  ],
  "riesgo": {
@@ -94,16 +94,15 @@
  "dedup": {
   "claves": [
    "ref:A11/00045/21",
-   "mm:kik-textilien-und-non-food:1-model-tx20l",
-   "mm:kik-textilien-und-non-food:2-model-tx50l"
+   "mm:kik-textilien-und-non-food:1-model-tx20l-2-model-tx50l"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "961415ba20447432"
+  "enriquecido": true,
+  "hashContenido": "0b45d41970556dee"
  },
  "slug": "cadena-de-iluminacion-kik-textilien-und-non-food-gmbh-safety-gate-10003917"
 }

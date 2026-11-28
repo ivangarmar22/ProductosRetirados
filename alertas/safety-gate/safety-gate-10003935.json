@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2026-02-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,22 +27,18 @@
     "Audi"
    ],
    "modelos": [
-    "Types: 8E",
-    "8H",
-    "QB",
-    "4F",
-    "4F1",
-    "e1*2001/116*0151*",
-    "e1*2001/116*0177*",
-    "e1*2001/116*0243*",
-    "e1*2001/116*0254*",
-    "e1*2001/116*0276*",
-    "e13*2007/46*1080*"
+    "Types: 8E, 8H, QB, 4F, 4F1",
+    "e1*2001/116*0151*, e1*2001/116*0177*, e1*2001/116*0243*, e1*2001/116*0254*, e1*2001/116*0276*, e13*2007/46*1080*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 May 2003 and 29 September 2011."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 12 May 2003 and 29 September 2011."
+   "fechasTexto": "The affected vehicles were manufactured between 12 May 2003 and 29 September 2011.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,7 +69,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "GR",
+   "HU",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,22 +86,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00884/21",
-   "mm:audi:types-8e",
-   "mm:audi:4f1",
-   "mm:audi:e1-2001-116-0151",
-   "mm:audi:e1-2001-116-0177",
-   "mm:audi:e1-2001-116-0243",
-   "mm:audi:e1-2001-116-0254",
-   "mm:audi:e1-2001-116-0276",
-   "mm:audi:e13-2007-46-1080"
+   "mm:audi:types-8e-8h-qb-4f-4f1",
+   "mm:audi:e1-2001-116-0151-e1-2001-116-0177-e1-2001-116-0243-e1-2001-116-0254-e1-2001-116-0276-e13-2007-46-1080",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-12-may-2003-and-29-september-2011"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dc425f18fa391249"
+  "enriquecido": true,
+  "hashContenido": "dbfd283451c74560"
  },
  "slug": "turismos-audi-safety-gate-10003935"
 }

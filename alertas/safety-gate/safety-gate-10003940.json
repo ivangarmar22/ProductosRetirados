@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Types: KL3A4",
-    "FL3A4",
-    "KL3A5",
-    "FL3A5",
-    "e1*2007/46*1760*00",
-    "e1*2007/46*1761*00",
-    "e1*2007/46*1762*00",
-    "e1*2007/46*1763*00"
+    "Types: KL3A4, FL3A4, KL3A5, FL3A5",
+    "e1*2007/46*1760*00, e1*2007/46*1761*00, e1*2007/46*1762*00, e1*2007/46*1763*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 3 January 2018 and 21 February 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 3 January 2018 and 21 February 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 3 January 2018 and 21 February 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00886/21",
-   "mm:mercedes-benz:types-kl3a4",
-   "mm:mercedes-benz:fl3a4",
-   "mm:mercedes-benz:kl3a5",
-   "mm:mercedes-benz:fl3a5",
-   "mm:mercedes-benz:e1-2007-46-1760-00",
-   "mm:mercedes-benz:e1-2007-46-1761-00",
-   "mm:mercedes-benz:e1-2007-46-1762-00",
-   "mm:mercedes-benz:e1-2007-46-1763-00"
+   "mm:mercedes-benz:types-kl3a4-fl3a4-kl3a5-fl3a5",
+   "mm:mercedes-benz:e1-2007-46-1760-00-e1-2007-46-1761-00-e1-2007-46-1762-00-e1-2007-46-1763-00",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-3-january-2018-and-21-february-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "70c6920900974022"
+  "enriquecido": true,
+  "hashContenido": "7cac744e80933398"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10003940"
 }

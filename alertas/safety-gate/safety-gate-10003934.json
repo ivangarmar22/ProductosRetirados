@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-17"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "Batch 20130manufacturing date 2020-05"
+     "numero": "Batch 20130"
+    },
+    {
+     "numero": "manufacturing date 2020-05"
     }
    ],
    "ean": [],
    "descripcion": "Máscara protectora de filtración respiratoria de la mitad de la cara, era de material blanco uniforme y sin válvula. La máscara tenía correas azul claro que caben alrededor de la cabeza.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en cajas de cartón blanco/azul, con un total de 20 máscaras. Menciona el lote, la norma europea EN 149, y está marcado con «FFP2» y con CE 2797."
   }
  ],
  "riesgo": {
@@ -90,15 +94,16 @@
   "claves": [
    "ref:A12/00878/21",
    "mm:cleanair:10300",
-   "ml:cleanair:batch-20130manufacturing-date-2020-05"
+   "ml:cleanair:batch-20130",
+   "ml:cleanair:manufacturing-date-2020-05"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "718b89ad4866814c"
+  "enriquecido": true,
+  "hashContenido": "7680a587d81a34ee"
  },
  "slug": "mascara-de-filtro-de-particulas-cleanair-safety-gate-10003934"
 }

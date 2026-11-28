@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "CITROEN"
    ],
    "modelos": [
-    "e2*2007/46*0040*22",
-    "e2*2007/46*0040*23",
-    "e2*2007/46*0079*11"
+    "e2*2007/46*0040*22, e2*2007/46*0040*23, e2*2007/46*0079*11"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2 and 13 March 2015."
+    }
+   ],
    "ean": [],
    "descripcion": "Gama de VIN: VF7 NX5GZT FY514848 a VF7 NC5FS9 GY500080",
-   "fechasTexto": "The affected vehicles were manufactured between 2 and 13 March 2015."
+   "fechasTexto": "The affected vehicles were manufactured between 2 and 13 March 2015.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HU",
+   "PL",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +82,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00958/21",
-   "mm:citroen:e2-2007-46-0040-22",
-   "mm:citroen:e2-2007-46-0040-23",
-   "mm:citroen:e2-2007-46-0079-11"
+   "mm:citroen:e2-2007-46-0040-22-e2-2007-46-0040-23-e2-2007-46-0079-11",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-2-and-13-march-2015"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7d0a9822346ec82e"
+  "enriquecido": true,
+  "hashContenido": "0b86032d482e166d"
  },
  "slug": "turismos-citroen-safety-gate-10004008"
 }

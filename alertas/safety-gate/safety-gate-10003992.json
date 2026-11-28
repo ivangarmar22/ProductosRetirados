@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: R2S",
     "e1*2007/46*2115*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 15 and 23 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: BR 223.",
-   "fechasTexto": "The affected vehicles were manufactured between 15 and 23 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 15 and 23 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,15 +84,16 @@
   "claves": [
    "ref:A12/00936/21",
    "mm:mercedes-benz:type-r2s",
-   "mm:mercedes-benz:e1-2007-46-2115-02"
+   "mm:mercedes-benz:e1-2007-46-2115-02",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-15-and-23-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c774d25f2104e1a1"
+  "enriquecido": true,
+  "hashContenido": "0821a0a3e6ee426b"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10003992"
 }

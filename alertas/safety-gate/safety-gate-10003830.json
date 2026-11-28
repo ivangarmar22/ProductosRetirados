@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-19"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,21 +27,15 @@
     "Otterbox"
    ],
    "modelos": [
-    "OBFTC-0037-A: 78-52691",
-    "78-52692",
-    "78-52694",
-    "78-52558",
-    "OBFTC-0049-A: 78-80028",
-    "78-80030",
-    "OBTFC-0030-A: 78-52712",
-    "78-52713",
-    "78-52717",
-    "78-52718"
+    "OBFTC-0037-A: 78-52691, 78-52692, 78-52694, 78-52558",
+    "OBFTC-0049-A: 78-80028, 78-80030",
+    "OBTFC-0030-A: 78-52712, 78-52713, 78-52717, 78-52718,"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Cargador USB rápido para conectarse a la toma de corriente. El cargador tiene un solo puerto USB.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón blanco y también se vende en línea, en particular a través de Amazon."
   }
  ],
  "riesgo": {
@@ -94,24 +88,17 @@
  "dedup": {
   "claves": [
    "ref:A11/00058/21",
-   "mm:otterbox:obftc-0037-a-78-52691",
-   "mm:otterbox:78-52692",
-   "mm:otterbox:78-52694",
-   "mm:otterbox:78-52558",
-   "mm:otterbox:obftc-0049-a-78-80028",
-   "mm:otterbox:78-80030",
-   "mm:otterbox:obtfc-0030-a-78-52712",
-   "mm:otterbox:78-52713",
-   "mm:otterbox:78-52717",
-   "mm:otterbox:78-52718"
+   "mm:otterbox:obftc-0037-a-78-52691-78-52692-78-52694-78-52558",
+   "mm:otterbox:obftc-0049-a-78-80028-78-80030",
+   "mm:otterbox:obtfc-0030-a-78-52712-78-52713-78-52717-78-52718"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ff479cd52d71631d"
+  "enriquecido": true,
+  "hashContenido": "5626b25752c4a9d8"
  },
  "slug": "cargador-usb-otterbox-safety-gate-10003830"
 }

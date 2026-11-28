@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-13"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -32,12 +32,19 @@
    ],
    "lotes": [
     {
-     "numero": "252760017510000003005644300175100000030086772001751000000300"
+     "numero": "25276001751000000300"
+    },
+    {
+     "numero": "56443001751000000300"
+    },
+    {
+     "numero": "86772001751000000300"
     }
    ],
    "ean": [],
    "descripcion": "3 pares de pendientes de diamantes de imitación, en tres variantes de diseño diferentes",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Tarjeta de soporte de cartón rectangular blanco."
   }
  ],
  "riesgo": {
@@ -79,7 +86,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -105,15 +115,17 @@
    "ref:A12/00974/21",
    "mm:tedi:120",
    "mm:tedi:dnp-176",
-   "ml:tedi:252760017510000003005644300175100000030086772001751000000300"
+   "ml:tedi:25276001751000000300",
+   "ml:tedi:56443001751000000300",
+   "ml:tedi:86772001751000000300"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "80260c51964c6499"
+  "enriquecido": true,
+  "hashContenido": "f7b41660bd3b39fa"
  },
  "slug": "conjunto-de-pendientes-tedi-safety-gate-10004056"
 }

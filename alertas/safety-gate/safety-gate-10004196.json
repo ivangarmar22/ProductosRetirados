@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,28 +28,18 @@
    ],
    "modelos": [
     "e3*2007/46*0136*22-24",
-    "Models: IG190EL2CA",
-    "2B3C",
-    "BA3C",
-    "AB3C",
-    "AD3C",
-    "1A3C",
-    "MS34Y",
-    "AA3C",
-    "2Y3C",
-    "Type-approval numbers: e3*2007/46*0199*10-11",
-    "e3*2007/46*0133*14",
-    "e3*2007/46*0135*18-19",
-    "e3*2007/46*0137*16",
-    "e3*2007/46*0132*16",
-    "e3*2007/46*0143*21",
-    "e3*2007/46*0179*13-14",
-    "e3*2007/46*0104*19"
+    "Models: IG190EL2CA, 2B3C, BA3C, AB3C, AD3C, 1A3C, MS34Y, AA3C, 2Y3C",
+    "Type-approval numbers: e3*2007/46*0199*10-11, e3*2007/46*0133*14, e3*2007/46*0135*18-19, e3*2007/46*0137*16, e3*2007/46*0132*16, e3*2007/46*0143*21, e3*2007/46*0179*13-14, e3*2007/46*0104*19,"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "11.12.2020 to 29.4.2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "11.12.2020 to 29.4.2021"
+   "fechasTexto": "11.12.2020 to 29.4.2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,7 +69,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "HR",
+   "HU",
+   "IE",
+   "NO",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,31 +89,17 @@
   "claves": [
    "ref:A12/01098/21",
    "mm:iveco:e3-2007-46-0136-22-24",
-   "mm:iveco:models-ig190el2ca",
-   "mm:iveco:2b3c",
-   "mm:iveco:ba3c",
-   "mm:iveco:ab3c",
-   "mm:iveco:ad3c",
-   "mm:iveco:1a3c",
-   "mm:iveco:ms34y",
-   "mm:iveco:aa3c",
-   "mm:iveco:2y3c",
-   "mm:iveco:type-approval-numbers-e3-2007-46-0199-10-11",
-   "mm:iveco:e3-2007-46-0133-14",
-   "mm:iveco:e3-2007-46-0135-18-19",
-   "mm:iveco:e3-2007-46-0137-16",
-   "mm:iveco:e3-2007-46-0132-16",
-   "mm:iveco:e3-2007-46-0143-21",
-   "mm:iveco:e3-2007-46-0179-13-14",
-   "mm:iveco:e3-2007-46-0104-19"
+   "mm:iveco:models-ig190el2ca-2b3c-ba3c-ab3c-ad3c-1a3c-ms34y-aa3c-2y3c",
+   "mm:iveco:type-approval-numbers-e3-2007-46-0199-10-11-e3-2007-46-0133-14-e3-2007-46-0135-18-19-e3-2007-46-0137-16-e3-2007-46-0132-16-e3-2007-46-0143-21-e3-2007-46-0179-13-14-e3-2007-46-0104-19",
+   "ml:iveco:11-12-2020-to-29-4-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2168d285d24a6fe0"
+  "enriquecido": true,
+  "hashContenido": "5acd7f9d9fb05e13"
  },
  "slug": "camion-iveco-safety-gate-10004196"
 }

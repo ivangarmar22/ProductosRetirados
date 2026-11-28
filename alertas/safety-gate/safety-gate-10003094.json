@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-09"
  },
  "categoria": {
   "literal": "Productos de construcción",
@@ -24,7 +24,8 @@
   {
    "nombre": "KERUI",
    "marcas": [
-    "KERUI & FUERS, KERUI and FUERS"
+    "KERUI & FUERS",
+    "KERUI and FUERS"
    ],
    "modelos": [
     "433M/1527"
@@ -32,7 +33,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Detector de humo independiente inalámbrico. El producto se vendió en línea, en particular a través de AliExpress.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalaje de cartón azul con la palabra «detector» escrito en la parte superior."
   }
  ],
  "riesgo": {
@@ -88,15 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01039/21",
-   "mm:kerui-fuers-kerui-and-fuers:433m-1527"
+   "mm:kerui-fuers:433m-1527",
+   "mm:kerui-and-fuers:433m-1527"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "096b829d641f4cf2"
+  "enriquecido": true,
+  "hashContenido": "6a70854472e7f318"
  },
  "slug": "detector-de-humo-kerui-fuers-kerui-and-fuers-safety-gate-10003094"
 }

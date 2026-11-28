@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-14"
  },
  "categoria": {
   "literal": "Guirnaldas luminosas",
@@ -27,13 +27,13 @@
     "LEXlight"
    ],
    "modelos": [
-    "LK401",
-    "Model: LK401-55231B"
+    "LK401, Model: LK401-55231B"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Cadena de iluminación con 35 lámparas en miniatura blancas reemplazables y cálidas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón de colores."
   }
  ],
  "riesgo": {
@@ -94,16 +94,15 @@
  "dedup": {
   "claves": [
    "ref:A11/00046/21",
-   "mm:lexlight:lk401",
-   "mm:lexlight:model-lk401-55231b"
+   "mm:lexlight:lk401-model-lk401-55231b"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9eb9313cec40a34f"
+  "enriquecido": true,
+  "hashContenido": "74f99c9dc99f4da8"
  },
  "slug": "cadena-de-iluminacion-lexlight-safety-gate-10003915"
 }

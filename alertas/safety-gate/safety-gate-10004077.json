@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Types: 212",
-    "R1ES",
-    "R1EC",
-    "e1*2001/116*0501*44-46",
-    "e1*2007/46*1560*17-19",
-    "e1*2007/46*1666*14-17"
+    "Types: 212, R1ES, R1EC",
+    "e1*2001/116*0501*44-46, e1*2007/46*1560*17-19, e1*2007/46*1666*14-17"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 4 December 2019 and 7 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: BR 213",
-   "fechasTexto": "The affected vehicles were manufactured between 4 December 2019 and 7 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 4 December 2019 and 7 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +80,17 @@
  "dedup": {
   "claves": [
    "ref:INFO/00139/21",
-   "mm:mercedes-benz:types-212",
-   "mm:mercedes-benz:r1es",
-   "mm:mercedes-benz:r1ec",
-   "mm:mercedes-benz:e1-2001-116-0501-44-46",
-   "mm:mercedes-benz:e1-2007-46-1560-17-19",
-   "mm:mercedes-benz:e1-2007-46-1666-14-17"
+   "mm:mercedes-benz:types-212-r1es-r1ec",
+   "mm:mercedes-benz:e1-2001-116-0501-44-46-e1-2007-46-1560-17-19-e1-2007-46-1666-14-17",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-4-december-2019-and-7-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f430d88e59ffa7f2"
+  "enriquecido": true,
+  "hashContenido": "5d377e6f382fd3e7"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10004077"
 }

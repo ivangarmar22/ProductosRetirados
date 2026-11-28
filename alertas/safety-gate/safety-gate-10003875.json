@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Dodge"
    ],
    "modelos": [
-    "Individual approval",
-    "Type: DS"
+    "Individual approval, Type: DS"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 October 2020 and 7 April 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Camión de recogida",
-   "fechasTexto": "The affected vehicles were manufactured between 26 October 2020 and 7 April 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 26 October 2020 and 7 April 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,16 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00870/21",
-   "mm:dodge:individual-approval",
-   "mm:dodge:type-ds"
+   "mm:dodge:individual-approval-type-ds",
+   "ml:dodge:the-affected-vehicles-were-manufactured-between-26-october-2020-and-7-april-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e7b4e2f393133319"
+  "enriquecido": true,
+  "hashContenido": "947192a6ad0feb6c"
  },
  "slug": "camion-de-recogida-dodge-safety-gate-10003875"
 }

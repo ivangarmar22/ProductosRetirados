@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Porsche"
    ],
    "modelos": [
-    "Types: Y1A",
-    "971",
-    "e13*2007/46*0919*04",
-    "e13*2007/46*0971*15"
+    "Types: Y1A, 971",
+    "e13*2007/46*0919*04, e13*2007/46*0971*15"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 January 2018 and 11 May 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 29 January 2018 and 11 May 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 29 January 2018 and 11 May 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +89,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00887/21",
-   "mm:porsche:types-y1a",
-   "mm:porsche:971",
-   "mm:porsche:e13-2007-46-0919-04",
-   "mm:porsche:e13-2007-46-0971-15"
+   "mm:porsche:types-y1a-971",
+   "mm:porsche:e13-2007-46-0919-04-e13-2007-46-0971-15",
+   "ml:porsche:the-affected-vehicles-were-manufactured-between-29-january-2018-and-11-may-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bcb49437c996a47c"
+  "enriquecido": true,
+  "hashContenido": "fcf3da5d464b5c51"
  },
  "slug": "turismos-porsche-safety-gate-10003939"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,33 @@
     "Mitsubishi"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Colt: Model Year 1996-2000"
+    },
+    {
+     "numero": "L400 / Space Gear: Model Year 1998-1999"
+    },
+    {
+     "numero": "Lancer Station Wagon: Model Year 1997-2000"
+    },
+    {
+     "numero": "Lancer: Model Year 1996-2000"
+    },
+    {
+     "numero": "Pajero Pinin: Model Year 1998"
+    },
+    {
+     "numero": "Pajero: Model Year 1998-2000"
+    },
+    {
+     "numero": "Space Runner: Model Year 1999-2000"
+    }
+   ],
    "ean": [],
    "descripcion": "Modelos Mitsubishi: Lancer Station Wagon (CB0W, CD0W), Lancer (CJ0A), Colt (CK0A), Pajero Pinin (H66W), Space Runner (N60W, N73W), L400/Space Gear (PA0V, PA0W, PB0V, PC0W, PD0V, PD0W), Pajero (V20C, V20W, V40W, V55W)",
-   "fechasTexto": "Colt: Model Year 1996-2000L400 / Space Gear: Model Year 1998-1999Lancer Station Wagon: Model Year 1997-2000Lancer: Model Year 1996-2000Pajero Pinin: Model Year 1998Pajero: Model Year 1998-2000Space Runner: Model Year 1999-2000"
+   "fechasTexto": "Colt: Model Year 1996-2000L400 / Space Gear: Model Year 1998-1999Lancer Station Wagon: Model Year 1997-2000Lancer: Model Year 1996-2000Pajero Pinin: Model Year 1998Pajero: Model Year 1998-2000Space Runner: Model Year 1999-2000",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -61,7 +84,20 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -70,15 +106,22 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/00893/21"
+   "ref:A12/00893/21",
+   "ml:mitsubishi:colt-model-year-1996-2000",
+   "ml:mitsubishi:l400-space-gear-model-year-1998-1999",
+   "ml:mitsubishi:lancer-station-wagon-model-year-1997-2000",
+   "ml:mitsubishi:lancer-model-year-1996-2000",
+   "ml:mitsubishi:pajero-pinin-model-year-1998",
+   "ml:mitsubishi:pajero-model-year-1998-2000",
+   "ml:mitsubishi:space-runner-model-year-1999-2000"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f5342c16cfe96352"
+  "enriquecido": true,
+  "hashContenido": "b5e8ef9a1b508aa5"
  },
  "slug": "turismos-mitsubishi-safety-gate-10003959"
 }

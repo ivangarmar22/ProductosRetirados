@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,18 @@
     "Man"
    ],
    "modelos": [
-    "Type approval numbers: e4*2007/46*0229*41-42",
-    "e4*2007/46*0231*41-42",
-    "e4*2007/46*0232*41-42",
-    "e4*2007/46*0234*41",
-    "e4*2007/46*0235*40",
-    "Type: L.2007.460.001",
-    "L.2007.46.003",
-    "L.2007.46.004",
-    "L.2007.46.006",
-    "L.2007.46.007"
+    "Type approval numbers: e4*2007/46*0229*41-42, e4*2007/46*0231*41-42, e4*2007/46*0232*41-42, e4*2007/46*0234*41, e4*2007/46*0235*40",
+    "Type: L.2007.460.001, L.2007.46.003, L.2007.46.004, L.2007.46.006, L.2007.46.007"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From January 2021 to July 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "From January 2021 to July 2021"
+   "fechasTexto": "From January 2021 to July 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "GR",
+   "HR",
+   "PL",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,24 +84,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01114/21",
-   "mm:man:type-approval-numbers-e4-2007-46-0229-41-42",
-   "mm:man:e4-2007-46-0231-41-42",
-   "mm:man:e4-2007-46-0232-41-42",
-   "mm:man:e4-2007-46-0234-41",
-   "mm:man:e4-2007-46-0235-40",
-   "mm:man:type-l-2007-460-001",
-   "mm:man:l-2007-46-003",
-   "mm:man:l-2007-46-004",
-   "mm:man:l-2007-46-006",
-   "mm:man:l-2007-46-007"
+   "mm:man:type-approval-numbers-e4-2007-46-0229-41-42-e4-2007-46-0231-41-42-e4-2007-46-0232-41-42-e4-2007-46-0234-41-e4-2007-46-0235-40",
+   "mm:man:type-l-2007-460-001-l-2007-46-003-l-2007-46-004-l-2007-46-006-l-2007-46-007",
+   "ml:man:from-january-2021-to-july-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e24c5e9aa6a0f351"
+  "enriquecido": true,
+  "hashContenido": "79df96215fb512eb"
  },
  "slug": "camion-man-safety-gate-10004155"
 }

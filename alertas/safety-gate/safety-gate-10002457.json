@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Eurorepar"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From November 2018 to September 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Amortiguador de choques; números de lote de los elementos defectuosos: 1832, 1836,1840, 1904, 1909, 1911, 1913, 1916 y 1917.",
-   "fechasTexto": "From November 2018 to September 2019"
+   "fechasTexto": "From November 2018 to September 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,15 +74,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/00192/21"
+   "ref:A12/00192/21",
+   "ml:eurorepar:from-november-2018-to-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7e7bb77e707c903b"
+  "enriquecido": true,
+  "hashContenido": "dd4602faa1bffbc0"
  },
  "slug": "amortiguador-de-choques-eurorepar-safety-gate-10002457"
 }

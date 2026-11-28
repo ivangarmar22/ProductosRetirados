@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-19"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -27,23 +27,30 @@
     "Frumist"
    ],
    "modelos": [
-    "Flavours: Mango",
-    "Strawberry",
-    "Pineapple",
-    "Grape and Orange",
+    "Flavours: Mango, Strawberry, Pineapple, Grape and Orange",
     "Nicotine content: 20mg/ml"
    ],
    "lotes": [
     {
-     "numero": "Grape GR001"
+     "numero": "Grape GR001, GR002"
     },
     {
-     "numero": "GR002 Mango MG001Orange OR001Pineapple PN001Strawberry SW001"
+     "numero": "Mango MG001"
+    },
+    {
+     "numero": "Orange OR001"
+    },
+    {
+     "numero": "Pineapple PN001"
+    },
+    {
+     "numero": "Strawberry SW001"
     }
    ],
    "ean": [],
    "descripcion": "Cigarrillo electrónico desechable de un solo uso que contiene nicotina que contiene líquido.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envasa en una caja negra y un texto adicional en un color que coincide con el sabor y también se vende en línea."
   }
  ],
  "riesgo": {
@@ -100,21 +107,21 @@
  "dedup": {
   "claves": [
    "ref:A12/01092/21",
-   "mm:frumist:flavours-mango",
-   "mm:frumist:strawberry",
-   "mm:frumist:pineapple",
-   "mm:frumist:grape-and-orange",
+   "mm:frumist:flavours-mango-strawberry-pineapple-grape-and-orange",
    "mm:frumist:nicotine-content-20mg-ml",
-   "ml:frumist:grape-gr001",
-   "ml:frumist:gr002-mango-mg001orange-or001pineapple-pn001strawberry-sw001"
+   "ml:frumist:grape-gr001-gr002",
+   "ml:frumist:mango-mg001",
+   "ml:frumist:orange-or001",
+   "ml:frumist:pineapple-pn001",
+   "ml:frumist:strawberry-sw001"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9d9ca857b9733bd7"
+  "enriquecido": true,
+  "hashContenido": "3c83708c1f03d19f"
  },
  "slug": "cigarrillo-electronico-de-un-solo-uso-frumist-safety-gate-10004055"
 }

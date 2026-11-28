@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-20"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,17 @@
     "Opel"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0597*09",
-    "e2*2007/46*0597*11",
-    "e2*2007/46*0597*13",
-    "e2*2007/46*0597*14",
-    "e2*2007/46*0597*15",
-    "e2*2007/46*0597*16"
+    "Type-approval numbers: e2*2007/46*0597*09, e2*2007/46*0597*11, e2*2007/46*0597*13, e2*2007/46*0597*14, e2*2007/46*0597*15, e2*2007/46*0597*16"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "from 01/10/2019 to 16/03/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismo, vehículos con motor DV5R [D15DTH/EFC LQP]",
-   "fechasTexto": "from 01/10/2019 to 16/03/2020"
+   "fechasTexto": "from 01/10/2019 to 16/03/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "HR",
+   "LU",
+   "PT",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A11/00057/21",
-   "mm:opel:type-approval-numbers-e2-2007-46-0597-09",
-   "mm:opel:e2-2007-46-0597-11",
-   "mm:opel:e2-2007-46-0597-13",
-   "mm:opel:e2-2007-46-0597-14",
-   "mm:opel:e2-2007-46-0597-15",
-   "mm:opel:e2-2007-46-0597-16"
+   "mm:opel:type-approval-numbers-e2-2007-46-0597-09-e2-2007-46-0597-11-e2-2007-46-0597-13-e2-2007-46-0597-14-e2-2007-46-0597-15-e2-2007-46-0597-16",
+   "ml:opel:from-01-10-2019-to-16-03-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e509eff5eddb916f"
+  "enriquecido": true,
+  "hashContenido": "3a08c57700ca4daf"
  },
  "slug": "coche-de-pasajeros-opel-safety-gate-10004114"
 }

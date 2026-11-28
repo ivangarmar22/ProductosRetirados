@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-06-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,23 +27,25 @@
     "CITROEN"
    ],
    "modelos": [
-    "e2*2001/116*0371*25",
-    "*26",
-    "*28",
-    "*29",
-    "e2*2007/46*0040*21",
-    "*22",
-    "*24",
-    "*29",
-    "*30",
-    "e2*2007/46*0079*11",
-    "*16",
-    "*17"
+    "e2*2001/116*0371*25, *26, *28, *29",
+    "e2*2007/46*0040*21, *22 ,*24 , *29, *30",
+    "e2*2007/46*0079*11, *16, *17"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "C3 PICASSO (A58) from 06/09/2014 to 13/03/2017"
+    },
+    {
+     "numero": "C4 V2 - DS4 (B7) from 16/07/2014 to 08/03/2017"
+    },
+    {
+     "numero": "DS3 from 17/03/2016 to 15/03/2017"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "C3 PICASSO (A58) from 06/09/2014 to 13/03/2017C4 V2 - DS4 (B7) from 16/07/2014 to 08/03/2017DS3 from 17/03/2016 to 15/03/2017"
+   "fechasTexto": "C3 PICASSO (A58) from 06/09/2014 to 13/03/2017C4 V2 - DS4 (B7) from 16/07/2014 to 08/03/2017DS3 from 17/03/2016 to 15/03/2017",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,7 +76,21 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HR",
+   "IE",
+   "NO",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,17 +100,20 @@
  "dedup": {
   "claves": [
    "ref:A12/01042/21",
-   "mm:citroen:e2-2001-116-0371-25",
-   "mm:citroen:e2-2007-46-0040-21",
-   "mm:citroen:e2-2007-46-0079-11"
+   "mm:citroen:e2-2001-116-0371-25-26-28-29",
+   "mm:citroen:e2-2007-46-0040-21-22-24-29-30",
+   "mm:citroen:e2-2007-46-0079-11-16-17",
+   "ml:citroen:c3-picasso-a58-from-06-09-2014-to-13-03-2017",
+   "ml:citroen:c4-v2-ds4-b7-from-16-07-2014-to-08-03-2017",
+   "ml:citroen:ds3-from-17-03-2016-to-15-03-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ce5c1d2dfb6b1717"
+  "enriquecido": true,
+  "hashContenido": "424e250f945a1ebe"
  },
  "slug": "turismos-citroen-safety-gate-10004074"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: G3XE",
     "e1*2007/46*2130"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 July 2019 and 6 May 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 22 July 2019 and 6 May 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 22 July 2019 and 6 May 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "NO",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +92,16 @@
   "claves": [
    "ref:A12/00954/21",
    "mm:bmw:type-g3xe",
-   "mm:bmw:e1-2007-46-2130"
+   "mm:bmw:e1-2007-46-2130",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-22-july-2019-and-6-may-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3c262b2e6d515cd3"
+  "enriquecido": true,
+  "hashContenido": "8b830d180387786e"
  },
  "slug": "turismos-bmw-safety-gate-10003958"
 }

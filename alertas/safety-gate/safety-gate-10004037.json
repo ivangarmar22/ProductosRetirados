@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,17 @@
     "Opel"
    ],
    "modelos": [
-    "e1*2007/46*0472*14",
-    "e1*2007/46*0362*27",
-    "e1*2007/46*0471*25",
-    "Types: MU",
-    "MR",
-    "MS"
+    "e1*2007/46*0472*14, e1*2007/46*0362*27, e1*2007/46*0471*25; Types: MU, MR, MS"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 June and 22 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 22 June and 22 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 22 June and 22 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,18 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00968/21",
-   "mm:opel:e1-2007-46-0472-14",
-   "mm:opel:e1-2007-46-0362-27",
-   "mm:opel:e1-2007-46-0471-25",
-   "mm:opel:types-mu"
+   "mm:opel:e1-2007-46-0472-14-e1-2007-46-0362-27-e1-2007-46-0471-25-types-mu-mr-ms",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-22-june-and-22-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "00653ec2fe993691"
+  "enriquecido": true,
+  "hashContenido": "49fb6077d2e68ea1"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-opel-safety-gate-10004037"
 }

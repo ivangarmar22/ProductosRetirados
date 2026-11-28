@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e5*2007/46*1050*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Model year: 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Jaguar E-Pace, modelo año 2021.",
-   "fechasTexto": "Model year: 2021"
+   "fechasTexto": "Model year: 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00895/21",
-   "mm:jaguar:e5-2007-46-1050-02"
+   "mm:jaguar:e5-2007-46-1050-02",
+   "ml:jaguar:model-year-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7da267f986d7a7d0"
+  "enriquecido": true,
+  "hashContenido": "39168745cd8bdd9b"
  },
  "slug": "turismos-jaguar-safety-gate-10003956"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Types: 245 G",
-    "245 G AMG",
-    "e1*2001/116*0470*16-18",
-    "e1*2007/46*1207*05-06"
+    "Types: 245 G, 245 G AMG",
+    "e1*2001/116*0470*16-18, e1*2007/46*1207*05-06"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 30 November 2016 and 14 July 2017."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: CLA (BR 117), GLA (BR 156), Clase A (BR 176) y Clase B (BR 242, 246).",
-   "fechasTexto": "The affected vehicles were manufactured between 30 November 2016 and 14 July 2017."
+   "fechasTexto": "The affected vehicles were manufactured between 30 November 2016 and 14 July 2017.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,24 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,18 +100,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00857/21",
-   "mm:mercedes-benz:types-245-g",
-   "mm:mercedes-benz:245-g-amg",
-   "mm:mercedes-benz:e1-2001-116-0470-16-18",
-   "mm:mercedes-benz:e1-2007-46-1207-05-06"
+   "mm:mercedes-benz:types-245-g-245-g-amg",
+   "mm:mercedes-benz:e1-2001-116-0470-16-18-e1-2007-46-1207-05-06",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-30-november-2016-and-14-july-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c4b0fa24204f7a91"
+  "enriquecido": true,
+  "hashContenido": "dcf7e8894d9b4cbb"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10003879"
 }

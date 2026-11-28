@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-13"
  },
  "categoria": {
   "literal": "Maquinaria",
@@ -34,7 +34,8 @@
     "5706751043987"
    ],
    "descripcion": "Scooter eléctrico con cargador de batería con modelo HLT-118B-2520900E.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón colorida."
   }
  ],
  "riesgo": {
@@ -71,7 +72,11 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "LT",
+   "LV"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -107,11 +112,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c98c1c264170717e"
+  "enriquecido": true,
+  "hashContenido": "208f2b7028824775"
  },
  "slug": "scooter-electrico-denver-safety-gate-10003814"
 }

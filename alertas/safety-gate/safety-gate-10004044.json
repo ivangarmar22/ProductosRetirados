@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Sunlight"
    ],
    "modelos": [
-    "e1*2007/46*2125*01",
-    "Type: LVF2"
+    "e1*2007/46*2125*01; Type: LVF2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 July 2020 and 1 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Casa móvil/van de camping",
-   "fechasTexto": "The affected vehicles were manufactured between 1 July 2020 and 1 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 1 July 2020 and 1 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00969/21",
-   "mm:sunlight:e1-2007-46-2125-01",
-   "mm:sunlight:type-lvf2"
+   "mm:sunlight:e1-2007-46-2125-01-type-lvf2",
+   "ml:sunlight:the-affected-vehicles-were-manufactured-between-1-july-2020-and-1-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f1c23af876c57d83"
+  "enriquecido": true,
+  "hashContenido": "28e8aa384dce2a21"
  },
  "slug": "casa-movil-van-de-camping-sunlight-safety-gate-10004044"
 }

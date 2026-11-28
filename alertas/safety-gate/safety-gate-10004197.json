@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-29"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -44,7 +44,8 @@
     "5057566264358"
    ],
    "descripcion": "Producto de baño para crear espuma, vendido en forma de donut de un osito de peluche (150 g. cada uno). El producto también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Los productos están envueltos en película de plástico."
   }
  ],
  "riesgo": {
@@ -77,7 +78,10 @@
   "ccaa": [],
   "paisNotificante": "Eslovaquia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "CZ",
+   "LT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -127,11 +131,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bb8dcb414a7cc09a"
+  "enriquecido": true,
+  "hashContenido": "055f589f55d2d047"
  },
  "slug": "producto-de-bano-i-heart-revolution-safety-gate-10004197"
 }

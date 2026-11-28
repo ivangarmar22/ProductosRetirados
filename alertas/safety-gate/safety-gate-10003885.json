@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2001/116*0354*21 - *27",
-    "e1*2001/116*0424*15 - *17",
-    "e1*2007/46*0294*10 - *15",
-    "e1*2007/46*0296*10 - *15",
-    "e1*2007/46*0300*15 - *20",
-    "e1*2007/46*0301*17 - *22",
-    "e1*2007/46*0304*06 - *09",
-    "e1*2007/46*0305*11 - *14",
-    "e1*2007/46*0308*06 - *09",
-    "e1*2007/46*0312*12 - *15",
-    "e1*2007/46*1760*00 - *04",
-    "e1*2007/46*1761*00 - *04",
-    "e1*2007/46*1762*00 - *01",
-    "e1*2007/46*1763*00 - *04"
+    "e1*2001/116*0354*21 - *27, e1*2001/116*0424*15 - *17, e1*2007/46*0294*10 - *15, e1*2007/46*0296*10 - *15, e1*2007/46*0300*15 - *20, e1*2007/46*0301*17 - *22, e1*2007/46*0304*06 - *09,",
+    "e1*2007/46*0305*11 - *14, e1*2007/46*0308*06 - *09, e1*2007/46*0312*12 - *15, e1*2007/46*1760*00 - *04, e1*2007/46*1761*00 - *04, e1*2007/46*1762*00 - *01, e1*2007/46*1763*00 - *04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 May 2017 and 8 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 12 May 2017 and 8 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 12 May 2017 and 8 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "GR",
+   "IE",
+   "LU",
+   "PT",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,28 +87,17 @@
  "dedup": {
   "claves": [
    "ref:INFO/00129/21",
-   "mm:mercedes-benz:e1-2001-116-0354-21-27",
-   "mm:mercedes-benz:e1-2001-116-0424-15-17",
-   "mm:mercedes-benz:e1-2007-46-0294-10-15",
-   "mm:mercedes-benz:e1-2007-46-0296-10-15",
-   "mm:mercedes-benz:e1-2007-46-0300-15-20",
-   "mm:mercedes-benz:e1-2007-46-0301-17-22",
-   "mm:mercedes-benz:e1-2007-46-0304-06-09",
-   "mm:mercedes-benz:e1-2007-46-0305-11-14",
-   "mm:mercedes-benz:e1-2007-46-0308-06-09",
-   "mm:mercedes-benz:e1-2007-46-0312-12-15",
-   "mm:mercedes-benz:e1-2007-46-1760-00-04",
-   "mm:mercedes-benz:e1-2007-46-1761-00-04",
-   "mm:mercedes-benz:e1-2007-46-1762-00-01",
-   "mm:mercedes-benz:e1-2007-46-1763-00-04"
+   "mm:mercedes-benz:e1-2001-116-0354-21-27-e1-2001-116-0424-15-17-e1-2007-46-0294-10-15-e1-2007-46-0296-10-15-e1-2007-46-0300-15-20-e1-2007-46-0301-17-22-e1-2007-46-0304-06-09",
+   "mm:mercedes-benz:e1-2007-46-0305-11-14-e1-2007-46-0308-06-09-e1-2007-46-0312-12-15-e1-2007-46-1760-00-04-e1-2007-46-1761-00-04-e1-2007-46-1762-00-01-e1-2007-46-1763-00-04",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-12-may-2017-and-8-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "71b25ebcc424800f"
+  "enriquecido": true,
+  "hashContenido": "41d785e1e347bdb4"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10003885"
 }

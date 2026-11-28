@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e2*2007/46*0597*11"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 23 October and 6 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 23 October and 6 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 23 October and 6 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01030/21",
-   "mm:opel:e2-2007-46-0597-11"
+   "mm:opel:e2-2007-46-0597-11",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-23-october-and-6-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8b363f36db60b45e"
+  "enriquecido": true,
+  "hashContenido": "0c9baf078e6a2f80"
  },
  "slug": "turismos-opel-safety-gate-10004097"
 }

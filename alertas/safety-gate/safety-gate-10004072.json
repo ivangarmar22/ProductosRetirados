@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Valtra"
    ],
    "modelos": [
-    "Models: A104",
-    "A114",
-    "G105",
-    "G115",
-    "G125E",
-    "G135",
-    "Type-approval numbers: e17*167/2013*00003",
-    "e17*167/2013*00006"
+    "Models: A104, A114, G105, G115, G125E, G135",
+    "Type-approval numbers: e17*167/2013*00003, e17*167/2013*00006"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 3.7.2020 to 23.12.2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Tractor agrícola",
-   "fechasTexto": "From 3.7.2020 to 23.12.2020"
+   "fechasTexto": "From 3.7.2020 to 23.12.2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Finlandia",
   "paisOrigen": "Finlandia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01033/21",
-   "mm:valtra:models-a104",
-   "mm:valtra:a114",
-   "mm:valtra:g105",
-   "mm:valtra:g115",
-   "mm:valtra:g125e",
-   "mm:valtra:g135",
-   "mm:valtra:type-approval-numbers-e17-167-2013-00003",
-   "mm:valtra:e17-167-2013-00006"
+   "mm:valtra:models-a104-a114-g105-g115-g125e-g135",
+   "mm:valtra:type-approval-numbers-e17-167-2013-00003-e17-167-2013-00006",
+   "ml:valtra:from-3-7-2020-to-23-12-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "531407e956baceec"
+  "enriquecido": true,
+  "hashContenido": "2302bf6fcf6cbe9c"
  },
  "slug": "tractor-agricola-valtra-safety-gate-10004072"
 }

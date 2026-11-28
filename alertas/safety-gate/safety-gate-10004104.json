@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Hyundai"
    ],
    "modelos": [
-    "e4*2007/46*1157*",
-    "Type: AEB5E11E11CZ1 (28kW)",
-    "e4*2007/46*1259*",
-    "Types: OSF5E11E11B11 - OSF5E11E11D11 - OSF5E21E11B11 - OSF5E21E11D11"
+    "e4*2007/46*1157*; Type: AEB5E11E11CZ1 (28kW)",
+    "e4*2007/46*1259*, Types: OSF5E11E11B11 - OSF5E11E11D11 - OSF5E21E11B11 - OSF5E21E11D11"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "4 May 2018 – 2 March 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche eléctrico de pasajeros.",
-   "fechasTexto": "4 May 2018 – 2 March 2020"
+   "fechasTexto": "4 May 2018 – 2 March 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,17 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "HR",
+   "IE",
+   "NO",
+   "PL",
+   "PT",
+   "RO",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +88,17 @@
  "dedup": {
   "claves": [
    "ref:A11/00052/21",
-   "mm:hyundai:e4-2007-46-1157",
-   "mm:hyundai:type-aeb5e11e11cz1-28kw",
-   "mm:hyundai:e4-2007-46-1259",
-   "mm:hyundai:types-osf5e11e11b11-osf5e11e11d11-osf5e21e11b11-osf5e21e11d11"
+   "mm:hyundai:e4-2007-46-1157-type-aeb5e11e11cz1-28kw",
+   "mm:hyundai:e4-2007-46-1259-types-osf5e11e11b11-osf5e11e11d11-osf5e21e11b11-osf5e21e11d11",
+   "ml:hyundai:4-may-2018-2-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "75b50b7ce1f34e6c"
+  "enriquecido": true,
+  "hashContenido": "2b7fad4e1b28f1cd"
  },
  "slug": "turismos-hyundai-safety-gate-10004104"
 }

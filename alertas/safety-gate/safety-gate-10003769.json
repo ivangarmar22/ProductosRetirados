@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -32,10 +32,15 @@
     "e3*2007/46*0116*14 e3*2007/46*0117*14 e3*2007/46*0118*17",
     "e3*2007/46*0118*14 e3*2007/46*0122*14 e3*2007/46*0122*15 e3*2007/46*0117*13 e3*2007/46*0115*13 e3*2007/46*0152*13 e3*2007/46*0151*13 e3*2007/46*0151*12"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "19/04/2019 to 30/10/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo comercial ligero",
-   "fechasTexto": "19/04/2019 to 30/10/2019"
+   "fechasTexto": "19/04/2019 to 30/10/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "HR",
+   "HU",
+   "IE",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,15 +98,16 @@
    "mm:iveco:models-is35cc2aa-is35ci2aa-is35sc2aa-is35si2aa-is36sc2aa-is52cc2aa-is52ci2aa-is52ci2ba-is56ac2da-is56cc2ba-is70cc2ba-is70ci2ba",
    "mm:iveco:type-approval-numbers-e3-2007-46-0168-13-e3-2007-46-0115-12-e3-2007-46-0120-15-e3-2007-46-0120-14-e3-2007-46-0120-17-e3-2007-46-0119-15-e3-2007-46-0123-12-e3-2007-46-0119-17-e3-2007-46-0118-15",
    "mm:iveco:e3-2007-46-0116-14-e3-2007-46-0117-14-e3-2007-46-0118-17",
-   "mm:iveco:e3-2007-46-0118-14-e3-2007-46-0122-14-e3-2007-46-0122-15-e3-2007-46-0117-13-e3-2007-46-0115-13-e3-2007-46-0152-13-e3-2007-46-0151-13-e3-2007-46-0151-12"
+   "mm:iveco:e3-2007-46-0118-14-e3-2007-46-0122-14-e3-2007-46-0122-15-e3-2007-46-0117-13-e3-2007-46-0115-13-e3-2007-46-0152-13-e3-2007-46-0151-13-e3-2007-46-0151-12",
+   "ml:iveco:19-04-2019-to-30-10-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "49d8d3c5fedf0d16"
+  "enriquecido": true,
+  "hashContenido": "017a436dfb92e102"
  },
  "slug": "vehiculo-comercial-ligero-iveco-safety-gate-10003769"
 }

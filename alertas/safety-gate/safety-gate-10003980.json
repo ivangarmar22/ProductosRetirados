@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e2*2007/46*0497"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 March and 11 December 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 9 March and 11 December 2020"
+   "fechasTexto": "The affected vehicles were manufactured between 9 March and 11 December 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "IE",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A11/00047/21",
-   "mm:fiat-professionnal:e2-2007-46-0497"
+   "mm:fiat-professionnal:e2-2007-46-0497",
+   "ml:fiat-professionnal:the-affected-vehicles-were-manufactured-between-9-march-and-11-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "321b9aad141c524e"
+  "enriquecido": true,
+  "hashContenido": "5c6568c47832383b"
  },
  "slug": "vehiculo-comercial-ligero-fiat-professionnal-safety-gate-10003980"
 }

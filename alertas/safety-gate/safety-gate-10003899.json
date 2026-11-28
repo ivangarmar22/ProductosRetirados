@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,15 +28,17 @@
    ],
    "modelos": [
     "Type: SYN1E",
-    "e1*2007/46*1613*08",
-    "*11",
-    "*13",
-    "*15"
+    "e1*2007/46*1613*08, *11, *13, *15"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 16 October 2018 and 4 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 16 October 2018 and 4 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 16 October 2018 and 4 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,15 +81,16 @@
   "claves": [
    "ref:A12/00945/21",
    "mm:vw:type-syn1e",
-   "mm:vw:e1-2007-46-1613-08"
+   "mm:vw:e1-2007-46-1613-08-11-13-15",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-16-october-2018-and-4-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e36716987b335976"
+  "enriquecido": true,
+  "hashContenido": "1149853c6b7c20da"
  },
  "slug": "vehiculo-comercial-ligero-vw-safety-gate-10003899"
 }

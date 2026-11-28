@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "VW"
    ],
    "modelos": [
-    "e1*2007/46*2033",
-    "e1*2018/858*00004",
-    "Types: E1",
-    "E2"
+    "e1*2007/46*2033, e1*2018/858*00004; Types: E1, E2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 May 2020 and 22 January 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo eléctrico",
-   "fechasTexto": "The affected vehicles were manufactured between 1 May 2020 and 22 January 2021"
+   "fechasTexto": "The affected vehicles were manufactured between 1 May 2020 and 22 January 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "GR",
+   "IE",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +83,16 @@
  "dedup": {
   "claves": [
    "ref:INFO/00142/21",
-   "mm:vw:e1-2007-46-2033",
-   "mm:vw:e1-2018-858-00004",
-   "mm:vw:types-e1"
+   "mm:vw:e1-2007-46-2033-e1-2018-858-00004-types-e1-e2",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-1-may-2020-and-22-january-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c7b89d4cfefbe9b9"
+  "enriquecido": true,
+  "hashContenido": "89280ce29f0bc1b9"
  },
  "slug": "turismos-vw-safety-gate-10004180"
 }

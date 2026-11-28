@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-20"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,16 +27,15 @@
     "CEPTER"
    ],
    "modelos": [
-    "CCS1005",
-    "S1005 (package)",
-    "FT80510 (power supply unit)"
+    "CCS1005 / S1005 (package) / FT80510 (power supply unit)"
    ],
    "lotes": [],
    "ean": [
     "4894526049416"
    ],
    "descripcion": "Conmutador de red.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón impresa."
   }
  ],
  "riesgo": {
@@ -90,17 +89,15 @@
   "claves": [
    "ref:A12/01107/21",
    "ean:4894526049416",
-   "mm:cepter:ccs1005",
-   "mm:cepter:s1005-package",
-   "mm:cepter:ft80510-power-supply-unit"
+   "mm:cepter:ccs1005-s1005-package-ft80510-power-supply-unit"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "19606f63db9fb3a2"
+  "enriquecido": true,
+  "hashContenido": "b346cbb24c80f14c"
  },
  "slug": "conmutador-de-red-cepter-safety-gate-10004173"
 }

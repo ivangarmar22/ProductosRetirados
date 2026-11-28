@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e6*2007/46*0253*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From start of production to 2 December 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Suzuki Jimny fabricado desde el inicio de la producción hasta el 02.12.2020",
-   "fechasTexto": "From start of production to 2 December 2020"
+   "fechasTexto": "From start of production to 2 December 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,17 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "GR",
+   "HR",
+   "HU",
+   "IS",
+   "LU",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,15 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00955/21",
-   "mm:suzuki:e6-2007-46-0253-00"
+   "mm:suzuki:e6-2007-46-0253-00",
+   "ml:suzuki:from-start-of-production-to-2-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "255620918745244f"
+  "enriquecido": true,
+  "hashContenido": "9e849cc9f689dba8"
  },
  "slug": "turismos-suzuki-safety-gate-10004027"
 }

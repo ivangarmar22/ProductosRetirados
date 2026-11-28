@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-07-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2024-12-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: 4V",
     "e5*2007/46*1125"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 4 and 14 December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 4 and 14 December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 4 and 14 December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,15 +79,16 @@
   "claves": [
    "ref:A12/01116/21",
    "mm:bentley:type-4v",
-   "mm:bentley:e5-2007-46-1125"
+   "mm:bentley:e5-2007-46-1125",
+   "ml:bentley:the-affected-vehicles-were-manufactured-between-4-and-14-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8c067c0e7a87e9d8"
+  "enriquecido": true,
+  "hashContenido": "244b7f6b627f7ac8"
  },
  "slug": "turismos-bentley-safety-gate-10004188"
 }
