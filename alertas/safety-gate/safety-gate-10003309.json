@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2001/116*0450*",
     "Type: 5N"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 October and 2 December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vagón de pasajeros.",
-   "fechasTexto": "The affected vehicles were manufactured between 20 October and 2 December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 20 October and 2 December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,15 +79,16 @@
   "claves": [
    "ref:A12/00322/21",
    "mm:vw:type-approval-number-e1-2001-116-0450",
-   "mm:vw:type-5n"
+   "mm:vw:type-5n",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-20-october-and-2-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b30e66a32270d228"
+  "enriquecido": true,
+  "hashContenido": "f2ca4a89473fc8a8"
  },
  "slug": "turismos-vw-safety-gate-10003309"
 }

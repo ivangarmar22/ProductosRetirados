@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-01"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "A1378125ASIN: B075K5LR7R"
+     "numero": "A1378125"
+    },
+    {
+     "numero": "ASIN: B075K5LR7R"
     }
    ],
    "ean": [],
    "descripcion": "Pendientes con perlas artificiales. El producto también se vende en línea, en particular a través de Amazon.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "caja negra"
   }
  ],
  "riesgo": {
@@ -79,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00453/21",
-   "ml:touchstone:a1378125asin-b075k5lr7r"
+   "ml:touchstone:a1378125",
+   "ml:touchstone:asin-b075k5lr7r"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "476805572fb8a49d"
+  "enriquecido": true,
+  "hashContenido": "ad13e592eced707c"
  },
  "slug": "pendientes-touchstone-safety-gate-10003279"
 }

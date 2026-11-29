@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,33 +27,18 @@
     "Scania"
    ],
    "modelos": [
-    "Models: N323",
-    "N324",
-    "N333",
-    "N334",
-    "N322",
-    "N330",
-    "N331",
-    "N332",
-    "N340",
-    "N341",
-    "N351",
-    "Type-approval numbers: e4*2007/46*1128*",
-    "1129*",
-    "1130*",
-    "1131*",
-    "0032*",
-    "0038*",
-    "0039*",
-    "0040*",
-    "0045*",
-    "0046*",
-    "0605*"
+    "Models: N323, N324, N333, N334, N322, N330, N331, N332, N340, N341, N351",
+    "Type-approval numbers: e4*2007/46*1128*, 1129*, 1130*, 1131*, 0032*, 0038*, 0039*, 0040*, 0045*, 0046*, 0605*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2019 to 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "2019 to 2020"
+   "fechasTexto": "2019 to 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -85,7 +70,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,36 +91,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00437/21",
-   "mm:scania:models-n323",
-   "mm:scania:n324",
-   "mm:scania:n333",
-   "mm:scania:n334",
-   "mm:scania:n322",
-   "mm:scania:n330",
-   "mm:scania:n331",
-   "mm:scania:n332",
-   "mm:scania:n340",
-   "mm:scania:n341",
-   "mm:scania:n351",
-   "mm:scania:type-approval-numbers-e4-2007-46-1128",
-   "mm:scania:1129",
-   "mm:scania:1130",
-   "mm:scania:1131",
-   "mm:scania:0032",
-   "mm:scania:0038",
-   "mm:scania:0039",
-   "mm:scania:0040",
-   "mm:scania:0045",
-   "mm:scania:0046",
-   "mm:scania:0605"
+   "mm:scania:models-n323-n324-n333-n334-n322-n330-n331-n332-n340-n341-n351",
+   "mm:scania:type-approval-numbers-e4-2007-46-1128-1129-1130-1131-0032-0038-0039-0040-0045-0046-0605",
+   "ml:scania:2019-to-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "57bec8a676a8625c"
+  "enriquecido": true,
+  "hashContenido": "bbddd51987784828"
  },
  "slug": "camion-scania-safety-gate-10003438"
 }

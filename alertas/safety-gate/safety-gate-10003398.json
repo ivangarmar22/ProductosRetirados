@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between September 2011 and October 2012."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between September 2011 and October 2012."
+   "fechasTexto": "The affected vehicles were manufactured between September 2011 and October 2012.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -78,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00409/21",
-   "mm:fisker:individual-approval"
+   "mm:fisker:individual-approval",
+   "ml:fisker:the-affected-vehicles-were-manufactured-between-september-2011-and-october-2012"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0bfb0632922dd57b"
+  "enriquecido": true,
+  "hashContenido": "9af6aead27d9b069"
  },
  "slug": "turismos-fisker-safety-gate-10003398"
 }

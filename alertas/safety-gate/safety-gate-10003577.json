@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,29 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Types: G234M",
-    "7L",
-    "G8C",
-    "G3XE",
-    "F8CM",
-    "G5X",
-    "G6X",
-    "F56XM",
-    "G7X",
-    "e1*2018/858*00003",
-    "e1*2007/46*0276*",
-    "1906*",
-    "2130*",
-    "2019*",
-    "1918*",
-    "2020*",
-    "2066*",
-    "1952*"
+    "Types: G234M, 7L, G8C, G3XE, F8CM, G5X, G6X, F56XM, G7X",
+    "e1*2018/858*00003, e1*2007/46*0276*, 1906*, 2130*, 2019*, 1918*, 2020*, 2066*, 1952*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 14 December 2018 and 1 February 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 14 December 2018 and 1 February 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 14 December 2018 and 1 February 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,7 +68,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,31 +90,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00590/21",
-   "mm:bmw:types-g234m",
-   "mm:bmw:g8c",
-   "mm:bmw:g3xe",
-   "mm:bmw:f8cm",
-   "mm:bmw:g5x",
-   "mm:bmw:g6x",
-   "mm:bmw:f56xm",
-   "mm:bmw:g7x",
-   "mm:bmw:e1-2018-858-00003",
-   "mm:bmw:e1-2007-46-0276",
-   "mm:bmw:1906",
-   "mm:bmw:2130",
-   "mm:bmw:2019",
-   "mm:bmw:1918",
-   "mm:bmw:2020",
-   "mm:bmw:2066",
-   "mm:bmw:1952"
+   "mm:bmw:types-g234m-7l-g8c-g3xe-f8cm-g5x-g6x-f56xm-g7x",
+   "mm:bmw:e1-2018-858-00003-e1-2007-46-0276-1906-2130-2019-1918-2020-2066-1952",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-14-december-2018-and-1-february-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6fa48da8032163b8"
+  "enriquecido": true,
+  "hashContenido": "c215971820606fbc"
  },
  "slug": "turismos-bmw-safety-gate-10003577"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Honda"
    ],
    "modelos": [
-    "CRF1100A2/A4/D2/D4 - e4*168/2013*00115*00",
-    "CFR1100A/D - e4*168/2013*00118*00"
+    "CRF1100A2/A4/D2/D4 - e4*168/2013*00115*00; CFR1100A/D - e4*168/2013*00118*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 6 November and 19 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Código de modelo (Modelo): SD08 (CRF1100AL), SD09 (CRF1100D4L), SD10 (CRF1100AL, CRF1100ALL, CRF1100DL4L). Modelo (tipo): CRF1100AL (2ED), CRF1100D4L (2ED, ED), CRF1100AL (CM), — CRF1100ALL (2TH), CRF1100DL4L (2J, J, 2MA, 2TH).",
-   "fechasTexto": "The affected vehicles were manufactured between 6 November and 19 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 6 November and 19 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "PL",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00414/21",
-   "mm:honda:crf1100a2-a4-d2-d4-e4-168-2013-00115-00",
-   "mm:honda:cfr1100a-d-e4-168-2013-00118-00"
+   "mm:honda:crf1100a2-a4-d2-d4-e4-168-2013-00115-00-cfr1100a-d-e4-168-2013-00118-00",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-6-november-and-19-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0c95eb1320a3b68d"
+  "enriquecido": true,
+  "hashContenido": "0a95557ab0d456aa"
  },
  "slug": "motocicleta-honda-safety-gate-10003422"
 }

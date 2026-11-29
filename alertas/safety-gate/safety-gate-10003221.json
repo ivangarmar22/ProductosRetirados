@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-01"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "ASIN: B01N7V3TMRX000SWXC49"
+     "numero": "ASIN: B01N7V3TMR"
+    },
+    {
+     "numero": "X000SWXC49"
     }
    ],
    "ean": [],
    "descripcion": "Conjunto colgante de 100 piezas, de color plateado, para trabajos artesanales. El producto se vendió en línea, en particular a través de Amazon, con ASIN: B01N7V3TMR.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -83,15 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00466/21",
-   "ml:yosoo:asin-b01n7v3tmrx000swxc49"
+   "ml:yosoo:asin-b01n7v3tmr",
+   "ml:yosoo:x000swxc49"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "407bfa258063cec4"
+  "enriquecido": true,
+  "hashContenido": "abfed94d77be258f"
  },
  "slug": "kit-de-joyeria-yosoo-safety-gate-10003221"
 }

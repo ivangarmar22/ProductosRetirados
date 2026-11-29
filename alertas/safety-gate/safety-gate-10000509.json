@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e3*2007/46*0049*16*01",
     "Type: 250"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 31 October 2014 and 16 July 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos con accionamiento a la derecha.",
-   "fechasTexto": "The affected vehicles were manufactured between 31 October 2014 and 16 July 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 31 October 2014 and 16 July 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +84,16 @@
   "claves": [
    "ref:A12/00368/21",
    "mm:fiat:type-approval-number-e3-2007-46-0049-16-01",
-   "mm:fiat:type-250"
+   "mm:fiat:type-250",
+   "ml:fiat:the-affected-vehicles-were-manufactured-between-31-october-2014-and-16-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ff7e9fa8536da6f9"
+  "enriquecido": true,
+  "hashContenido": "de8ce28962367fcd"
  },
  "slug": "coche-de-pasajeros-fiat-safety-gate-10000509"
 }

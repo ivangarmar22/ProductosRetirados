@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*0314*",
-    "*0315*",
-    "*0316*",
-    "Types: 3L",
-    "3K",
-    "3C"
+    "Type-approval number: e1*2007/46*0314*, *0315*, *0316*",
+    "Types: 3L, 3K, 3C"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 July 2004 and 8 July 2011."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 20 July 2004 and 8 July 2011."
+   "fechasTexto": "The affected vehicles were manufactured between 20 July 2004 and 8 July 2011.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +70,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,18 +95,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00390/21",
-   "mm:bmw:type-approval-number-e1-2007-46-0314",
-   "mm:bmw:0315",
-   "mm:bmw:0316",
-   "mm:bmw:types-3l"
+   "mm:bmw:type-approval-number-e1-2007-46-0314-0315-0316",
+   "mm:bmw:types-3l-3k-3c",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-20-july-2004-and-8-july-2011"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e71f62b5879a125f"
+  "enriquecido": true,
+  "hashContenido": "4fd1784923292100"
  },
  "slug": "turismos-bmw-safety-gate-10003386"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-03"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "ASIN: B081V9563XX00142E5B1"
+     "numero": "ASIN: B081V9563X"
+    },
+    {
+     "numero": "X00142E5B1"
     }
    ],
    "ean": [],
    "descripcion": "Conjunto de regalo de collar de cinco piezas Yasui para fans de HP: Hermione’s time turner colgante/collar/bracelet joyero set para niños, niñas, mujeres (5 PC). El producto también se vendió en línea, en particular a través de Amazon.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00505/21",
-   "ml:yasui:asin-b081v9563xx00142e5b1"
+   "ml:yasui:asin-b081v9563x",
+   "ml:yasui:x00142e5b1"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d8d3960f6fc95110"
+  "enriquecido": true,
+  "hashContenido": "57ca1a93d8ab7362"
  },
  "slug": "collar-yasui-safety-gate-10003277"
 }

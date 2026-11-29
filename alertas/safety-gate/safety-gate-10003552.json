@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e4*168/2013*00126*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 December 2019 and 3 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Código de modelo: SC82 (CBR1000SPL/STL); Tipo de modelo: CBR1000SPL/STL (2ED, ED); Año de modelo: 2020.",
-   "fechasTexto": "The affected vehicles were manufactured between 9 December 2019 and 3 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 9 December 2019 and 3 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "LU",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00554/21",
-   "mm:honda:e4-168-2013-00126-00"
+   "mm:honda:e4-168-2013-00126-00",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-9-december-2019-and-3-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "86e8ea00d6fa3023"
+  "enriquecido": true,
+  "hashContenido": "498b5d8d955217a7"
  },
  "slug": "motocicleta-honda-safety-gate-10003552"
 }

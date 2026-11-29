@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Hyundai"
    ],
    "modelos": [
-    "e21*NKS*0055*00",
-    "e11*2007/46*2724*"
+    "e21*NKS*0055*00, e11*2007/46*2724*."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between February 2017 and August 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Año de modelo: 2020; VINS: TMAJ2813MLJ000000 ~ TMAJ2813MLJ997665, TMAJ2817ALJ000007 ~ TMAJ3817GLJ179856.",
-   "fechasTexto": "The affected vehicles were manufactured between February 2017 and August 2020."
+   "fechasTexto": "The affected vehicles were manufactured between February 2017 and August 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Chequia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "LU",
+   "MT",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00415/21",
-   "mm:hyundai:e21-nks-0055-00",
-   "mm:hyundai:e11-2007-46-2724"
+   "mm:hyundai:e21-nks-0055-00-e11-2007-46-2724",
+   "ml:hyundai:the-affected-vehicles-were-manufactured-between-february-2017-and-august-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5e73c7784eec9733"
+  "enriquecido": true,
+  "hashContenido": "52c4a9e6b4f55c06"
  },
  "slug": "turismos-hyundai-safety-gate-10003432"
 }

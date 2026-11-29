@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Ski-doo"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between July and December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Moto de nieve",
-   "fechasTexto": "The affected vehicles were manufactured between July and December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between July and December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -61,7 +66,12 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Finlandia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "LV",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,15 +89,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/00344/21"
+   "ref:A12/00344/21",
+   "ml:ski-doo:the-affected-vehicles-were-manufactured-between-july-and-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "339c8642cf7a104e"
+  "enriquecido": true,
+  "hashContenido": "16ebbfa907b41a87"
  },
  "slug": "moto-de-nieve-ski-doo-safety-gate-10003325"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-01"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "ASIN: B07N4HSNGGB07N4HSNGG"
+     "numero": "ASIN: B07N4HSNGG"
+    },
+    {
+     "numero": "B07N4HSNGG"
     }
    ],
    "ean": [],
    "descripcion": "Conjunto de joyas DIY consta de cadenas de pulsera, colgantes de plata y cuentas de colores. El producto también se vendió en línea, en particular a través de Amazon, con ASIN: B07N4HSNGG.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de metal de colores con cierre de cremallera"
   }
  ],
  "riesgo": {
@@ -87,15 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00464/21",
-   "ml:starriar:asin-b07n4hsnggb07n4hsngg"
+   "ml:starriar:asin-b07n4hsngg",
+   "ml:starriar:b07n4hsngg"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "56a591edfb7c142f"
+  "enriquecido": true,
+  "hashContenido": "040ca4c9ff57109d"
  },
  "slug": "kit-de-joyeria-starriar-safety-gate-10003225"
 }

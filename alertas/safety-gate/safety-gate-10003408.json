@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,23 +27,18 @@
     "Man"
    ],
    "modelos": [
-    "Type: B.2007.46.001",
-    "B.2007.46.010",
-    "B.2007.46.011",
-    "B.2007.46.012",
-    "B.2007.46.015",
-    "B.2007.46.016",
-    "e4*2007/46*0094*",
-    "-*0202*",
-    "-*0203*",
-    "-*0250*",
-    "-*0560*",
-    "-*0561*"
+    "Type: B.2007.46.001, B.2007.46.010, B.2007.46.011, B.2007.46.012, B.2007.46.015, B.2007.46.016",
+    "e4*2007/46*0094*, -*0202*, -*0203*, -*0250*, -*0560*, -*0561*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The vehicles have been produced between December 2018 and July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús/coach",
-   "fechasTexto": "The vehicles have been produced between December 2018 and July 2020."
+   "fechasTexto": "The vehicles have been produced between December 2018 and July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +70,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,26 +84,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00433/21",
-   "mm:man:type-b-2007-46-001",
-   "mm:man:b-2007-46-010",
-   "mm:man:b-2007-46-011",
-   "mm:man:b-2007-46-012",
-   "mm:man:b-2007-46-015",
-   "mm:man:b-2007-46-016",
-   "mm:man:e4-2007-46-0094",
-   "mm:man:0202",
-   "mm:man:0203",
-   "mm:man:0250",
-   "mm:man:0560",
-   "mm:man:0561"
+   "mm:man:type-b-2007-46-001-b-2007-46-010-b-2007-46-011-b-2007-46-012-b-2007-46-015-b-2007-46-016",
+   "mm:man:e4-2007-46-0094-0202-0203-0250-0560-0561",
+   "ml:man:the-vehicles-have-been-produced-between-december-2018-and-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ff8ddb5ee2e10c81"
+  "enriquecido": true,
+  "hashContenido": "f420ede5146028e9"
  },
  "slug": "autobuses-coches-man-safety-gate-10003408"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2026-02-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Volkswagen"
    ],
    "modelos": [
-    "e1*2001/116*0307*##",
-    "e1*2001/116*0510*##",
-    "Types: 3C",
-    "6R"
+    "e1*2001/116*0307*##, e1*2001/116*0510*##, Types: 3C, 6R"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in 2007."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con generadores de propulsante SDI de las plantas de producción de Takata Monclova 2 y Freiberg.",
-   "fechasTexto": "The affected vehicles were manufactured in 2007."
+   "fechasTexto": "The affected vehicles were manufactured in 2007.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +68,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "GR",
+   "MT",
+   "PT",
+   "RO"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,17 +85,16 @@
  "dedup": {
   "claves": [
    "ref:INFO/00087/21",
-   "mm:volkswagen:e1-2001-116-0307",
-   "mm:volkswagen:e1-2001-116-0510",
-   "mm:volkswagen:types-3c"
+   "mm:volkswagen:e1-2001-116-0307-e1-2001-116-0510-types-3c-6r",
+   "ml:volkswagen:the-affected-vehicles-were-manufactured-in-2007"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a63803638ca85e73"
+  "enriquecido": true,
+  "hashContenido": "76d3d4bd4b08fa19"
  },
  "slug": "turismos-volkswagen-safety-gate-10003474"
 }

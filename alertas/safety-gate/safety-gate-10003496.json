@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2024-04-19"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -36,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Máscara facial negra (3 capas) con elásticos negros anchos y logo blanco Under Armour, vendido con una bolsa de transporte negra. También disponible en gris. Diferentes tamaños disponibles: S/M, M/L, L/XL y XL/XXL. El producto también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Bolsa de plástico opaca negra"
   }
  ],
  "riesgo": {
@@ -74,7 +75,11 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Vietnam",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "GR",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -110,11 +115,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "80232ee95e5a0d86"
+  "enriquecido": true,
+  "hashContenido": "e54d6aec2f92e0ff"
  },
  "slug": "cubrimiento-facial-de-la-comunidad-under-armour-safety-gate-10003496"
 }

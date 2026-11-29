@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,29 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type approval numbers: e1*2007/46*0726",
-    "*0727",
-    "*0732",
-    "*0733",
-    "*0734",
-    "*0735",
-    "*0736",
-    "*1170",
-    "*1172",
-    "Type: 963-0-A",
-    "963-4-A",
-    "963-0-C",
-    "963-4-D",
-    "963-4-C",
-    "963-0-D",
-    "963-7-E",
-    "967PKX2",
-    "967SZX3"
+    "Type approval numbers: e1*2007/46*0726, *0727, *0732, *0733, *0734, *0735, *0736, *1170,*1172",
+    "Type: 963-0-A, 963-4-A, 963-0-C, 963-4-D, 963-4-C, 963-0-D, 963-7-E, 967PKX2, 967SZX3"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 01/10/2011 to 31/07/2012"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "From 01/10/2011 to 31/07/2012"
+   "fechasTexto": "From 01/10/2011 to 31/07/2012",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -80,7 +69,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FI",
+   "GR",
+   "IE",
+   "PL",
+   "PT",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,32 +88,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00534/21",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0726",
-   "mm:mercedes-benz:0727",
-   "mm:mercedes-benz:0732",
-   "mm:mercedes-benz:0733",
-   "mm:mercedes-benz:0734",
-   "mm:mercedes-benz:0735",
-   "mm:mercedes-benz:0736",
-   "mm:mercedes-benz:1170",
-   "mm:mercedes-benz:1172",
-   "mm:mercedes-benz:type-963-0-a",
-   "mm:mercedes-benz:963-4-a",
-   "mm:mercedes-benz:963-0-c",
-   "mm:mercedes-benz:963-4-d",
-   "mm:mercedes-benz:963-4-c",
-   "mm:mercedes-benz:963-0-d",
-   "mm:mercedes-benz:963-7-e",
-   "mm:mercedes-benz:967pkx2",
-   "mm:mercedes-benz:967szx3"
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0726-0727-0732-0733-0734-0735-0736-1170-1172",
+   "mm:mercedes-benz:type-963-0-a-963-4-a-963-0-c-963-4-d-963-4-c-963-0-d-963-7-e-967pkx2-967szx3",
+   "ml:mercedes-benz:from-01-10-2011-to-31-07-2012"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "78b13cbe1321e3ac"
+  "enriquecido": true,
+  "hashContenido": "a10e7aeb398d0712"
  },
  "slug": "camion-mercedes-benz-safety-gate-10003542"
 }

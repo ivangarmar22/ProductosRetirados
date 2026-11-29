@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-10-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,34 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type approval numbers: e1*2007/46*0726",
-    "*0727",
-    "*0732 - *0737",
-    "*1170 - *1172",
-    "*1174 - *1176",
-    "*1650",
-    "*1651",
-    "Type: 963-0-A",
-    "963-4-A",
-    "963-0-C",
-    "963-4-D",
-    "963-4-C",
-    "963-0-D",
-    "963-7-E",
-    "963-4-E",
-    "967PKX2",
-    "967PKX3",
-    "967SZX3",
-    "967KMU3",
-    "967FWU2",
-    "967FWU3",
-    "967PKX3-T",
-    "967PKX2-T"
+    "Type approval numbers: e1*2007/46*0726, *0727, *0732 - *0737, *1170 - *1172, *1174 - *1176, *1650, *1651",
+    "Type: 963-0-A, 963-4-A, 963-0-C, 963-4-D, 963-4-C, 963-0-D, 963-7-E, 963-4-E, 967PKX2, 967PKX3, 967SZX3, 967KMU3, 967FWU2, 967FWU3, 967PKX3-T, 967PKX2-T"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 01/08/2012 to 01/10/2017"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "From 01/08/2012 to 01/10/2017"
+   "fechasTexto": "From 01/08/2012 to 01/10/2017",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -85,7 +69,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "PT",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,37 +89,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00535/21",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0726",
-   "mm:mercedes-benz:0727",
-   "mm:mercedes-benz:0732-0737",
-   "mm:mercedes-benz:1170-1172",
-   "mm:mercedes-benz:1174-1176",
-   "mm:mercedes-benz:1650",
-   "mm:mercedes-benz:1651",
-   "mm:mercedes-benz:type-963-0-a",
-   "mm:mercedes-benz:963-4-a",
-   "mm:mercedes-benz:963-0-c",
-   "mm:mercedes-benz:963-4-d",
-   "mm:mercedes-benz:963-4-c",
-   "mm:mercedes-benz:963-0-d",
-   "mm:mercedes-benz:963-7-e",
-   "mm:mercedes-benz:963-4-e",
-   "mm:mercedes-benz:967pkx2",
-   "mm:mercedes-benz:967pkx3",
-   "mm:mercedes-benz:967szx3",
-   "mm:mercedes-benz:967kmu3",
-   "mm:mercedes-benz:967fwu2",
-   "mm:mercedes-benz:967fwu3",
-   "mm:mercedes-benz:967pkx3-t",
-   "mm:mercedes-benz:967pkx2-t"
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0726-0727-0732-0737-1170-1172-1174-1176-1650-1651",
+   "mm:mercedes-benz:type-963-0-a-963-4-a-963-0-c-963-4-d-963-4-c-963-0-d-963-7-e-963-4-e-967pkx2-967pkx3-967szx3-967kmu3-967fwu2-967fwu3-967pkx3-t-967pkx2-t",
+   "ml:mercedes-benz:from-01-08-2012-to-01-10-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "88344098037728af"
+  "enriquecido": true,
+  "hashContenido": "bb33aafaf3c3dc27"
  },
  "slug": "camion-mercedes-benz-safety-gate-10003544"
 }

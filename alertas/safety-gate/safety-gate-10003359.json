@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-21"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: E2UL",
     "e13*2007/46*2376*00 and e13*2007/46*2376*01"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2020 and 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos Cadillac XT4 de los años de modelo 2020 y 2021, equipados con un motor turbodiésel de 4 cilindros de 2,0 litros (RPO LSQ).",
-   "fechasTexto": "The affected vehicles were manufactured between 2020 and 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 2020 and 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +84,16 @@
   "claves": [
    "ref:A12/00365/21",
    "mm:cadillac:type-e2ul",
-   "mm:cadillac:e13-2007-46-2376-00-and-e13-2007-46-2376-01"
+   "mm:cadillac:e13-2007-46-2376-00-and-e13-2007-46-2376-01",
+   "ml:cadillac:the-affected-vehicles-were-manufactured-between-2020-and-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ca446cdd896dc2eb"
+  "enriquecido": true,
+  "hashContenido": "768f4064e613d227"
  },
  "slug": "turismos-cadillac-safety-gate-10003359"
 }

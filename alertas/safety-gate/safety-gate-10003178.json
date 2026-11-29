@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-01"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "BSL2554BSL2555"
+     "numero": "BSL2554"
+    },
+    {
+     "numero": "BSL2555"
     }
    ],
    "ean": [],
    "descripcion": "Pasta perfumada roja y marrón",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Tubo de plástico blanco impreso con tapón de tornillo blanco en una caja de cartón impresa con un cepillo de dientes"
   }
  ],
  "riesgo": {
@@ -76,7 +80,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "India",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -103,15 +109,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00281/21",
-   "ml:dabur:bsl2554bsl2555"
+   "ml:dabur:bsl2554",
+   "ml:dabur:bsl2555"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ef79408b6965128f"
+  "enriquecido": true,
+  "hashContenido": "b99f43aa18fb34f6"
  },
  "slug": "pasta-de-dientes-dabur-safety-gate-10003178"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Can-am"
    ],
    "modelos": [
-    "Part numbers: 715003610",
-    "715006190"
+    "Part numbers: 715003610, 715006190"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "October 2017 to July 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Cinturón de seguridad para cuatriciclos.",
-   "fechasTexto": "October 2017 to July 2020"
+   "fechasTexto": "October 2017 to July 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00526/21",
-   "mm:can-am:part-numbers-715003610",
-   "mm:can-am:715006190"
+   "mm:can-am:part-numbers-715003610-715006190",
+   "ml:can-am:october-2017-to-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "20fdab626bd3182d"
+  "enriquecido": true,
+  "hashContenido": "ca5ab352a81a87b9"
  },
  "slug": "accesorio-quad-cinturon-de-seguridad-can-am-safety-gate-10003520"
 }

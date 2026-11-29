@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-09-12"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Model: B.2007.46.017",
     "Type-approval number: e1*2007/46*1955*05 + *06"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "August 2020 to December 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "August 2020 to December 2020"
+   "fechasTexto": "August 2020 to December 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +81,16 @@
   "claves": [
    "ref:A12/00343/21",
    "mm:man:model-b-2007-46-017",
-   "mm:man:type-approval-number-e1-2007-46-1955-05-06"
+   "mm:man:type-approval-number-e1-2007-46-1955-05-06",
+   "ml:man:august-2020-to-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5aab20fa9ff1be90"
+  "enriquecido": true,
+  "hashContenido": "051d4b47141b4b8b"
  },
  "slug": "autobus-man-safety-gate-10003335"
 }

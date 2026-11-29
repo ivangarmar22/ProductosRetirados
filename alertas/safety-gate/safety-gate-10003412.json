@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Öhlins Racing AB"
    ],
    "modelos": [
-    "TUV part Nr: 8114385180 from 17 February 2017",
-    "8114391735 from 1 March 2017"
+    "TUV part Nr: 8114385180 from 17 February 2017, 8114391735 from 1 March 2017"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "26 September 2013 to 6 July 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Componente del vehículo",
-   "fechasTexto": "26 September 2013 to 6 July 2020"
+   "fechasTexto": "26 September 2013 to 6 July 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00429/21",
-   "mm:ohlins-racing-ab:tuv-part-nr-8114385180-from-17-february-2017",
-   "mm:ohlins-racing-ab:8114391735-from-1-march-2017"
+   "mm:ohlins-racing-ab:tuv-part-nr-8114385180-from-17-february-2017-8114391735-from-1-march-2017",
+   "ml:ohlins-racing-ab:26-september-2013-to-6-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "67913ca5e8df017c"
+  "enriquecido": true,
+  "hashContenido": "4827819547054cfb"
  },
  "slug": "componente-del-vehiculo-puntal-de-muelle-de-presion-de-gas-ohlins-raci-safety-gate-10003412"
 }

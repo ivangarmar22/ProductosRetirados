@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e13*2007/46*2324*xx"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between September 2020 and January 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Año de modelo: D-MAX 2020-2021.",
-   "fechasTexto": "The affected vehicles were manufactured between September 2020 and January 2021."
+   "fechasTexto": "The affected vehicles were manufactured between September 2020 and January 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Tailandia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00392/21",
-   "mm:isuzu:e13-2007-46-2324-xx"
+   "mm:isuzu:e13-2007-46-2324-xx",
+   "ml:isuzu:the-affected-vehicles-were-manufactured-between-september-2020-and-january-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8a33a71e16ff191e"
+  "enriquecido": true,
+  "hashContenido": "f2326e0cbed39061"
  },
  "slug": "camion-de-recogida-isuzu-safety-gate-10003389"
 }

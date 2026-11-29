@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1885*00 - *09",
-    "e1*2007/46*0598*23 - *26",
-    "Typew: H1GLE",
-    "166"
+    "Type-approval numbers: e1*2007/46*1885*00 - *09, e1*2007/46*0598*23 - *26",
+    "Typew: H1GLE, 166"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 April 2018 and 13 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos de la serie de modelos: W166, W167, equipado con neumáticos retirados por el fabricante Continental.",
-   "fechasTexto": "The affected vehicles were manufactured between 9 April 2018 and 13 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 9 April 2018 and 13 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +81,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00563/21",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1885-00-09",
-   "mm:mercedes-benz:e1-2007-46-0598-23-26",
-   "mm:mercedes-benz:typew-h1gle",
-   "mm:mercedes-benz:166"
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1885-00-09-e1-2007-46-0598-23-26",
+   "mm:mercedes-benz:typew-h1gle-166",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-9-april-2018-and-13-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "39bd73e2fdebc200"
+  "enriquecido": true,
+  "hashContenido": "9bea7a20a60b3a28"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003574"
 }

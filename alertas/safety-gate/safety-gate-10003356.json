@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Skoda"
    ],
    "modelos": [
-    "Types: NU",
-    "NS",
-    "e8*2007/46*0272",
-    "e8*2007/46*0249"
+    "Types: NU, NS",
+    "e8*2007/46*0272, e8*2007/46*0249"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 June and 31 August 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos con caja de cambios automática.",
-   "fechasTexto": "The affected vehicles were manufactured between 29 June and 31 August 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 29 June and 31 August 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Chequia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IS",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +92,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00364/21",
-   "mm:skoda:types-nu",
-   "mm:skoda:e8-2007-46-0272",
-   "mm:skoda:e8-2007-46-0249"
+   "mm:skoda:types-nu-ns",
+   "mm:skoda:e8-2007-46-0272-e8-2007-46-0249",
+   "ml:skoda:the-affected-vehicles-were-manufactured-between-29-june-and-31-august-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ff62f7fe54eeaac0"
+  "enriquecido": true,
+  "hashContenido": "e093d8bf9ce9c615"
  },
  "slug": "turismos-skoda-safety-gate-10003356"
 }

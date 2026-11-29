@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,18 +27,18 @@
     "Man"
    ],
    "modelos": [
-    "Models: L.2007.46.001",
-    "L.2007.46.010",
-    "L.2007.46.002",
-    "Type-approval numbers: e4*2007/46*0229*37-*38",
-    "e4*2007/46*0229*40",
-    "e4*2007/46*0238*38",
-    "e4*2007/46*0230*38"
+    "Models: L.2007.46.001, L.2007.46.010, L.2007.46.002",
+    "Type-approval numbers: e4*2007/46*0229*37-*38, e4*2007/46*0229*40, e4*2007/46*0238*38, e4*2007/46*0230*38"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "October 2019 to January 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "October 2019 to January 2021"
+   "fechasTexto": "October 2019 to January 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -68,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,21 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00553/21",
-   "mm:man:models-l-2007-46-001",
-   "mm:man:l-2007-46-010",
-   "mm:man:l-2007-46-002",
-   "mm:man:type-approval-numbers-e4-2007-46-0229-37-38",
-   "mm:man:e4-2007-46-0229-40",
-   "mm:man:e4-2007-46-0238-38",
-   "mm:man:e4-2007-46-0230-38"
+   "mm:man:models-l-2007-46-001-l-2007-46-010-l-2007-46-002",
+   "mm:man:type-approval-numbers-e4-2007-46-0229-37-38-e4-2007-46-0229-40-e4-2007-46-0238-38-e4-2007-46-0230-38",
+   "ml:man:october-2019-to-january-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "46df51e520326aea"
+  "enriquecido": true,
+  "hashContenido": "475a5a2993924eb7"
  },
  "slug": "camion-man-safety-gate-10003562"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Lamborghini"
    ],
    "modelos": [
-    "e3*KS07/46*0481*",
-    "Type 636"
+    "e3*KS07/46*0481*, Type 636"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between July 2017 and July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between July 2017 and July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between July 2017 and July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "IE",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00525/21",
-   "mm:lamborghini:e3-ks07-46-0481",
-   "mm:lamborghini:type-636"
+   "mm:lamborghini:e3-ks07-46-0481-type-636",
+   "ml:lamborghini:the-affected-vehicles-were-manufactured-between-july-2017-and-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "be13e00b417a82ae"
+  "enriquecido": true,
+  "hashContenido": "b06d1577a6879af5"
  },
  "slug": "turismos-lamborghini-safety-gate-10003514"
 }

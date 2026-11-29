@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Nissan"
    ],
    "modelos": [
-    "Juke (e11*2007/46*0132)",
-    "e-NV200 (e11*2007/46*1339)"
+    "Juke (e11*2007/46*0132), e-NV200 (e11*2007/46*1339)."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Juke (04/04/2019 to 30/05/2019), e-NV200 (23/04/2019 to 19/11/2019)."
+    }
+   ],
    "ean": [],
    "descripcion": "Modelo: Juke (F15), e-NV200 (ME0); Rango afectado VIN’s en Portugal: — F15 (ninguno); — ME0 (VSKYAAME0U0 (613337-616254), VSKTAAME0U0 (610621-616306), VSKYAAME0U0 (613080-616302)); Países de producción: — Juke (F15) — NMUK — UK; — e-NV200 (ME0) — NMISA — España.",
-   "fechasTexto": "Juke (04/04/2019 to 30/05/2019), e-NV200 (23/04/2019 to 19/11/2019)."
+   "fechasTexto": "Juke (04/04/2019 to 30/05/2019), e-NV200 (23/04/2019 to 19/11/2019).",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,25 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE",
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IS",
+   "LU",
+   "MT",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,16 +96,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00391/21",
-   "mm:nissan:juke-e11-2007-46-0132",
-   "mm:nissan:e-nv200-e11-2007-46-1339"
+   "mm:nissan:juke-e11-2007-46-0132-e-nv200-e11-2007-46-1339",
+   "ml:nissan:juke-04-04-2019-to-30-05-2019-e-nv200-23-04-2019-to-19-11-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fd8a20efb06e7f57"
+  "enriquecido": true,
+  "hashContenido": "a170f892c948838a"
  },
  "slug": "coche-de-pasajeros-nissan-safety-gate-10003377"
 }

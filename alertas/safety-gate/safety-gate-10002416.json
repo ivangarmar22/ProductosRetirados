@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,32 +27,19 @@
     "Citroen & DS"
    ],
    "modelos": [
-    "Types: S",
-    "3",
-    "0",
-    "N",
-    "7",
-    "e2*2007/46*0003*32",
-    "*34",
-    "*35",
-    "*36",
-    "*39",
-    "*40",
-    "*42",
-    "*44",
-    "*45",
-    "*48",
-    "e2*2007/46*0003*44 to *48",
-    "e2*2007/46*0356*09 to *14",
-    "e2*2007/46*0440*02 to *08",
-    "e2*2007/46*0040*11 to *18",
-    "e2*2007/46*0356*09 to *14",
-    "e2*2001/116*0366*27 to *28"
+    "Types: S, 3, 0, N, 7",
+    "e2*2007/46*0003*32, *34, *35, *36, *39, *40, *42, *44, *45, *48",
+    "e2*2007/46*0003*44 to *48, e2*2007/46*0356*09 to *14, e2*2007/46*0440*02 to *08, e2*2007/46*0040*11 to *18, e2*2007/46*0356*09 to *14, e2*2001/116*0366*27 to *28,"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between March 2013 and April 2017."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con un motor turbo de gasolina de 1,2 litros.",
-   "fechasTexto": "The affected vehicles were manufactured between March 2013 and April 2017."
+   "fechasTexto": "The affected vehicles were manufactured between March 2013 and April 2017.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -82,7 +69,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -92,21 +94,18 @@
  "dedup": {
   "claves": [
    "ref:A12/01504/20",
-   "mm:citroen-ds:types-s",
-   "mm:citroen-ds:e2-2007-46-0003-32",
-   "mm:citroen-ds:e2-2007-46-0003-44-to-48",
-   "mm:citroen-ds:e2-2007-46-0356-09-to-14",
-   "mm:citroen-ds:e2-2007-46-0440-02-to-08",
-   "mm:citroen-ds:e2-2007-46-0040-11-to-18",
-   "mm:citroen-ds:e2-2001-116-0366-27-to-28"
+   "mm:citroen-ds:types-s-3-0-n-7",
+   "mm:citroen-ds:e2-2007-46-0003-32-34-35-36-39-40-42-44-45-48",
+   "mm:citroen-ds:e2-2007-46-0003-44-to-48-e2-2007-46-0356-09-to-14-e2-2007-46-0440-02-to-08-e2-2007-46-0040-11-to-18-e2-2007-46-0356-09-to-14-e2-2001-116-0366-27-to-28",
+   "ml:citroen-ds:the-affected-vehicles-were-manufactured-between-march-2013-and-april-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6c7e856b163d7c3d"
+  "enriquecido": true,
+  "hashContenido": "6691a0af4efb082f"
  },
  "slug": "turismos-citroen-ds-safety-gate-10002416"
 }

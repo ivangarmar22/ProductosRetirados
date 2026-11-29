@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-08"
  },
  "categoria": {
   "literal": "Equipos y recipientes de presión",
@@ -24,15 +24,21 @@
   {
    "nombre": "The labelling varies due which filling operator handled it latest as it is an exchange system.",
    "marcas": [
-    "AGA Linde Gas, CBF Drinkit, SodaStream, Vikingsoda, Watercompany, Ölbolaget"
+    "AGA Linde Gas",
+    "CBF Drinkit",
+    "SodaStream",
+    "Vikingsoda",
+    "Watercompany",
+    "Ölbolaget"
    ],
    "modelos": [
-    "The valve in question is engraved with \"SODA-CLUB (CO 2) CE0038 L- 250 BAR\" and production date"
+    "The valve in question is engraved with \"SODA-CLUB (CO 2) CE0038 L- 250 BAR\" and production date."
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Válvula tipo L SODA-CLUB (CO 2). La válvula está montada en cilindros SodaClub (Sodastream) para dióxido de carbono (CO 2) 425 gramos. (Esta notificación no se refiere a las válvulas de tipo N u otro tipo de válvulas montadas en cilindros de SodaStream.)",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Cubierto con folio encogible por la empresa de llenado."
   }
  ],
  "riesgo": {
@@ -93,15 +99,20 @@
  "dedup": {
   "claves": [
    "ref:A12/00088/21",
-   "mm:aga-linde-gas-cbf-drinkit-sodastream-vikingsoda-watercompany-olbolaget:the-valve-in-question-is-engraved-with-soda-club-co-2-ce0038-l-250-bar-and-production-date"
+   "mm:aga-linde-gas:the-valve-in-question-is-engraved-with-soda-club-co-2-ce0038-l-250-bar-and-production-date",
+   "mm:cbf-drinkit:the-valve-in-question-is-engraved-with-soda-club-co-2-ce0038-l-250-bar-and-production-date",
+   "mm:sodastream:the-valve-in-question-is-engraved-with-soda-club-co-2-ce0038-l-250-bar-and-production-date",
+   "mm:vikingsoda:the-valve-in-question-is-engraved-with-soda-club-co-2-ce0038-l-250-bar-and-production-date",
+   "mm:watercompany:the-valve-in-question-is-engraved-with-soda-club-co-2-ce0038-l-250-bar-and-production-date",
+   "mm:olbolaget:the-valve-in-question-is-engraved-with-soda-club-co-2-ce0038-l-250-bar-and-production-date"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "43036ed6582a610c"
+  "enriquecido": true,
+  "hashContenido": "b91c6ff10710ffb8"
  },
  "slug": "cilindro-de-soda-club-sodastream-para-co-2-425-gr-aga-linde-gas-cbf-dr-safety-gate-10002782"
 }

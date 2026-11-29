@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e8*2007/46*0349*00-04",
     "Type: NW"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between August and September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between August and September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between August and September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Chequia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +92,16 @@
   "claves": [
    "ref:A12/00369/21",
    "mm:skoda:type-approval-number-e8-2007-46-0349-00-04",
-   "mm:skoda:type-nw"
+   "mm:skoda:type-nw",
+   "ml:skoda:the-affected-vehicles-were-manufactured-between-august-and-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fa2b339152e99112"
+  "enriquecido": true,
+  "hashContenido": "cb0e54bb1c55ae45"
  },
  "slug": "coche-de-pasajeros-skoda-safety-gate-10000525"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-03-28"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -32,7 +32,7 @@
    ],
    "lotes": [
     {
-     "numero": "The affected products were sold till December 2020"
+     "numero": "The affected products were sold till December 2020."
     }
    ],
    "ean": [
@@ -40,7 +40,8 @@
     "5060301695942"
    ],
    "descripcion": "Estuche de ordenador personal, colores negro (modelo: CA-H16WR-B1-EU) o blanco (modelo: CA-H16WR-W1-UE).",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -70,7 +71,9 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LV"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -102,11 +105,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c166ba39c7e59ae9"
+  "enriquecido": true,
+  "hashContenido": "913afb282fc10aeb"
  },
  "slug": "estuche-de-ordenador-nzxt-safety-gate-10003363"
 }

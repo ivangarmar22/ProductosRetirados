@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 3 October 2017 and 17 September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 3 October 2017 and 17 September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 3 October 2017 and 17 September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -77,15 +82,16 @@
  "dedup": {
   "claves": [
    "ref:INFO/00061/21",
-   "mm:honda:individual-approval"
+   "mm:honda:individual-approval",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-3-october-2017-and-17-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "af220f67bff8ea9e"
+  "enriquecido": true,
+  "hashContenido": "206dcba124cdeda6"
  },
  "slug": "turismos-honda-safety-gate-10003351"
 }

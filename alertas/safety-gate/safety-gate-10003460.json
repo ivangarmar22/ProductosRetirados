@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Honda"
    ],
    "modelos": [
-    "e6*2007/46*0425*00",
-    "Type: ZC"
+    "e6*2007/46*0425*00, Type: ZC"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 6 August 2019 and 4 November 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 6 August 2019 and 4 November 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 6 August 2019 and 4 November 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00488/21",
-   "mm:honda:e6-2007-46-0425-00",
-   "mm:honda:type-zc"
+   "mm:honda:e6-2007-46-0425-00-type-zc",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-6-august-2019-and-4-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c54deb035b562588"
+  "enriquecido": true,
+  "hashContenido": "ae1effa876681297"
  },
  "slug": "turismos-honda-safety-gate-10003460"
 }

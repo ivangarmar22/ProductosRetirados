@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-02"
  },
  "categoria": {
   "literal": "Papelería",
@@ -38,7 +38,8 @@
     "4750650409024"
    ],
    "descripcion": "Papel térmico para máquinas de fax, color de impresión: negro",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Papel envasado en envases de polímeros"
   }
  ],
  "riesgo": {
@@ -68,7 +69,9 @@
   "ccaa": [],
   "paisNotificante": "Letonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -93,11 +96,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "07f281a13ce87dc0"
+  "enriquecido": true,
+  "hashContenido": "dd789d127a4d919b"
  },
  "slug": "papel-termico-forpus-safety-gate-10003376"
 }

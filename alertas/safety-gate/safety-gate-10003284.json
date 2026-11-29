@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-18"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "Expiration date: 10.04.2023LOT: 206"
+     "numero": "Expiration date: 10.04.2023"
+    },
+    {
+     "numero": "LOT: 206"
     }
    ],
    "ean": [],
    "descripcion": "250 ml de gel antiséptico antiséptico suave incoloro en botella de plástico transparente con tapa blanca.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico transparente con una tapa blanca y etiquetas azules transparentes."
   }
  ],
  "riesgo": {
@@ -86,15 +90,16 @@
   "claves": [
    "ref:A12/00370/21",
    "mm:hugglo:3296656",
-   "ml:hugglo:expiration-date-10-04-2023lot-206"
+   "ml:hugglo:expiration-date-10-04-2023",
+   "ml:hugglo:lot-206"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4dafac0aeadc333e"
+  "enriquecido": true,
+  "hashContenido": "24b3d0acb8c1f18b"
  },
  "slug": "desinfectante-de-manos-hugglo-safety-gate-10003284"
 }

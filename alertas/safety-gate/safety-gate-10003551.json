@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2007/46*1885*03 - *09",
-    "Type: H1GLE"
+    "e1*2007/46*1885*03 - *09; Type: H1GLE"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 15 October 2018 and 4 September 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: BR 167.",
-   "fechasTexto": "The affected vehicles were manufactured between 15 October 2018 and 4 September 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 15 October 2018 and 4 September 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00546/21",
-   "mm:mercedes-benz:e1-2007-46-1885-03-09",
-   "mm:mercedes-benz:type-h1gle"
+   "mm:mercedes-benz:e1-2007-46-1885-03-09-type-h1gle",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-15-october-2018-and-4-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "351dac1cc93de784"
+  "enriquecido": true,
+  "hashContenido": "ce721f18b836f08b"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003551"
 }

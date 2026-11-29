@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Types: 906BA50",
-    "906BB50",
-    "906BB50",
-    "906BB50/4x4",
-    "906BB50/4x4",
-    "906BA50/4x4",
-    "e1*2007/46*0294*02 - *08",
-    "e1*2007/46*0295*04 - *09",
-    "e1*2007/46*0295*11",
-    "e1*2007/46*0296*01 - *08",
-    "e1*2007/46*0304*01 - *05",
-    "e1*2007/46*0307*03",
-    "e1*2007/46*0307*06 - *08",
-    "e1*2007/46*0308*02 - *05"
+    "Types: 906BA50, 906BB50, 906BB50, 906BB50/4x4, 906BB50/4x4, 906BA50/4x4",
+    "e1*2007/46*0294*02 - *08, e1*2007/46*0295*04 - *09, e1*2007/46*0295*11, e1*2007/46*0296*01 - *08, e1*2007/46*0304*01 - *05, e1*2007/46*0307*03, e1*2007/46*0307*06 - *08, e1*2007/46*0308*02 - *05"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 4 January 2012 and 25 October 2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 4 January 2012 and 25 October 2018"
+   "fechasTexto": "The affected vehicles were manufactured between 4 January 2012 and 25 October 2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,26 +86,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00548/21",
-   "mm:mercedes-benz:types-906ba50",
-   "mm:mercedes-benz:906bb50",
-   "mm:mercedes-benz:906bb50-4x4",
-   "mm:mercedes-benz:906ba50-4x4",
-   "mm:mercedes-benz:e1-2007-46-0294-02-08",
-   "mm:mercedes-benz:e1-2007-46-0295-04-09",
-   "mm:mercedes-benz:e1-2007-46-0295-11",
-   "mm:mercedes-benz:e1-2007-46-0296-01-08",
-   "mm:mercedes-benz:e1-2007-46-0304-01-05",
-   "mm:mercedes-benz:e1-2007-46-0307-03",
-   "mm:mercedes-benz:e1-2007-46-0307-06-08",
-   "mm:mercedes-benz:e1-2007-46-0308-02-05"
+   "mm:mercedes-benz:types-906ba50-906bb50-906bb50-906bb50-4x4-906bb50-4x4-906ba50-4x4",
+   "mm:mercedes-benz:e1-2007-46-0294-02-08-e1-2007-46-0295-04-09-e1-2007-46-0295-11-e1-2007-46-0296-01-08-e1-2007-46-0304-01-05-e1-2007-46-0307-03-e1-2007-46-0307-06-08-e1-2007-46-0308-02-05",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-4-january-2012-and-25-october-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9e5e60f2149a5952"
+  "enriquecido": true,
+  "hashContenido": "d81d17cec2d6ddea"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10003565"
 }

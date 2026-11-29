@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-10"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "01200220"
+     "numero": "0120"
+    },
+    {
+     "numero": "0220"
     }
    ],
    "ean": [],
    "descripcion": "Sistema de protección personal contra caídas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +70,9 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -91,15 +97,16 @@
   "claves": [
    "ref:A12/00519/21",
    "mm:climbing-technology:ref-n0-2f714",
-   "ml:climbing-technology:01200220"
+   "ml:climbing-technology:0120",
+   "ml:climbing-technology:0220"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fe7ab805a47b248f"
+  "enriquecido": true,
+  "hashContenido": "96a4c038a7cd2dfa"
  },
  "slug": "detector-de-caidas-climbing-technology-safety-gate-10003392"
 }

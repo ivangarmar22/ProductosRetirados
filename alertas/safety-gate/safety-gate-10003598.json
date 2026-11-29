@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Fiat"
    ],
    "modelos": [
-    "e3*2007/46*0373*27",
-    "Type 356"
+    "e3*2007/46*0373*27, Type 356"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 31 October 2020 and 9 February 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 31 October 2020 and 9 February 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 31 October 2020 and 9 February 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "GR",
+   "HR",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00587/21",
-   "mm:fiat:e3-2007-46-0373-27",
-   "mm:fiat:type-356"
+   "mm:fiat:e3-2007-46-0373-27-type-356",
+   "ml:fiat:the-affected-vehicles-were-manufactured-between-31-october-2020-and-9-february-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3e4716ae17e5f033"
+  "enriquecido": true,
+  "hashContenido": "a0b9b3e2175b8a70"
  },
  "slug": "coche-de-pasajeros-fiat-safety-gate-10003598"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-09-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -24,17 +24,23 @@
   {
    "nombre": "Cadillac: Escalade; Chevrolet: Avalanche, Silverado, Suburban, Tahoe; GMC: Sierra, Yukon",
    "marcas": [
-    "Cadillac, Chevrolet, GMC"
+    "Cadillac",
+    "Chevrolet",
+    "GMC"
    ],
    "modelos": [
-    "Cadillac: e13*2001/116*0191*00-*04 and *09",
-    "e13*2001/116*1011*00-*06",
+    "Cadillac: e13*2001/116*0191*00-*04 and *09, e13*2001/116*1011*00-*06",
     "Chevrolet and GMV: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2007-2013"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con airbags fabricados por Takata.",
-   "fechasTexto": "2007-2013"
+   "fechasTexto": "2007-2013",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +71,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "LU",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +85,23 @@
  "dedup": {
   "claves": [
    "ref:A12/00441/21",
-   "mm:cadillac-chevrolet-gmc:cadillac-e13-2001-116-0191-00-04-and-09",
-   "mm:cadillac-chevrolet-gmc:e13-2001-116-1011-00-06",
-   "mm:cadillac-chevrolet-gmc:chevrolet-and-gmv-individual-approval"
+   "mm:cadillac:cadillac-e13-2001-116-0191-00-04-and-09-e13-2001-116-1011-00-06",
+   "mm:cadillac:chevrolet-and-gmv-individual-approval",
+   "ml:cadillac:2007-2013",
+   "mm:chevrolet:cadillac-e13-2001-116-0191-00-04-and-09-e13-2001-116-1011-00-06",
+   "mm:chevrolet:chevrolet-and-gmv-individual-approval",
+   "ml:chevrolet:2007-2013",
+   "mm:gmc:cadillac-e13-2001-116-0191-00-04-and-09-e13-2001-116-1011-00-06",
+   "mm:gmc:chevrolet-and-gmv-individual-approval",
+   "ml:gmc:2007-2013"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8aa4d38e008095cd"
+  "enriquecido": true,
+  "hashContenido": "21a6d515b0c784b1"
  },
  "slug": "turismos-cadillac-chevrolet-gmc-safety-gate-10003445"
 }

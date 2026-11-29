@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-01"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "ASIN: B01MD2094JX0012M6FPR"
+     "numero": "ASIN: B01MD2094J"
+    },
+    {
+     "numero": "X0012M6FPR"
     }
    ],
    "ean": [],
    "descripcion": "Calendario de Adviento con 24 piezas de joyería (anillos, pulseras, botón de clic, encantos, colgante, gargantilla). El producto también se vendió en línea, en particular a través de Amazon.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -91,15 +95,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00457/21",
-   "ml:mjartoria:asin-b01md2094jx0012m6fpr"
+   "ml:mjartoria:asin-b01md2094j",
+   "ml:mjartoria:x0012m6fpr"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8a8565589c62de44"
+  "enriquecido": true,
+  "hashContenido": "65c7f89b6abb5777"
  },
  "slug": "conjunto-de-joyas-mjartoria-safety-gate-10003266"
 }

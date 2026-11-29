@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Jeep"
    ],
    "modelos": [
-    "Type-approval number: e4*2001/116*0116*30",
-    "Type: ACE"
+    "Type-approval number: e4*2001/116*0116*30, Type: ACE"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 February 2019 and 11 September 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 1 February 2019 and 11 September 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1 February 2019 and 11 September 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FR",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00389/21",
-   "mm:jeep:type-approval-number-e4-2001-116-0116-30",
-   "mm:jeep:type-ace"
+   "mm:jeep:type-approval-number-e4-2001-116-0116-30-type-ace",
+   "ml:jeep:the-affected-vehicles-were-manufactured-between-1-february-2019-and-11-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2b2b6a4d901f2521"
+  "enriquecido": true,
+  "hashContenido": "72d5e925d613436c"
  },
  "slug": "coche-de-pasajeros-jeep-safety-gate-10003370"
 }

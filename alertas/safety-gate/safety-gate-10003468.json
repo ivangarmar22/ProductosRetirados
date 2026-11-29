@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-17"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -40,7 +40,8 @@
     "4001638526708"
    ],
    "descripcion": "Frasco de vidrio redondo verde oscuro, etiqueta de papel verde con inscripción impresa en tapa atornillada de plástico blanco, contenido 150 ml, fecha de fabricación 26.05.2020",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un frasco de vidrio redondo de color verde oscuro; el embalaje exterior consiste en una caja de cartón cuadrado verde con inscripción impresa en blanco."
   }
  ],
  "riesgo": {
@@ -79,7 +80,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "FI",
+   "LT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -102,11 +107,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "46952a64cac47989"
+  "enriquecido": true,
+  "hashContenido": "77f29bd94d404dc5"
  },
  "slug": "crema-para-el-cuerpo-weleda-safety-gate-10003468"
 }

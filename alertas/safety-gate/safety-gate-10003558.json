@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mazda"
    ],
    "modelos": [
-    "e13*2007/46*2300*00 - *02",
-    "Type DR"
+    "e13*2007/46*2300*00 - *02, Type DR"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 May and 24 November 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 19 May and 24 November 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 19 May and 24 November 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +96,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00549/21",
-   "mm:mazda:e13-2007-46-2300-00-02",
-   "mm:mazda:type-dr"
+   "mm:mazda:e13-2007-46-2300-00-02-type-dr",
+   "ml:mazda:the-affected-vehicles-were-manufactured-between-19-may-and-24-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4c68c517e7b00256"
+  "enriquecido": true,
+  "hashContenido": "9447539c03c6f4b0"
  },
  "slug": "turismos-mazda-safety-gate-10003558"
 }

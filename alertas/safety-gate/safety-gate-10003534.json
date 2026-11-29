@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Fiat"
    ],
    "modelos": [
-    "e3*2007/46*0044*22",
-    "Type: 250"
+    "e3*2007/46*0044*22, Type: 250"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 April and 30 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 1 April and 30 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 1 April and 30 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00529/21",
-   "mm:fiat:e3-2007-46-0044-22",
-   "mm:fiat:type-250"
+   "mm:fiat:e3-2007-46-0044-22-type-250",
+   "ml:fiat:the-affected-vehicles-were-manufactured-between-1-april-and-30-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "218fe75089eb459d"
+  "enriquecido": true,
+  "hashContenido": "810fa5f5dcb476b8"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-fiat-safety-gate-10003534"
 }

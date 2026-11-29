@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,21 @@
     "Audi"
    ],
    "modelos": [
-    "e1*2007/46*1552*",
-    "Type: GA",
-    "- Audi Q2",
-    "e1*2007/46*1900*",
-    "Type: F3 - Audi Q3"
+    "e1*2007/46*1552*, Type: GA, - Audi Q2",
+    "e1*2007/46*1900*, Type: F3 - Audi Q3"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Q2: Production period from calendar week 28/2020 to calendar week 35/2020"
+    },
+    {
+     "numero": "Q3: Production period from calendar week 29/2020 to calendar week 35/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos con caja de cambios automática.",
-   "fechasTexto": "Q2: Production period from calendar week 28/2020 to calendar week 35/2020Q3: Production period from calendar week 29/2020 to calendar week 35/2020"
+   "fechasTexto": "Q2: Production period from calendar week 28/2020 to calendar week 35/2020Q3: Production period from calendar week 29/2020 to calendar week 35/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +71,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,19 +95,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00345/21",
-   "mm:audi:e1-2007-46-1552",
-   "mm:audi:type-ga",
-   "mm:audi:audi-q2",
-   "mm:audi:e1-2007-46-1900",
-   "mm:audi:type-f3-audi-q3"
+   "mm:audi:e1-2007-46-1552-type-ga-audi-q2",
+   "mm:audi:e1-2007-46-1900-type-f3-audi-q3",
+   "ml:audi:q2-production-period-from-calendar-week-28-2020-to-calendar-week-35-2020",
+   "ml:audi:q3-production-period-from-calendar-week-29-2020-to-calendar-week-35-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c2394a90ea248ce9"
+  "enriquecido": true,
+  "hashContenido": "d1d6c55e43b074eb"
  },
  "slug": "turismos-audi-safety-gate-10003346"
 }

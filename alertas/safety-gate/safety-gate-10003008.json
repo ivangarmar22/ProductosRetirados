@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-18"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,15 +29,13 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "Expiry date 03-2024"
-    },
-    {
-     "numero": "batch 04-19"
+     "numero": "Expiry date 03-2024, batch 04-19"
     }
    ],
    "ean": [],
    "descripcion": "Aspecto: polvo fino, verde oliva; olor: fragancia vegetal intensa, olor característico;",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalaje exterior: bolsa de tela impresa, cosida, verde claro; embalaje: bolsa de plástico incolora sellada sin etiquetado; cantidad nominal: 500 g"
   }
  ],
  "riesgo": {
@@ -90,16 +88,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00381/21",
-   "ml:cimen:expiry-date-03-2024",
-   "ml:cimen:batch-04-19"
+   "ml:cimen:expiry-date-03-2024-batch-04-19"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2f73720e0937c749"
+  "enriquecido": true,
+  "hashContenido": "503ca514a348ee95"
  },
  "slug": "henna-en-polvo-para-colorear-la-piel-cimen-safety-gate-10003008"
 }

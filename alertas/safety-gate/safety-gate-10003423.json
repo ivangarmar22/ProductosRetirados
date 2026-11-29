@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: E1",
     "e1*2007/46*2033*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 13 October and 6 November 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 13 October and 6 November 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 13 October and 6 November 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "GR",
+   "IE",
+   "MT",
+   "PL",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +87,16 @@
   "claves": [
    "ref:INFO/00079/21",
    "mm:vw:type-e1",
-   "mm:vw:e1-2007-46-2033"
+   "mm:vw:e1-2007-46-2033",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-13-october-and-6-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a79d2c7ee1f38647"
+  "enriquecido": true,
+  "hashContenido": "782762aa7e6c1ee1"
  },
  "slug": "coche-de-pasajeros-vw-safety-gate-10003423"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e4*168/2013*00059*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 6 February 2017 and 27 February 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "The affected vehicles were manufactured between 6 February 2017 and 27 February 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 6 February 2017 and 27 February 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,14 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "FR",
+   "GR",
+   "LU",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00531/21",
-   "mm:suzuki:e4-168-2013-00059-00"
+   "mm:suzuki:e4-168-2013-00059-00",
+   "ml:suzuki:the-affected-vehicles-were-manufactured-between-6-february-2017-and-27-february-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5caaf34864694ce6"
+  "enriquecido": true,
+  "hashContenido": "22ad9b54d30e993a"
  },
  "slug": "motocicleta-suzuki-safety-gate-10003532"
 }

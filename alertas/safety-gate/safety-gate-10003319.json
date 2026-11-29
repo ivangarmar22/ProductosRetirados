@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-20"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Batch numbers: 3216727 to 3223195",
     "e2*168/2013*00027*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between October 2020 and February 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Cuatriciclo",
-   "fechasTexto": "The affected vehicles were manufactured between October 2020 and February 2021."
+   "fechasTexto": "The affected vehicles were manufactured between October 2020 and February 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,15 +79,16 @@
   "claves": [
    "ref:A11/00030/21",
    "mm:aixam:batch-numbers-3216727-to-3223195",
-   "mm:aixam:e2-168-2013-00027-00"
+   "mm:aixam:e2-168-2013-00027-00",
+   "ml:aixam:the-affected-vehicles-were-manufactured-between-october-2020-and-february-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6c094f18ae4fe7a7"
+  "enriquecido": true,
+  "hashContenido": "9c31b50bc63947ae"
  },
  "slug": "cuatriciclo-aixam-safety-gate-10003319"
 }

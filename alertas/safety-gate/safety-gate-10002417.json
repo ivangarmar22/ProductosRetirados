@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-26"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,23 +27,18 @@
     "Peugeot"
    ],
    "modelos": [
-    "Types: C",
-    "L",
-    "0U",
-    "M",
-    "0",
-    "7",
-    "e2*2007/46*0070*16 to *37",
-    "e2*2007/46*0405*02 to *15",
-    "e2*2001/116*0377*21 to *23",
-    "e2*2007/46*0534*00 to *04",
-    "e2*2007/46*0004*18 to *21",
-    "e2*2001/116*0365*28 to *30 and e2*2007/46*0001*27"
+    "Types: C, L, 0U, M, 0, 7",
+    "e2*2007/46*0070*16 to *37, e2*2007/46*0405*02 to *15, e2*2001/116*0377*21 to *23, e2*2007/46*0534*00 to *04, e2*2007/46*0004*18 to *21, e2*2001/116*0365*28 to *30 and e2*2007/46*0001*27"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between March 2013 and April 2017."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con un motor turbo de gasolina de 1,2 litros.",
-   "fechasTexto": "The affected vehicles were manufactured between March 2013 and April 2017."
+   "fechasTexto": "The affected vehicles were manufactured between March 2013 and April 2017.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,21 +93,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01505/20",
-   "mm:peugeot:types-c",
-   "mm:peugeot:e2-2007-46-0070-16-to-37",
-   "mm:peugeot:e2-2007-46-0405-02-to-15",
-   "mm:peugeot:e2-2001-116-0377-21-to-23",
-   "mm:peugeot:e2-2007-46-0534-00-to-04",
-   "mm:peugeot:e2-2007-46-0004-18-to-21",
-   "mm:peugeot:e2-2001-116-0365-28-to-30-and-e2-2007-46-0001-27"
+   "mm:peugeot:types-c-l-0u-m-0-7",
+   "mm:peugeot:e2-2007-46-0070-16-to-37-e2-2007-46-0405-02-to-15-e2-2001-116-0377-21-to-23-e2-2007-46-0534-00-to-04-e2-2007-46-0004-18-to-21-e2-2001-116-0365-28-to-30-and-e2-2007-46-0001-27",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-march-2013-and-april-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b0e8df0a5a916111"
+  "enriquecido": true,
+  "hashContenido": "a5706eac44910983"
  },
  "slug": "turismos-peugeot-safety-gate-10002417"
 }

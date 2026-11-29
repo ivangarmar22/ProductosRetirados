@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 January 2004 and 31 December 2006."
+    }
+   ],
    "ean": [],
    "descripcion": "Camión de recogida",
-   "fechasTexto": "The affected vehicles were manufactured between 1 January 2004 and 31 December 2006."
+   "fechasTexto": "The affected vehicles were manufactured between 1 January 2004 and 31 December 2006.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -78,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00362/21",
-   "mm:ford:individual-approval"
+   "mm:ford:individual-approval",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-1-january-2004-and-31-december-2006"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d9724115108b84f7"
+  "enriquecido": true,
+  "hashContenido": "aa4735cfabd96b97"
  },
  "slug": "camion-de-recogida-ford-safety-gate-10003352"
 }

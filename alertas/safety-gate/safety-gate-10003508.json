@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2007/46*1912*08",
-    "e1*2007/46*1829*12",
-    "Types: F2CLA",
-    "F2A"
+    "e1*2007/46*1912*08, e1*2007/46*1829*12 ,Types: F2CLA, F2A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 30 July and 12 September 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: CLA (BR 118), Clase A (BR 177)",
-   "fechasTexto": "The affected vehicles were manufactured between 30 July and 12 September 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 30 July and 12 September 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "LU",
+   "MT",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,18 +95,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00512/21",
-   "mm:mercedes-benz:e1-2007-46-1912-08",
-   "mm:mercedes-benz:e1-2007-46-1829-12",
-   "mm:mercedes-benz:types-f2cla",
-   "mm:mercedes-benz:f2a"
+   "mm:mercedes-benz:e1-2007-46-1912-08-e1-2007-46-1829-12-types-f2cla-f2a",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-30-july-and-12-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4cdfeadddd122337"
+  "enriquecido": true,
+  "hashContenido": "8e5882bf650bf84b"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003508"
 }

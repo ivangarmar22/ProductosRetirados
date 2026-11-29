@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Audi"
    ],
    "modelos": [
-    "Types: F2",
-    "F8",
-    "4L",
-    "e1 * 2007/46 * 1801",
-    "e1 * 2007/46 * 1751",
-    "e1 * 2001/116 * 0350"
+    "Types: F2, F8, 4L",
+    "e1 * 2007/46 * 1801, e1 * 2007/46 * 1751, e1 * 2001/116 * 0350"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between July and September 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between July and September 2020."
+   "fechasTexto": "The affected vehicles were manufactured between July and September 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FR",
+   "PL",
+   "PT",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,18 +85,17 @@
  "dedup": {
   "claves": [
    "ref:INFO/00089/21",
-   "mm:audi:types-f2",
-   "mm:audi:e1-2007-46-1801",
-   "mm:audi:e1-2007-46-1751",
-   "mm:audi:e1-2001-116-0350"
+   "mm:audi:types-f2-f8-4l",
+   "mm:audi:e1-2007-46-1801-e1-2007-46-1751-e1-2001-116-0350",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-july-and-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3aad7d534316cf33"
+  "enriquecido": true,
+  "hashContenido": "fd7f2deb07eb6826"
  },
  "slug": "turismos-audi-safety-gate-10003481"
 }

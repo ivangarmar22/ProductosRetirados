@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: JHH",
     "e9*2007/46*3142*14+*16"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Puma: between 18 June 2020 and 4 November 2021; Fiesta: between 15 June 2020 and 3 November 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "Puma: between 18 June 2020 and 4 November 2021; Fiesta: between 15 June 2020 and 3 November 2020"
+   "fechasTexto": "Puma: between 18 June 2020 and 4 November 2021; Fiesta: between 15 June 2020 and 3 November 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +71,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "PL",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,15 +87,16 @@
   "claves": [
    "ref:A12/00491/21",
    "mm:ford:type-jhh",
-   "mm:ford:e9-2007-46-3142-14-16"
+   "mm:ford:e9-2007-46-3142-14-16",
+   "ml:ford:puma-between-18-june-2020-and-4-november-2021-fiesta-between-15-june-2020-and-3-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b63b0d448788cc9a"
+  "enriquecido": true,
+  "hashContenido": "bfd4b5ed7e7824b3"
  },
  "slug": "turismos-ford-safety-gate-10003480"
 }

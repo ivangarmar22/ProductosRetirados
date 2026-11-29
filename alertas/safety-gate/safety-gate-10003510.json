@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-03-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Kawasaki"
    ],
    "modelos": [
-    "e4*168/2013*00073*00",
-    "*02",
-    "Type: ZXT02A"
+    "e4*168/2013*00073*00, *02, Type: ZXT02A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2018 and 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "The affected vehicles were manufactured between 2018 and 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 2018 and 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "GR",
+   "HR",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,16 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00524/21",
-   "mm:kawasaki:e4-168-2013-00073-00",
-   "mm:kawasaki:type-zxt02a"
+   "mm:kawasaki:e4-168-2013-00073-00-02-type-zxt02a",
+   "ml:kawasaki:the-affected-vehicles-were-manufactured-between-2018-and-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b2263174197b0182"
+  "enriquecido": true,
+  "hashContenido": "3e715585ba0c477e"
  },
  "slug": "motocicleta-kawasaki-safety-gate-10003510"
 }

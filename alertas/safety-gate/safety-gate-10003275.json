@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-22"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "ASIN: B07C9D1TVWX0012573KH"
+     "numero": "ASIN: B07C9D1TVW"
+    },
+    {
+     "numero": "X0012573KH"
     }
    ],
    "ean": [],
    "descripcion": "Juego Flapper de 1920 que consiste en una banda de pelo con colgante en forma de hoja de oro decorado con perlas, collar de perlas, guantes negros largos y porta cigarros. El producto se vendió en línea, en particular a través de Amazon.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -95,15 +99,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00533/21",
-   "ml:biglion:asin-b07c9d1tvwx0012573kh"
+   "ml:biglion:asin-b07c9d1tvw",
+   "ml:biglion:x0012573kh"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "59a388d4a3dc6281"
+  "enriquecido": true,
+  "hashContenido": "0449c12b1dcad71b"
  },
  "slug": "juego-de-vestuario-biglion-safety-gate-10003275"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type.: EG/DI 001",
     "e1*2001/116*0250"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 15 April 2017 and 13 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Casa móvil/van de camping",
-   "fechasTexto": "The affected vehicles were manufactured between 15 April 2017 and 13 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 15 April 2017 and 13 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +84,16 @@
   "claves": [
    "ref:A12/00366/21",
    "mm:dethleffs:type-eg-di-001",
-   "mm:dethleffs:e1-2001-116-0250"
+   "mm:dethleffs:e1-2001-116-0250",
+   "ml:dethleffs:the-affected-vehicles-were-manufactured-between-15-april-2017-and-13-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2df707462b887eec"
+  "enriquecido": true,
+  "hashContenido": "f5d6ed0415cfaf09"
  },
  "slug": "casa-movil-van-de-camping-dethleffs-safety-gate-10003364"
 }

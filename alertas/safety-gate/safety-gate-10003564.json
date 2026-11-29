@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e9*168/2013*11661*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Model Year: 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Ducati Multistrada V4S, año de modelo: 2021",
-   "fechasTexto": "Model Year: 2021"
+   "fechasTexto": "Model Year: 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00555/21",
-   "mm:ducati:e9-168-2013-11661-00"
+   "mm:ducati:e9-168-2013-11661-00",
+   "ml:ducati:model-year-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "84fdd6d636d4b2b3"
+  "enriquecido": true,
+  "hashContenido": "77b1604989e886b9"
  },
  "slug": "motocicleta-ducati-safety-gate-10003564"
 }

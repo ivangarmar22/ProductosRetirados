@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-01"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "ASIN: B078ZBXSYRX000UPDPC3"
+     "numero": "ASIN: B078ZBXSYR"
+    },
+    {
+     "numero": "X000UPDPC3"
     }
    ],
    "ean": [],
    "descripcion": "Cadena de oro con colgante de corazón rojo; cadena de plata; colgante azul. El producto también se vendió en línea, en particular a través de Amazon, con ASIN: B078ZBXSYR.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -87,15 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00460/21",
-   "ml:uloveido:asin-b078zbxsyrx000updpc3"
+   "ml:uloveido:asin-b078zbxsyr",
+   "ml:uloveido:x000updpc3"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5854ccf95852f620"
+  "enriquecido": true,
+  "hashContenido": "3a2c5667ab3e8e9a"
  },
  "slug": "collar-con-colgante-uloveido-safety-gate-10003248"
 }

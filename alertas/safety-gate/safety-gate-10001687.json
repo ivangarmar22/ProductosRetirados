@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-21"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e13*168/2013*00388*00",
     "Type: unu-scooter-1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 31 May 2018 and 22 April 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Scooter eléctrico.",
-   "fechasTexto": "The affected vehicles were manufactured between 31 May 2018 and 22 April 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 31 May 2018 and 22 April 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +81,16 @@
   "claves": [
    "ref:A12/01068/20",
    "mm:unu:type-approval-number-e13-168-2013-00388-00",
-   "mm:unu:type-unu-scooter-1"
+   "mm:unu:type-unu-scooter-1",
+   "ml:unu:the-affected-vehicles-were-manufactured-between-31-may-2018-and-22-april-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9bf1a6ed2d9d7cc3"
+  "enriquecido": true,
+  "hashContenido": "f74d1a1b320f6425"
  },
  "slug": "scooter-unu-safety-gate-10001687"
 }

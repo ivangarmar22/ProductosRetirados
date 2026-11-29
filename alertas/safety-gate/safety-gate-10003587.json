@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Artículos de puericultura y equipamiento infantil",
@@ -32,12 +32,13 @@
    ],
    "lotes": [
     {
-     "numero": "Produced from 2019/11/23 to 2020/11/19. Distributed from July 2020 to April 2021"
+     "numero": "Produced from 2019/11/23 to 2020/11/19. Distributed from July 2020 to April 2021."
     }
    ],
    "ean": [],
    "descripcion": "Base de asiento KIROS i-Size para sistema de retención infantil. Identificación mediante las dos etiquetas fijadas a la base, indicando el número de homologación y la fecha de fabricación. El asiento del coche no está cubierto por el retiro.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Italia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -93,11 +97,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0c5afb2101d5a86f"
+  "enriquecido": true,
+  "hashContenido": "950862cf80cbd0ab"
  },
  "slug": "base-para-el-asiento-del-coche-de-los-ninos-chicco-safety-gate-10003587"
 }

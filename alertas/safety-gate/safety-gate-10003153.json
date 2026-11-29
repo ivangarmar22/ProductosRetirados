@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -24,22 +24,24 @@
   {
    "nombre": "2008 V2, DS3 Crossback",
    "marcas": [
-    "DS, Peugeot"
+    "DS",
+    "Peugeot"
    ],
    "modelos": [
-    "e2*2007/46*0639*05",
-    "e2*2007/46*0639*06",
-    "e2*2007/46*0639*07",
-    "e2*2007/46*0639*08",
-    "e2*2007/46*0639*09",
-    "e2*2007/46*0639*10",
-    "e2*2007/46*0639*11",
-    "e2*2007/46*0639*04"
+    "e2*2007/46*0639*05, e2*2007/46*0639*06, e2*2007/46*0639*07, e2*2007/46*0639*08, e2*2007/46*0639*09, e2*2007/46*0639*10, e2*2007/46*0639*11, e2*2007/46*0639*04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2008 V2 (P24): from 8/10/2019 to 27/09/2020"
+    },
+    {
+     "numero": "DS3 Crossback (D34): from 01/10/2019 to 06/10/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "2008 V2 (P24): from 8/10/2019 to 27/09/2020DS3 Crossback (D34): from 01/10/2019 to 06/10/2020"
+   "fechasTexto": "2008 V2 (P24): from 8/10/2019 to 27/09/2020DS3 Crossback (D34): from 01/10/2019 to 06/10/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +71,17 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "GR",
+   "MT",
+   "PL",
+   "PT",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +91,20 @@
  "dedup": {
   "claves": [
    "ref:A11/00033/21",
-   "mm:ds-peugeot:e2-2007-46-0639-05",
-   "mm:ds-peugeot:e2-2007-46-0639-06",
-   "mm:ds-peugeot:e2-2007-46-0639-07",
-   "mm:ds-peugeot:e2-2007-46-0639-08",
-   "mm:ds-peugeot:e2-2007-46-0639-09",
-   "mm:ds-peugeot:e2-2007-46-0639-10",
-   "mm:ds-peugeot:e2-2007-46-0639-11",
-   "mm:ds-peugeot:e2-2007-46-0639-04"
+   "mm:ds:e2-2007-46-0639-05-e2-2007-46-0639-06-e2-2007-46-0639-07-e2-2007-46-0639-08-e2-2007-46-0639-09-e2-2007-46-0639-10-e2-2007-46-0639-11-e2-2007-46-0639-04",
+   "ml:ds:2008-v2-p24-from-8-10-2019-to-27-09-2020",
+   "ml:ds:ds3-crossback-d34-from-01-10-2019-to-06-10-2020",
+   "mm:peugeot:e2-2007-46-0639-05-e2-2007-46-0639-06-e2-2007-46-0639-07-e2-2007-46-0639-08-e2-2007-46-0639-09-e2-2007-46-0639-10-e2-2007-46-0639-11-e2-2007-46-0639-04",
+   "ml:peugeot:2008-v2-p24-from-8-10-2019-to-27-09-2020",
+   "ml:peugeot:ds3-crossback-d34-from-01-10-2019-to-06-10-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c8b8468f16802b4e"
+  "enriquecido": true,
+  "hashContenido": "1f51ddbb4323bc79"
  },
  "slug": "turismos-ds-peugeot-safety-gate-10003153"
 }

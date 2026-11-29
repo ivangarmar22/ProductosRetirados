@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-16"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -24,20 +24,19 @@
   {
    "nombre": "Chandni Whitening Cream, Removes Acne, Wrinkles Pimples, Dark Spots & Dark Circles",
    "marcas": [
-    "Roop Rang, SJ ENTERPRISES PAKISTAN"
+    "Roop Rang",
+    "SJ ENTERPRISES PAKISTAN"
    ],
    "modelos": [],
    "lotes": [
     {
-     "numero": "Manufacturing date 02/2020"
-    },
-    {
-     "numero": "expiry 02/2022"
+     "numero": "Manufacturing date 02/2020; expiry 02/2022"
     }
    ],
    "ean": [],
    "descripcion": "Producto cosmético, crema con efecto de iluminación y acondicionamiento de la piel",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Frasco de plástico blanco con sello de plástico transparente, impreso, en gris, caja de cartón impresa con prospecto de producto adjunto; cantidad: 20 ml.; fecha de caducidad: 02/2022"
   }
  ],
  "riesgo": {
@@ -81,16 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00330/21",
-   "ml:roop-rang-sj-enterprises-pakistan:manufacturing-date-02-2020",
-   "ml:roop-rang-sj-enterprises-pakistan:expiry-02-2022"
+   "ml:roop-rang:manufacturing-date-02-2020-expiry-02-2022",
+   "ml:sj-enterprises-pakistan:manufacturing-date-02-2020-expiry-02-2022"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f58a107b05ceb0c9"
+  "enriquecido": true,
+  "hashContenido": "0a19704683094f31"
  },
  "slug": "producto-para-iluminar-la-piel-roop-rang-sj-enterprises-pakistan-safety-gate-10003132"
 }

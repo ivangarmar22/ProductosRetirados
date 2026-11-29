@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e4*2001/116*0116*38"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Model year: 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Jeep Wrangler (JL), año de modelo: 2021.",
-   "fechasTexto": "Model year: 2021"
+   "fechasTexto": "Model year: 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00413/21",
-   "mm:jeep:e4-2001-116-0116-38"
+   "mm:jeep:e4-2001-116-0116-38",
+   "ml:jeep:model-year-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "101c1bc44cb29e4c"
+  "enriquecido": true,
+  "hashContenido": "921504ae1dd0af56"
  },
  "slug": "turismos-jeep-safety-gate-10003403"
 }

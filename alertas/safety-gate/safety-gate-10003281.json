@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-01"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "ASIN: B071WP3HV1X000RCVNP5"
+     "numero": "ASIN: B071WP3HV1"
+    },
+    {
+     "numero": "X000RCVNP5"
     }
    ],
    "ean": [],
    "descripcion": "Joyas engastadas con 6 pares de pendientes de oro con borlas (en blanco, rojo, negro y gris). El producto también se vendió en línea, en particular a través de Amazon.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -83,15 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00452/21",
-   "ml:majesto:asin-b071wp3hv1x000rcvnp5"
+   "ml:majesto:asin-b071wp3hv1",
+   "ml:majesto:x000rcvnp5"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4db1561a9e9ed457"
+  "enriquecido": true,
+  "hashContenido": "5875e70057dc2a67"
  },
  "slug": "conjunto-de-pendientes-majesto-safety-gate-10003281"
 }

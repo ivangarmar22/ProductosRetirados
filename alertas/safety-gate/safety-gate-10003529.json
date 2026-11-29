@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,17 @@
     "Peugeot"
    ],
    "modelos": [
-    "e2*2007/46*0253*",
-    "*0255*",
-    "*0257*",
-    "e3*2007/46*0045*",
-    "*0050*",
-    "e2*2001/116*0233*2001/116*",
-    "Types: YB",
-    "YC",
-    "YD",
-    "Y"
+    "e2*2007/46*0253*, *0255*, *0257*, e3*2007/46*0045*, *0050*, e2*2001/116*0233*2001/116* , Types: YB, YC, YD, Y"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between April and June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between April and June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between April and June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +67,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,21 +92,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00528/21",
-   "mm:peugeot:e2-2007-46-0253",
-   "mm:peugeot:0255",
-   "mm:peugeot:0257",
-   "mm:peugeot:e3-2007-46-0045",
-   "mm:peugeot:0050",
-   "mm:peugeot:e2-2001-116-0233-2001-116",
-   "mm:peugeot:types-yb"
+   "mm:peugeot:e2-2007-46-0253-0255-0257-e3-2007-46-0045-0050-e2-2001-116-0233-2001-116-types-yb-yc-yd-y",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-april-and-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0bd214c4a63f9245"
+  "enriquecido": true,
+  "hashContenido": "d83bf49daaf6798f"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-peugeot-safety-gate-10003529"
 }

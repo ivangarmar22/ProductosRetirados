@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-01"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "ASIN: B07537MJ5BX000T0UWED"
+     "numero": "ASIN: B07537MJ5B"
+    },
+    {
+     "numero": "X000T0UWED"
     }
    ],
    "ean": [],
    "descripcion": "Set de anillos y brochelet negro decorado con diamantes de imitación. El producto se vendió en línea, en particular a través de Amazon.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -87,15 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00463/21",
-   "ml:babeyond:asin-b07537mj5bx000t0uwed"
+   "ml:babeyond:asin-b07537mj5b",
+   "ml:babeyond:x000t0uwed"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f0fb25b2e99b9043"
+  "enriquecido": true,
+  "hashContenido": "41b33dbb95a1362f"
  },
  "slug": "conjunto-de-anillos-y-abrazaderas-babeyond-safety-gate-10003268"
 }

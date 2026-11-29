@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-28"
  },
  "categoria": {
   "literal": "Artículos de puericultura y equipamiento infantil",
@@ -27,15 +27,13 @@
     "JANÉ"
    ],
    "modelos": [
-    "code 6801 and 6802",
-    "depending on the color – Т.01",
-    "Т.25",
-    "Т.83"
+    "code 6801 and 6802, depending on the color – Т.01, Т.25, Т.83"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Cama cama/cuna de dormir para bebés de hasta 9 kg. El producto se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalaje de cartón"
   }
  ],
  "riesgo": {
@@ -65,7 +63,9 @@
   "ccaa": [],
   "paisNotificante": "Bulgaria",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,16 +84,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00472/21",
-   "mm:jane:code-6801-and-6802",
-   "mm:jane:depending-on-the-color-01"
+   "mm:jane:code-6801-and-6802-depending-on-the-color-01-25-83"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a0e757e0150df14d"
+  "enriquecido": true,
+  "hashContenido": "d1b7062c4f28aaed"
  },
  "slug": "cama-de-noche-jane-safety-gate-10003451"
 }

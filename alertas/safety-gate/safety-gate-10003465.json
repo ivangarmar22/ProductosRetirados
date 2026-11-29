@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e2*2007/46*0130*21",
-    "Type: X"
+    "e2*2007/46*0130*21, Type: X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 February 2018 and 24 April 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismo/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 1 February 2018 and 24 April 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 1 February 2018 and 24 April 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00479/21",
-   "mm:mercedes-benz:e2-2007-46-0130-21",
-   "mm:mercedes-benz:type-x"
+   "mm:mercedes-benz:e2-2007-46-0130-21-type-x",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-1-february-2018-and-24-april-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6dd6b415c7dc42bf"
+  "enriquecido": true,
+  "hashContenido": "de79eabc262e1175"
  },
  "slug": "turismo-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10003465"
 }

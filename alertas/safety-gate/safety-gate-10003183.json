@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-25"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -24,7 +24,8 @@
   {
    "nombre": "N95/FFP2 respirator, N95/FFP2 mask",
    "marcas": [
-    "ELIS SHPK, myfixmask"
+    "ELIS SHPK",
+    "myfixmask"
    ],
    "modelos": [
     "001",
@@ -36,7 +37,8 @@
     "3901501930049"
    ],
    "descripcion": "Máscara protectora de filtración respiratoria de la mitad de la cara. Los modelos 001 y 002 no pueden distinguirse entre sí sobre la base del etiquetado impreso o de los códigos de barras. Además, las etiquetas de las máscaras difieren de una máscara a otra y no son uniformes. El producto también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Las máscaras se suministran en cajas de 20 bajo EAN 3901501930018 y se embalan en envases de plástico individuales con el código EAN 3901501930049."
   }
  ],
  "riesgo": {
@@ -115,16 +117,18 @@
    "ref:A12/00418/21",
    "ean:3901501930018",
    "ean:3901501930049",
-   "mm:elis-shpk-myfixmask:001",
-   "mm:elis-shpk-myfixmask:002"
+   "mm:elis-shpk:001",
+   "mm:elis-shpk:002",
+   "mm:myfixmask:001",
+   "mm:myfixmask:002"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4a746858915825c7"
+  "enriquecido": true,
+  "hashContenido": "537d8b1d1a3e0ae3"
  },
  "slug": "mascara-de-filtro-de-particulas-elis-shpk-myfixmask-safety-gate-10003183"
 }

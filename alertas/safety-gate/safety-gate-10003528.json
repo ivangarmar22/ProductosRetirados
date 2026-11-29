@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,22 +27,17 @@
     "CITROEN"
    ],
    "modelos": [
-    "e2*2007/46*0252*",
-    "*0254*",
-    "*0256*",
-    "e3*2001/116*0234*",
-    "*0046*",
-    "e3*2007/46*0046*",
-    "*0051*",
-    "Types: YB",
-    "YC",
-    "YD",
-    "Y"
+    "e2*2007/46*0252*, *0254*, *0256*, e3*2001/116*0234*, *0046*, e3*2007/46*0046*, *0051*, Types: YB, YC, YD, Y"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between April and June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between April and June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between April and June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,7 +67,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -82,22 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00527/21",
-   "mm:citroen:e2-2007-46-0252",
-   "mm:citroen:0254",
-   "mm:citroen:0256",
-   "mm:citroen:e3-2001-116-0234",
-   "mm:citroen:0046",
-   "mm:citroen:e3-2007-46-0046",
-   "mm:citroen:0051",
-   "mm:citroen:types-yb"
+   "mm:citroen:e2-2007-46-0252-0254-0256-e3-2001-116-0234-0046-e3-2007-46-0046-0051-types-yb-yc-yd-y",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-april-and-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c1666d19a474d8dc"
+  "enriquecido": true,
+  "hashContenido": "4f52fb9de3900eda"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-citroen-safety-gate-10003528"
 }

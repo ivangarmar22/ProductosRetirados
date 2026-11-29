@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e4*2007/46*1162*04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 July and 30 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: ATK 412",
-   "fechasTexto": "The affected vehicles were manufactured between 1 July and 30 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1 July and 30 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,13 @@
   "ccaa": [],
   "paisNotificante": "Rumanía",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "GR",
+   "LU",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00511/21",
-   "mm:suzuki:e4-2007-46-1162-04"
+   "mm:suzuki:e4-2007-46-1162-04",
+   "ml:suzuki:the-affected-vehicles-were-manufactured-between-1-july-and-30-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "978cf4b3e71db903"
+  "enriquecido": true,
+  "hashContenido": "5214c256f8762a9c"
  },
  "slug": "turismos-suzuki-safety-gate-10003511"
 }
