@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-02"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "MICUL FERMIER"
    ],
    "modelos": [
-    "QGD3-120-1.1",
-    "GF-0705 (on hte packagong)"
+    "QGD3-120-1.1; GF-0705 (on hte packagong)"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Bomba sumergible cilíndrica con cubierta de acero inoxidable; clase I. El producto se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón colorida."
   }
  ],
  "riesgo": {
@@ -102,16 +102,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00800/21",
-   "mm:micul-fermier:qgd3-120-1-1",
-   "mm:micul-fermier:gf-0705-on-hte-packagong"
+   "mm:micul-fermier:qgd3-120-1-1-gf-0705-on-hte-packagong"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8aae15736be535ff"
+  "enriquecido": true,
+  "hashContenido": "a848ea12528c08b1"
  },
  "slug": "bomba-sumergible-micul-fermier-safety-gate-10003824"
 }

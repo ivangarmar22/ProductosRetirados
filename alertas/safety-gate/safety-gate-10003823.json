@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e5*2007/46*0125 e5*2007/46*0092 e5*2007/46*1055 e5*2007/46*1054"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 October and 2 November 2020, and on 12 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 26 October and 2 November 2020, and on 12 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 26 October and 2 November 2020, and on 12 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "GR",
+   "HU",
+   "IE",
+   "MT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00806/21",
-   "mm:land-rover:e5-2007-46-0125-e5-2007-46-0092-e5-2007-46-1055-e5-2007-46-1054"
+   "mm:land-rover:e5-2007-46-0125-e5-2007-46-0092-e5-2007-46-1055-e5-2007-46-1054",
+   "ml:land-rover:the-affected-vehicles-were-manufactured-between-26-october-and-2-november-2020-and-on-12-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "52f863f9975fb2fb"
+  "enriquecido": true,
+  "hashContenido": "35701012acc72d7a"
  },
  "slug": "turismos-land-rover-safety-gate-10003823"
 }

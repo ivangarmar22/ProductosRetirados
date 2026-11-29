@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Audi"
    ],
    "modelos": [
-    "e1*2007/46*1900*",
-    "e1*2007/46*2038*",
-    "Type: F3"
+    "e1*2007/46*1900*, e1*2007/46*2038*, Type: F3"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 February and 31 March 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 1 February and 31 March 2021"
+   "fechasTexto": "The affected vehicles were manufactured between 1 February and 31 March 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00679/21",
-   "mm:audi:e1-2007-46-1900",
-   "mm:audi:e1-2007-46-2038",
-   "mm:audi:type-f3"
+   "mm:audi:e1-2007-46-1900-e1-2007-46-2038-type-f3",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-1-february-and-31-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e697ccf3b98bf73f"
+  "enriquecido": true,
+  "hashContenido": "7562bcab77e4c014"
  },
  "slug": "turismos-audi-safety-gate-10003698"
 }

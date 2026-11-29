@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-05-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Ford"
    ],
    "modelos": [
-    "e13*2007/46*1911*08",
-    "Type: DEH"
+    "e13*2007/46*1911*08, Type: DEH"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 25 June and 30 November 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo eléctrico híbrido suave (mHEV)",
-   "fechasTexto": "The affected vehicles were manufactured between 25 June and 30 November 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 25 June and 30 November 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +69,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,16 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00616/21",
-   "mm:ford:e13-2007-46-1911-08",
-   "mm:ford:type-deh"
+   "mm:ford:e13-2007-46-1911-08-type-deh",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-25-june-and-30-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "df9cf9a71f18df6b"
+  "enriquecido": true,
+  "hashContenido": "5f399ed765a6cf15"
  },
  "slug": "turismos-ford-safety-gate-10003624"
 }

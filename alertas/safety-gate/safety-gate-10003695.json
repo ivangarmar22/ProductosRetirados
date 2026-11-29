@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Pössl"
    ],
    "modelos": [
-    "Types: EG/DKC 002",
-    "EG/DKC 001",
-    "e1*2007/46*1781* 00-01",
-    "e1*KS07/46*0061*00-01"
+    "Types: EG/DKC 002, EG/DKC 001",
+    "e1*2007/46*1781* 00-01 , e1*KS07/46*0061*00-01"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 May 2017 and 31 July 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Casa móvil/van de camping",
-   "fechasTexto": "The affected vehicles were manufactured between 1 May 2017 and 31 July 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 1 May 2017 and 31 July 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,18 +78,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00681/21",
-   "mm:possl:types-eg-dkc-002",
-   "mm:possl:eg-dkc-001",
-   "mm:possl:e1-2007-46-1781-00-01",
-   "mm:possl:e1-ks07-46-0061-00-01"
+   "mm:possl:types-eg-dkc-002-eg-dkc-001",
+   "mm:possl:e1-2007-46-1781-00-01-e1-ks07-46-0061-00-01",
+   "ml:possl:the-affected-vehicles-were-manufactured-between-1-may-2017-and-31-july-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1f8c2371814d1928"
+  "enriquecido": true,
+  "hashContenido": "9669f0a952baad55"
  },
  "slug": "autocaravanas-possl-safety-gate-10003695"
 }

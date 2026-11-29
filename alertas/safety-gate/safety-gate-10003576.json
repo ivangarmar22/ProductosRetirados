@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-11"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -33,7 +33,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Interruptor de cerámica, colores: negro o blanco.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR",
+   "IE",
+   "MT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,11 +100,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2bd376de96034b23"
+  "enriquecido": true,
+  "hashContenido": "6a6c6bd9fd67360b"
  },
  "slug": "interruptor-de-ceramica-zara-home-safety-gate-10003576"
 }

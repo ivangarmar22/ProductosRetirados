@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-27"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "Kemei"
    ],
    "modelos": [
-    "3365 (on the product)",
-    "KM-3365 (on the packaging)"
+    "3365 (on the product), KM-3365 (on the packaging)"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Secador de pelo plegable blanco y púrpura.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón colorida"
   }
  ],
  "riesgo": {
@@ -93,16 +93,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00742/21",
-   "mm:kemei:3365-on-the-product",
-   "mm:kemei:km-3365-on-the-packaging"
+   "mm:kemei:3365-on-the-product-km-3365-on-the-packaging"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f4defdf8206c9c19"
+  "enriquecido": true,
+  "hashContenido": "ea1d48a223f46054"
  },
  "slug": "secador-de-pelo-kemei-safety-gate-10003718"
 }

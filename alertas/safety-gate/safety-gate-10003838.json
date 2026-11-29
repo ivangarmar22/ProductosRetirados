@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-03"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "LOT: 2020/4/21MFG: 20042101"
+     "numero": "LOT: 2020/4/21"
+    },
+    {
+     "numero": "MFG: 20042101"
     }
    ],
    "ean": [],
    "descripcion": "Máscara protectora de filtración respiratoria de la mitad de la cara",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Las máscaras se venden selladas en un embalaje de papel/plástico, seis por paquete. La información del producto (marca, modelo, empresa, instrucciones de uso) se muestra en letras negras sobre un fondo blanco con marcas verdes en la parte posterior."
   }
  ],
  "riesgo": {
@@ -94,15 +98,16 @@
   "claves": [
    "ref:A12/00785/21",
    "mm:mdwayson:md-pm001",
-   "ml:mdwayson:lot-2020-4-21mfg-20042101"
+   "ml:mdwayson:lot-2020-4-21",
+   "ml:mdwayson:mfg-20042101"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4a936a9a124b04ff"
+  "enriquecido": true,
+  "hashContenido": "1bcbc740f9a22e19"
  },
  "slug": "mascara-kn95-mascara-protectora-desechable-mdwayson-safety-gate-10003838"
 }

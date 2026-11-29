@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "E7 55R-011616"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected units were manufactured from 15 July 2015 to 18 November 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "La barra de remolque se vende como parte del vehículo, que se puede adaptar, entre otros, a los turismos Mercedes-Benz GLC.",
-   "fechasTexto": "The affected units were manufactured from 15 July 2015 to 18 November 2020"
+   "fechasTexto": "The affected units were manufactured from 15 July 2015 to 18 November 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Hungría",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00746/21",
-   "mm:acps:e7-55r-011616"
+   "mm:acps:e7-55r-011616",
+   "ml:acps:the-affected-units-were-manufactured-from-15-july-2015-to-18-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0e437a30afeb1e73"
+  "enriquecido": true,
+  "hashContenido": "6ca375836f14f737"
  },
  "slug": "parte-del-vehiculo-acps-safety-gate-10003650"
 }

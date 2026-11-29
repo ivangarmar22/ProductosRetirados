@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-07-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Chrysler"
    ],
    "modelos": [
-    "e11*2001/116*0141*21",
-    "Type: LX"
+    "e11*2001/116*0141*21, Type: LX"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 31 May 2014 and 10 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 31 May 2014 and 10 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 31 May 2014 and 10 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,16 +77,16 @@
  "dedup": {
   "claves": [
    "ref:INFO/00120/21",
-   "mm:chrysler:e11-2001-116-0141-21",
-   "mm:chrysler:type-lx"
+   "mm:chrysler:e11-2001-116-0141-21-type-lx",
+   "ml:chrysler:the-affected-vehicles-were-manufactured-between-31-may-2014-and-10-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "949d370135b12c0f"
+  "enriquecido": true,
+  "hashContenido": "31780014cf45166b"
  },
  "slug": "turismos-chrysler-safety-gate-10003798"
 }

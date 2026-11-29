@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-06"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,12 +29,19 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "L1 05-2021M1 10-2020N1 05-2021"
+     "numero": "L1 05-2021"
+    },
+    {
+     "numero": "M1 10-2020"
+    },
+    {
+     "numero": "N1 05-2021"
     }
    ],
    "ean": [],
    "descripcion": "Viales de 5 ml, con etiqueta blanca y negra con las palabras: MS Elasticidad y firmeza de control de estiramiento",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón que contiene cinco viales blancos de 5 ml, con un texto multilingüe de color gris y azul que indica: MesoStyle Stretch Control Elasticidad y firmeza, cara y cuerpo."
   }
  ],
  "riesgo": {
@@ -83,15 +90,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00594/21",
-   "ml:mesostyle-stretch-control:l1-05-2021m1-10-2020n1-05-2021"
+   "ml:mesostyle-stretch-control:l1-05-2021",
+   "ml:mesostyle-stretch-control:m1-10-2020",
+   "ml:mesostyle-stretch-control:n1-05-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4f773851318f992f"
+  "enriquecido": true,
+  "hashContenido": "f05ae1dac821ecf9"
  },
  "slug": "crema-para-la-piel-mesostyle-stretch-control-safety-gate-10003188"
 }

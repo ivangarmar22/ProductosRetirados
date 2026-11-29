@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,23 +27,18 @@
     "Opel"
    ],
    "modelos": [
-    "Types: MR",
-    "MS",
-    "MW",
-    "MV",
-    "e1*2007/46*0362*24",
-    "*25",
-    "e1*2007/46*0471*22",
-    "*23",
-    "e1*2007/46*0579*12",
-    "*13",
-    "e1*2007/46*0580*13",
-    "*14"
+    "Types: MR, MS, MW, MV",
+    "e1*2007/46*0362*24, *25, e1*2007/46*0471*22, *23, e1*2007/46*0579*12, *13, e1*2007/46*0580*13, *14"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 5 June and 22 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 5 June and 22 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 5 June and 22 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +70,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "PL",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,19 +84,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00621/21",
-   "mm:opel:types-mr",
-   "mm:opel:e1-2007-46-0362-24",
-   "mm:opel:e1-2007-46-0471-22",
-   "mm:opel:e1-2007-46-0579-12",
-   "mm:opel:e1-2007-46-0580-13"
+   "mm:opel:types-mr-ms-mw-mv",
+   "mm:opel:e1-2007-46-0362-24-25-e1-2007-46-0471-22-23-e1-2007-46-0579-12-13-e1-2007-46-0580-13-14",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-5-june-and-22-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c04692ad629ee378"
+  "enriquecido": true,
+  "hashContenido": "cc800872a9c59977"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-opel-safety-gate-10003642"
 }

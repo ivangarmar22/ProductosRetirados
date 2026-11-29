@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,17 @@
     "Porsche"
    ],
    "modelos": [
-    "e13*2007/46*0992*11",
-    "e13*KS07/46*1613*03",
-    "e13*KS07/46*0991*02",
-    "Types: 992",
-    "991R",
-    "991H"
+    "e13*2007/46*0992*11, e13*KS07/46*1613*03, e13*KS07/46*0991*02, Types: 992, 991R, 991H"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 August 2019 and 27 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 20 August 2019 and 27 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 20 August 2019 and 27 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00856/21",
-   "mm:porsche:e13-2007-46-0992-11",
-   "mm:porsche:e13-ks07-46-1613-03",
-   "mm:porsche:e13-ks07-46-0991-02",
-   "mm:porsche:types-992",
-   "mm:porsche:991r",
-   "mm:porsche:991h"
+   "mm:porsche:e13-2007-46-0992-11-e13-ks07-46-1613-03-e13-ks07-46-0991-02-types-992-991r-991h",
+   "ml:porsche:the-affected-vehicles-were-manufactured-between-20-august-2019-and-27-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2d71ef0d804e13e8"
+  "enriquecido": true,
+  "hashContenido": "79da53e4cd5dd658"
  },
  "slug": "turismos-porsche-safety-gate-10003856"
 }

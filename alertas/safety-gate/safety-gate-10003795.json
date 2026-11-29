@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-07-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Jeep"
    ],
    "modelos": [
-    "e4*2007/46*0186*24",
-    "Type: WK"
+    "e4*2007/46*0186*24, Type: WK"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 31 May 2014 and 10 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 31 May 2014 and 10 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 31 May 2014 and 10 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "LU",
+   "RO"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +81,16 @@
  "dedup": {
   "claves": [
    "ref:INFO/00118/21",
-   "mm:jeep:e4-2007-46-0186-24",
-   "mm:jeep:type-wk"
+   "mm:jeep:e4-2007-46-0186-24-type-wk",
+   "ml:jeep:the-affected-vehicles-were-manufactured-between-31-may-2014-and-10-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2ad1deebac56d271"
+  "enriquecido": true,
+  "hashContenido": "1785aa3811e797e0"
  },
  "slug": "turismos-jeep-safety-gate-10003795"
 }

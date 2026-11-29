@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Humbaur"
    ],
    "modelos": [
-    "Type approval numbers: e1*2007/46*0082*",
-    "e1*2007/46*0281*",
-    "Types: KFZ-Transporter",
-    "HA EA G"
+    "Type approval numbers: e1*2007/46*0082*, e1*2007/46*0281*,",
+    "Types: KFZ-Transporter, HA EA G"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected units were manufactured in 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Remolque de caja",
-   "fechasTexto": "The affected units were manufactured in 2020."
+   "fechasTexto": "The affected units were manufactured in 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +80,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00744/21",
-   "mm:humbaur:type-approval-numbers-e1-2007-46-0082",
-   "mm:humbaur:e1-2007-46-0281",
-   "mm:humbaur:types-kfz-transporter",
-   "mm:humbaur:ha-ea-g"
+   "mm:humbaur:type-approval-numbers-e1-2007-46-0082-e1-2007-46-0281",
+   "mm:humbaur:types-kfz-transporter-ha-ea-g",
+   "ml:humbaur:the-affected-units-were-manufactured-in-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "26950306a202ad77"
+  "enriquecido": true,
+  "hashContenido": "371c905dccf8734c"
  },
  "slug": "remolque-humbaur-safety-gate-10003633"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2001/116*0501*35-*37",
-    "e1*2007/46*1560*09-*11",
-    "e1*2007/46*1818*01-*02",
-    "Types: 212",
-    "R1ES",
-    "R1ECLS"
+    "e1*2001/116*0501*35-*37, e1*2007/46*1560*09-*11, e1*2007/46*1818*01-*02, Types: 212, R1ES, R1ECLS"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 and 17 October 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos de clase e y CLS, modelos BR 213 y 257, equipados con un motor diésel de 4 cilindros OM654.",
-   "fechasTexto": "The affected vehicles were manufactured between 12 and 17 October 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 12 and 17 October 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -82,20 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00598/21",
-   "mm:mercedes-benz:e1-2001-116-0501-35-37",
-   "mm:mercedes-benz:e1-2007-46-1560-09-11",
-   "mm:mercedes-benz:e1-2007-46-1818-01-02",
-   "mm:mercedes-benz:types-212",
-   "mm:mercedes-benz:r1es",
-   "mm:mercedes-benz:r1ecls"
+   "mm:mercedes-benz:e1-2001-116-0501-35-37-e1-2007-46-1560-09-11-e1-2007-46-1818-01-02-types-212-r1es-r1ecls",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-12-and-17-october-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "54592550c7aa49d4"
+  "enriquecido": true,
+  "hashContenido": "48cf5b6d2fd16bff"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003606"
 }

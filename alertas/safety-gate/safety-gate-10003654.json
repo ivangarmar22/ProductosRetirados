@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Nissan"
    ],
    "modelos": [
-    "e2*2007/46*0137*21",
-    "Type: M1"
+    "e2*2007/46*0137*21, Type: M1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2 January 2018 and 25 April 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 2 January 2018 and 25 April 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 2 January 2018 and 25 April 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "LU",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00654/21",
-   "mm:nissan:e2-2007-46-0137-21",
-   "mm:nissan:type-m1"
+   "mm:nissan:e2-2007-46-0137-21-type-m1",
+   "ml:nissan:the-affected-vehicles-were-manufactured-between-2-january-2018-and-25-april-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "69bb4b21f6174fca"
+  "enriquecido": true,
+  "hashContenido": "d847917f46aab585"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-nissan-safety-gate-10003654"
 }

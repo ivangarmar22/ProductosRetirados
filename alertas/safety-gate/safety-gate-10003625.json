@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,19 @@
     "Renault"
    ],
    "modelos": [
-    "Types: MA",
-    "VA",
-    "MB",
-    "VB",
-    "e2*2007/46*0016*34 - 39",
-    "e2*2007/46*0047*33 - 34",
-    "e2*2007/46*0019*35 - 36",
-    "e2*2007/46*0049*25 - 38"
+    "Types: MA, VA, MB, VB",
+    "e2*2007/46*0016*34 - 39, e2*2007/46*0047*33 - 34",
+    "e2*2007/46*0019*35 - 36, e2*2007/46*0049*25 - 38,"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 3 June and 8 September 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 3 June and 8 September 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 3 June and 8 September 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +71,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,19 +89,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00617/21",
-   "mm:renault:types-ma",
-   "mm:renault:e2-2007-46-0016-34-39",
-   "mm:renault:e2-2007-46-0047-33-34",
-   "mm:renault:e2-2007-46-0019-35-36",
-   "mm:renault:e2-2007-46-0049-25-38"
+   "mm:renault:types-ma-va-mb-vb",
+   "mm:renault:e2-2007-46-0016-34-39-e2-2007-46-0047-33-34",
+   "mm:renault:e2-2007-46-0019-35-36-e2-2007-46-0049-25-38",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-3-june-and-8-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bb889fb0ab3400db"
+  "enriquecido": true,
+  "hashContenido": "cd8ee321e1d78bef"
  },
  "slug": "turismos-renault-safety-gate-10003625"
 }

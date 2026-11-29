@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2007/46*1760*02 - *04",
-    "Type: KL3A4"
+    "e1*2007/46*1760*02 - *04, Type: KL3A4"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 November 2019 and 8 September 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 20 November 2019 and 8 September 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 20 November 2019 and 8 September 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "HU"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00854/21",
-   "mm:mercedes-benz:e1-2007-46-1760-02-04",
-   "mm:mercedes-benz:type-kl3a4"
+   "mm:mercedes-benz:e1-2007-46-1760-02-04-type-kl3a4",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-20-november-2019-and-8-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ef33561403bbcc0b"
+  "enriquecido": true,
+  "hashContenido": "68ec08b87a327563"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10003855"
 }

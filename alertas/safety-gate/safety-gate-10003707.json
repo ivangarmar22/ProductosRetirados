@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-07-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 December 2012 and 17 January 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 19 December 2012 and 17 January 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 19 December 2012 and 17 January 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00678/21",
-   "mm:jeep:individual-approval"
+   "mm:jeep:individual-approval",
+   "ml:jeep:the-affected-vehicles-were-manufactured-between-19-december-2012-and-17-january-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0d4cc54bbf4d73dc"
+  "enriquecido": true,
+  "hashContenido": "3a059d53eef7523a"
  },
  "slug": "turismos-jeep-safety-gate-10003707"
 }

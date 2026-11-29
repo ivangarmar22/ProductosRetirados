@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "S50: between 17 May 2006 and 6 June 2008; Y50: between 3 April 2006 and 12 March 2010"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "S50: between 17 May 2006 and 6 June 2008; Y50: between 3 April 2006 and 12 March 2010"
+   "fechasTexto": "S50: between 17 May 2006 and 6 June 2008; Y50: between 3 April 2006 and 12 March 2010",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "GR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,15 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00602/21",
-   "mm:infiniti:type-approval-number-individual-approval"
+   "mm:infiniti:type-approval-number-individual-approval",
+   "ml:infiniti:s50-between-17-may-2006-and-6-june-2008-y50-between-3-april-2006-and-12-march-2010"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dbdcd437fb469b38"
+  "enriquecido": true,
+  "hashContenido": "9f7cbed1b316403f"
  },
  "slug": "turismos-infiniti-safety-gate-10003479"
 }

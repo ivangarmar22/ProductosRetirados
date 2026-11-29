@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-01"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -33,7 +33,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Set compuesto por un banco de energía y su cargador, adecuado para alimentar ordenadores portátiles.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón."
   }
  ],
  "riesgo": {
@@ -63,7 +64,12 @@
   "ccaa": [],
   "paisNotificante": "Finlandia",
   "paisOrigen": "Países Bajos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "LV",
+   "PL",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,11 +101,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ed6504e6366cfe04"
+  "enriquecido": true,
+  "hashContenido": "f99332cc7ef3db4b"
  },
  "slug": "banco-de-energia-xtorm-safety-gate-10003850"
 }

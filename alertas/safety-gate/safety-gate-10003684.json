@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Can-am"
    ],
    "modelos": [
-    "e13*167/2013*00124*04",
-    "e13*167/2013*00123*04"
+    "e13*167/2013*00124*04, e13*167/2013*00123*04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de cuatro ruedas todo terreno",
-   "fechasTexto": "2021"
+   "fechasTexto": "2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "México",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "FR",
+   "IE",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -82,16 +94,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00671/21",
-   "mm:can-am:e13-167-2013-00124-04",
-   "mm:can-am:e13-167-2013-00123-04"
+   "mm:can-am:e13-167-2013-00124-04-e13-167-2013-00123-04",
+   "ml:can-am:2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "268978ca360086a1"
+  "enriquecido": true,
+  "hashContenido": "ec317116b9b8cee5"
  },
  "slug": "vehiculo-de-cuatro-ruedas-todo-terreno-can-am-safety-gate-10003684"
 }

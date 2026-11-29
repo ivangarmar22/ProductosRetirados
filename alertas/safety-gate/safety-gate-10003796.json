@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "VW"
    ],
    "modelos": [
-    "Type: 3C",
-    "3H",
-    "e1*2001/116*0307*62 -*68",
-    "e1*2007/46*1725*13 - *17"
+    "Type: 3C, 3H",
+    "e1*2001/116*0307*62 -*68, e1*2007/46*1725*13 - *17"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 10 March 2020 and 29 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 10 March 2020 and 29 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 10 March 2020 and 29 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "IS",
+   "PL",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +91,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00804/21",
-   "mm:vw:type-3c",
-   "mm:vw:e1-2001-116-0307-62-68",
-   "mm:vw:e1-2007-46-1725-13-17"
+   "mm:vw:type-3c-3h",
+   "mm:vw:e1-2001-116-0307-62-68-e1-2007-46-1725-13-17",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-10-march-2020-and-29-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c4a58396f09be052"
+  "enriquecido": true,
+  "hashContenido": "cc8f6bcf6a7be86a"
  },
  "slug": "turismos-vw-safety-gate-10003796"
 }

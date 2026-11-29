@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2001/116*0457*43 -*48",
-    "Type: 204K"
+    "e1*2001/116*0457*43 -*48, Type: 204K"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 and 24 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: BR 205, modelo con un gran depósito de combustible.",
-   "fechasTexto": "The affected vehicles were manufactured between 22 and 24 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 22 and 24 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00802/21",
-   "mm:mercedes-benz:e1-2001-116-0457-43-48",
-   "mm:mercedes-benz:type-204k"
+   "mm:mercedes-benz:e1-2001-116-0457-43-48-type-204k",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-22-and-24-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bd3ac29f4e5c9a80"
+  "enriquecido": true,
+  "hashContenido": "bbb3deab4fee8c84"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003845"
 }

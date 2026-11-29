@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Toyota, Lexus"
    ],
    "modelos": [
-    "Toyota: e6*2001/116*0112*07",
-    "Type: J20(a)",
-    "Lexus: Individual approval"
+    "Toyota: e6*2001/116*0112*07, Type: J20(a), Lexus: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 18 December 2012 to 9 February 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 18 December 2012 to 9 February 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 18 December 2012 to 9 February 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00729/21",
-   "mm:toyota-lexus:toyota-e6-2001-116-0112-07",
-   "mm:toyota-lexus:type-j20-a",
-   "mm:toyota-lexus:lexus-individual-approval"
+   "mm:toyota-lexus:toyota-e6-2001-116-0112-07-type-j20-a-lexus-individual-approval",
+   "ml:toyota-lexus:the-affected-vehicles-were-manufactured-between-18-december-2012-to-9-february-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5a05c2ceabe55f61"
+  "enriquecido": true,
+  "hashContenido": "c2fd89874400e376"
  },
  "slug": "coche-de-pasajeros-toyota-lexus-safety-gate-10003741"
 }

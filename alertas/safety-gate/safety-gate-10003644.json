@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Models: UGE-232",
-    "UGE-453",
-    "Type-approval numbers: e1*2007/46*1215*14",
-    "e1*2007/46*1216*15"
+    "Models: UGE-232, UGE-453",
+    "Type-approval numbers: e1*2007/46*1215*14, e1*2007/46*1216*15"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "15 December 2020 to 3 February 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Tractor",
-   "fechasTexto": "15 December 2020 to 3 February 2021"
+   "fechasTexto": "15 December 2020 to 3 February 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,18 +78,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00608/21",
-   "mm:mercedes-benz:models-uge-232",
-   "mm:mercedes-benz:uge-453",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1215-14",
-   "mm:mercedes-benz:e1-2007-46-1216-15"
+   "mm:mercedes-benz:models-uge-232-uge-453",
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1215-14-e1-2007-46-1216-15",
+   "ml:mercedes-benz:15-december-2020-to-3-february-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "130df181b4dafed4"
+  "enriquecido": true,
+  "hashContenido": "0388764918956820"
  },
  "slug": "tractor-mercedes-benz-safety-gate-10003644"
 }

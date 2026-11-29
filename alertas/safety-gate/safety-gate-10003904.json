@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e1*2001/116*0430*78"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "March 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "March 2021"
+   "fechasTexto": "March 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00863/21",
-   "mm:audi:e1-2001-116-0430-78"
+   "mm:audi:e1-2001-116-0430-78",
+   "ml:audi:march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5a531b2b54bd1c34"
+  "enriquecido": true,
+  "hashContenido": "81fcd4b0399e14e0"
  },
  "slug": "turismos-audi-safety-gate-10003904"
 }

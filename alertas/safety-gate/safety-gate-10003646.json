@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2001/116*0501 *48 - *49",
-    "e1*2007/46*1560 *22- *23",
-    "Types: 212",
-    "R1ES"
+    "e1*2001/116*0501 *48 - *49, e1*2007/46*1560 *22- *23, Types: 212, R1ES"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 30 November and 1 December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: BR 213",
-   "fechasTexto": "The affected vehicles were manufactured between 30 November and 1 December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 30 November and 1 December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,18 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00647/21",
-   "mm:mercedes-benz:e1-2001-116-0501-48-49",
-   "mm:mercedes-benz:e1-2007-46-1560-22-23",
-   "mm:mercedes-benz:types-212",
-   "mm:mercedes-benz:r1es"
+   "mm:mercedes-benz:e1-2001-116-0501-48-49-e1-2007-46-1560-22-23-types-212-r1es",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-30-november-and-1-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8901326d7b11c8fc"
+  "enriquecido": true,
+  "hashContenido": "429483619ebe58fd"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003646"
 }

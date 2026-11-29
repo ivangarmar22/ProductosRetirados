@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "SIARR/Westfalia- Automotive"
    ],
    "modelos": [
-    "E13*55R01/07*4036*04",
-    "Towing device type 315 226 - class A50-X"
+    "E13*55R01/07*4036*04, Towing device type 315 226 - class A50-X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "7 September 2020 to 7 January 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Sistema de remolque",
-   "fechasTexto": "7 September 2020 to 7 January 2021"
+   "fechasTexto": "7 September 2020 to 7 January 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "FR",
+   "IE",
+   "PL",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00726/21",
-   "mm:siarr-westfalia-automotive:e13-55r01-07-4036-04",
-   "mm:siarr-westfalia-automotive:towing-device-type-315-226-class-a50-x"
+   "mm:siarr-westfalia-automotive:e13-55r01-07-4036-04-towing-device-type-315-226-class-a50-x",
+   "ml:siarr-westfalia-automotive:7-september-2020-to-7-january-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "890981f5da66f0f5"
+  "enriquecido": true,
+  "hashContenido": "8afe5634c5b9329d"
  },
  "slug": "sistema-de-remolque-siarr-westfalia-automotive-safety-gate-10003679"
 }

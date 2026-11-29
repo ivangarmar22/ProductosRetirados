@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-29"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "Gemei"
    ],
    "modelos": [
-    "GM-1776 (on the product)",
-    "R19221-19 (on the packaging)"
+    "GM-1776 (on the product); R19221-19 (on the packaging)"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Secador de pelo negro con parte reductor de aire desmontable.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalaje: caja de cartón colorida."
   }
  ],
  "riesgo": {
@@ -97,16 +97,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00592/21",
-   "mm:gemei:gm-1776-on-the-product",
-   "mm:gemei:r19221-19-on-the-packaging"
+   "mm:gemei:gm-1776-on-the-product-r19221-19-on-the-packaging"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a04a64848b9ce736"
+  "enriquecido": true,
+  "hashContenido": "1f7b5efd313a4199"
  },
  "slug": "secador-de-pelo-gemei-safety-gate-10003614"
 }

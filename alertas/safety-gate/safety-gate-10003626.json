@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Continental"
    ],
    "modelos": [
-    "E4-02103967",
-    "E4-0013522",
-    "E4-0034499",
-    "Types: 315/35 R 22 111 Y TL XL",
-    "LT 235/85 R 16 120S TL",
-    "LT 265/70 R 17 121Q TL"
+    "E4-02103967, E4-0013522, E4-0034499",
+    "Types: 315/35 R 22 111 Y TL XL , LT 235/85 R 16 120S TL, LT 265/70 R 17 121Q TL"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Calendar week 51/2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Neumático de automóvil, número de artículo 03588080000.",
-   "fechasTexto": "Calendar week 51/2018"
+   "fechasTexto": "Calendar week 51/2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -82,20 +83,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00618/21",
-   "mm:continental:e4-02103967",
-   "mm:continental:e4-0013522",
-   "mm:continental:e4-0034499",
-   "mm:continental:types-315-35-r-22-111-y-tl-xl",
-   "mm:continental:lt-235-85-r-16-120s-tl",
-   "mm:continental:lt-265-70-r-17-121q-tl"
+   "mm:continental:e4-02103967-e4-0013522-e4-0034499",
+   "mm:continental:types-315-35-r-22-111-y-tl-xl-lt-235-85-r-16-120s-tl-lt-265-70-r-17-121q-tl",
+   "ml:continental:calendar-week-51-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e1ac06c4a656d6fa"
+  "enriquecido": true,
+  "hashContenido": "a1d0404c240fd39d"
  },
  "slug": "neumatico-de-coche-continental-safety-gate-10003626"
 }

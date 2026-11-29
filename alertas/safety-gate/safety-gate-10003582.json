@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-03"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -24,7 +24,8 @@
   {
    "nombre": "Filtering Half Mask",
    "marcas": [
-    "CML, ML"
+    "CML",
+    "ML"
    ],
    "modelos": [
     "FFP2 JX95"
@@ -38,7 +39,8 @@
     "8403267623234"
    ],
    "descripcion": "Máscara de la mitad del filtro de partículas blancas, con marcado CE impreso.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un embalaje de cartón con 20 piezas, cada una de ellas empaquetada individualmente."
   }
  ],
  "riesgo": {
@@ -72,7 +74,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -108,16 +112,18 @@
   "claves": [
    "ref:A12/00580/21",
    "ean:8403267623234",
-   "mm:cml-ml:ffp2-jx95",
-   "ml:cml-ml:20201120"
+   "mm:cml:ffp2-jx95",
+   "ml:cml:20201120",
+   "mm:ml:ffp2-jx95",
+   "ml:ml:20201120"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "06354476c714b73a"
+  "enriquecido": true,
+  "hashContenido": "a9b3bcdd9fa6e093"
  },
  "slug": "mascara-de-filtro-de-particulas-cml-ml-safety-gate-10003582"
 }

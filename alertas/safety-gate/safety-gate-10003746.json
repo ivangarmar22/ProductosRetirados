@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-03-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "e2*2007/46*0624*10",
     "e2*2007/46*0625*11"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured from 19 February 2021 to 4 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured from 19 February 2021 to 4 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured from 19 February 2021 to 4 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "MT",
+   "PL",
+   "PT",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +90,16 @@
   "claves": [
    "ref:A12/00789/21",
    "mm:peugeot:e2-2007-46-0624-10",
-   "mm:peugeot:e2-2007-46-0625-11"
+   "mm:peugeot:e2-2007-46-0625-11",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-from-19-february-2021-to-4-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "37ee4391b4566ba1"
+  "enriquecido": true,
+  "hashContenido": "207c2604dfedc81b"
  },
  "slug": "coche-de-pasajeros-peugeot-safety-gate-10003746"
 }

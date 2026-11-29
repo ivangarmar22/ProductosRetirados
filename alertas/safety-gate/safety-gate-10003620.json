@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Audi"
    ],
    "modelos": [
-    "e1*2007/46*1801*",
-    "Type F2"
+    "e1*2007/46*1801*, Type F2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between December 2017 and December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between December 2017 and December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between December 2017 and December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,16 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00615/21",
-   "mm:audi:e1-2007-46-1801",
-   "mm:audi:type-f2"
+   "mm:audi:e1-2007-46-1801-type-f2",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-december-2017-and-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "35a7662120bf0f29"
+  "enriquecido": true,
+  "hashContenido": "766c6beae3e87d86"
  },
  "slug": "turismos-audi-safety-gate-10003620"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-06"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -24,7 +24,8 @@
   {
    "nombre": "100 ballons luxe colorés",
    "marcas": [
-    "ETS FERRY, FERRY JOUETS"
+    "ETS FERRY",
+    "FERRY JOUETS"
    ],
    "modelos": [
     "303205"
@@ -36,7 +37,8 @@
    ],
    "ean": [],
    "descripcion": "100 globos lisos, de varios colores.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Bolsa de plástico transparente que contiene los 100 globos."
   }
  ],
  "riesgo": {
@@ -85,16 +87,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00631/21",
-   "mm:ets-ferry-ferry-jouets:303205",
-   "ml:ets-ferry-ferry-jouets:3000-30-1920-10"
+   "mm:ets-ferry:303205",
+   "ml:ets-ferry:3000-30-1920-10",
+   "mm:ferry-jouets:303205",
+   "ml:ferry-jouets:3000-30-1920-10"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "572251ea9b300408"
+  "enriquecido": true,
+  "hashContenido": "12c107d2e079aaa6"
  },
  "slug": "globos-ets-ferry-ferry-jouets-safety-gate-10003449"
 }

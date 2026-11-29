@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "CITROEN"
    ],
    "modelos": [
-    "e2*2007/46*0642*01 to *11",
-    "Type: A"
+    "e2*2007/46*0642*01 to *11, Type: A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 18 July 2017 and 14 December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 18 July 2017 and 14 December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 18 July 2017 and 14 December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00645/21",
-   "mm:citroen:e2-2007-46-0642-01-to-11",
-   "mm:citroen:type-a"
+   "mm:citroen:e2-2007-46-0642-01-to-11-type-a",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-18-july-2017-and-14-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7ae81567718e8c9b"
+  "enriquecido": true,
+  "hashContenido": "deb4274eb0e0bea5"
  },
  "slug": "turismos-citroen-safety-gate-10003631"
 }

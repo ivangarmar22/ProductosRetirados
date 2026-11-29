@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-21"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "DGHL"
    ],
    "modelos": [
-    "RJQHAC20W-HLE",
-    "HL-E20 (on the label)"
+    "RJQHAC20W-HLE , HL-E20 (on the label)"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Pistola de pegamento azul con calefacción eléctrica.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalado en un blíster de plástico transparente con respaldo de cartón."
   }
  ],
  "riesgo": {
@@ -95,16 +95,15 @@
  "dedup": {
   "claves": [
    "ref:A11/00037/21",
-   "mm:dghl:rjqhac20w-hle",
-   "mm:dghl:hl-e20-on-the-label"
+   "mm:dghl:rjqhac20w-hle-hl-e20-on-the-label"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7cb958dda1d988ff"
+  "enriquecido": true,
+  "hashContenido": "2181466041fbd271"
  },
  "slug": "pistola-de-pegamento-dghl-safety-gate-10003775"
 }

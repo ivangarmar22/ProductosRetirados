@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -24,24 +24,22 @@
   {
    "nombre": "1, 5, 7, M5, Countryman",
    "marcas": [
-    "Bmw, Mini"
+    "Bmw",
+    "Mini"
    ],
    "modelos": [
-    "Types: G5L",
-    "G5K",
-    "7L",
-    "F5LM",
-    "FMX",
-    "e1*2007/46*1688",
-    "e1*2007/46*1750",
-    "e1*2007/46*0276",
-    "e1*2007/46*1828",
-    "e1*2007/46*1682"
+    "Types: G5L, G5K, 7L, F5LM, FMX",
+    "e1*2007/46*1688, e1*2007/46*1750, e1*2007/46*0276, e1*2007/46*1828, e1*2007/46*1682"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 8 July 2016 and 17 October 2017."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 8 July 2016 and 17 October 2017."
+   "fechasTexto": "The affected vehicles were manufactured between 8 July 2016 and 17 October 2017.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +69,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "IS",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,23 +92,20 @@
  "dedup": {
   "claves": [
    "ref:A12/00609/21",
-   "mm:bmw-mini:types-g5l",
-   "mm:bmw-mini:g5k",
-   "mm:bmw-mini:f5lm",
-   "mm:bmw-mini:fmx",
-   "mm:bmw-mini:e1-2007-46-1688",
-   "mm:bmw-mini:e1-2007-46-1750",
-   "mm:bmw-mini:e1-2007-46-0276",
-   "mm:bmw-mini:e1-2007-46-1828",
-   "mm:bmw-mini:e1-2007-46-1682"
+   "mm:bmw:types-g5l-g5k-7l-f5lm-fmx",
+   "mm:bmw:e1-2007-46-1688-e1-2007-46-1750-e1-2007-46-0276-e1-2007-46-1828-e1-2007-46-1682",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-8-july-2016-and-17-october-2017",
+   "mm:mini:types-g5l-g5k-7l-f5lm-fmx",
+   "mm:mini:e1-2007-46-1688-e1-2007-46-1750-e1-2007-46-0276-e1-2007-46-1828-e1-2007-46-1682",
+   "ml:mini:the-affected-vehicles-were-manufactured-between-8-july-2016-and-17-october-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c77df5d354086b0b"
+  "enriquecido": true,
+  "hashContenido": "3cc61868c50d92e0"
  },
  "slug": "turismos-bmw-mini-safety-gate-10003638"
 }

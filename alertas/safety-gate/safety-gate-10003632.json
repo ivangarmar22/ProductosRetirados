@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Peugeot"
    ],
    "modelos": [
-    "e2*2007/46*0534*00 to*12 and *14 to *16",
-    "Type: M"
+    "e2*2007/46*0534*00 to*12 and *14 to *16, Type: M"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 15 December 2016 and 19 December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 15 December 2016 and 19 December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 15 December 2016 and 19 December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00646/21",
-   "mm:peugeot:e2-2007-46-0534-00-to-12-and-14-to-16",
-   "mm:peugeot:type-m"
+   "mm:peugeot:e2-2007-46-0534-00-to-12-and-14-to-16-type-m",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-15-december-2016-and-19-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "97ea210433b645ef"
+  "enriquecido": true,
+  "hashContenido": "8cf505d9a9256d77"
  },
  "slug": "turismos-peugeot-safety-gate-10003632"
 }

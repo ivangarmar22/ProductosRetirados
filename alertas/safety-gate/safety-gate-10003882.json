@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-01"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "Sencor"
    ],
    "modelos": [
-    "EUE2",
-    "SFH 6010BL"
+    "EUE2 / SFH 6010BL"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Calentador de ventilador cubierto de plástico azul-blanco con control de temperatura sin pasos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón colorida."
   }
  ],
  "riesgo": {
@@ -63,7 +63,11 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "CZ",
+   "LV",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,16 +94,15 @@
  "dedup": {
   "claves": [
    "ref:A11/00040/21",
-   "mm:sencor:eue2",
-   "mm:sencor:sfh-6010bl"
+   "mm:sencor:eue2-sfh-6010bl"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "90db4bdb28d7242d"
+  "enriquecido": true,
+  "hashContenido": "4cfa3984e0d4e9b1"
  },
  "slug": "calentador-de-ventilador-sencor-safety-gate-10003882"
 }

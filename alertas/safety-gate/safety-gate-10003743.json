@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-13"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -32,7 +32,8 @@
     "5902734390899"
    ],
    "descripcion": "Un huevo (tamaño 60 mm) hecho de plástico que se rompe fácilmente, que contiene una figurina de dinosaurio hecha de material expandible.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "No hay embalaje."
   }
  ],
  "riesgo": {
@@ -64,7 +65,11 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "DK",
+   "LV"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -87,11 +92,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b41249e59639131c"
+  "enriquecido": true,
+  "hashContenido": "a8cebaba7e368d3d"
  },
  "slug": "juguete-expandible-growing-pet-jajo-safety-gate-10003743"
 }

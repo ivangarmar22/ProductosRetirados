@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,21 +28,22 @@
    ],
    "modelos": [
     "e1*168/2013*00149*00 /790 Adventure R 2019/EU/F9603S3",
-    "e1*168/2013*00149*00 /790 Adventure",
-    "orange 2019/EU/F9603S1",
-    "e1*168/2013*00149*00 /790 Adventure",
-    "white 2019/EU/F9603S2",
+    "e1*168/2013*00149*00 /790 Adventure, orange 2019/EU/F9603S1",
+    "e1*168/2013*00149*00 /790 Adventure, white 2019/EU/F9603S2",
     "e1*168/2013*00149*01 /790 Adventure R 2020/EU/F9603T3",
     "e1*168/2013*00149*01 /790 Adventure R Rally 2020/EU/F9603T4",
-    "e1*168/2013*00149*01 /790 Adventure",
-    "orange 2020/EU/F9603T1",
-    "e1*168/2013*00149*01 /790 Adventure",
-    "white 2020/EU/F9603T2"
+    "e1*168/2013*00149*01 /790 Adventure, orange 2020/EU/F9603T1",
+    "e1*168/2013*00149*01 /790 Adventure, white 2020/EU/F9603T2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Model year: 2019, 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "Model year: 2019, 2020."
+   "fechasTexto": "Model year: 2019, 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,7 +73,18 @@
   "ccaa": [],
   "paisNotificante": "Austria",
   "paisOrigen": "Austria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -88,22 +100,21 @@
   "claves": [
    "ref:A12/00610/21",
    "mm:ktm:e1-168-2013-00149-00-790-adventure-r-2019-eu-f9603s3",
-   "mm:ktm:e1-168-2013-00149-00-790-adventure",
-   "mm:ktm:orange-2019-eu-f9603s1",
-   "mm:ktm:white-2019-eu-f9603s2",
+   "mm:ktm:e1-168-2013-00149-00-790-adventure-orange-2019-eu-f9603s1",
+   "mm:ktm:e1-168-2013-00149-00-790-adventure-white-2019-eu-f9603s2",
    "mm:ktm:e1-168-2013-00149-01-790-adventure-r-2020-eu-f9603t3",
    "mm:ktm:e1-168-2013-00149-01-790-adventure-r-rally-2020-eu-f9603t4",
-   "mm:ktm:e1-168-2013-00149-01-790-adventure",
-   "mm:ktm:orange-2020-eu-f9603t1",
-   "mm:ktm:white-2020-eu-f9603t2"
+   "mm:ktm:e1-168-2013-00149-01-790-adventure-orange-2020-eu-f9603t1",
+   "mm:ktm:e1-168-2013-00149-01-790-adventure-white-2020-eu-f9603t2",
+   "ml:ktm:model-year-2019-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8cc632a6293a3c5d"
+  "enriquecido": true,
+  "hashContenido": "a6659596d75eabcd"
  },
  "slug": "motocicleta-ktm-safety-gate-10003584"
 }

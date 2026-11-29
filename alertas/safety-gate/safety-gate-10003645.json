@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type approval number: e1*2007/46*1215",
-    "e1*2007/46*1216",
-    "Type: UGE-232",
-    "UGE-453"
+    "Type approval number: e1*2007/46*1215, e1*2007/46*1216, Type: UGE-232, UGE-453"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 30/04/2019 to 01/08/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "From 30/04/2019 to 01/08/2019"
+   "fechasTexto": "From 30/04/2019 to 01/08/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00632/21",
-   "mm:mercedes-benz:type-approval-number-e1-2007-46-1215",
-   "mm:mercedes-benz:e1-2007-46-1216",
-   "mm:mercedes-benz:type-uge-232",
-   "mm:mercedes-benz:uge-453"
+   "mm:mercedes-benz:type-approval-number-e1-2007-46-1215-e1-2007-46-1216-type-uge-232-uge-453",
+   "ml:mercedes-benz:from-30-04-2019-to-01-08-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "031c6a0c2adb3bee"
+  "enriquecido": true,
+  "hashContenido": "1f19beb0131e172d"
  },
  "slug": "camion-mercedes-benz-safety-gate-10003645"
 }

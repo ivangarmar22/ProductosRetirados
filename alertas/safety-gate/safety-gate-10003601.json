@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-05"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,14 +31,21 @@
    ],
    "lotes": [
     {
-     "numero": "HLB20200906Wdate of manufacture: 06.09.2020 (MFG: 20200906)expiry date: 20220905"
+     "numero": "HLB20200906W"
+    },
+    {
+     "numero": "date of manufacture: 06.09.2020 (MFG: 20200906)"
+    },
+    {
+     "numero": "expiry date: 20220905"
     }
    ],
    "ean": [
     "8719327230893"
    ],
    "descripcion": "Máscara de filtro de partículas de mitad cara blanca, vendida como «FFP2»",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envasa en bolsas de plástico transparentes y blancas, que se venden en cajas de cartón."
   }
  ],
  "riesgo": {
@@ -72,7 +79,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,15 +106,17 @@
    "ref:A12/00591/21",
    "ean:8719327230893",
    "mm:ivrou:irys-01",
-   "ml:ivrou:hlb20200906wdate-of-manufacture-06-09-2020-mfg-20200906-expiry-date-20220905"
+   "ml:ivrou:hlb20200906w",
+   "ml:ivrou:date-of-manufacture-06-09-2020-mfg-20200906",
+   "ml:ivrou:expiry-date-20220905"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3bfe2653d096348d"
+  "enriquecido": true,
+  "hashContenido": "5e4b195d1c6bd119"
  },
  "slug": "mascara-de-filtro-de-particulas-ivrou-safety-gate-10003601"
 }

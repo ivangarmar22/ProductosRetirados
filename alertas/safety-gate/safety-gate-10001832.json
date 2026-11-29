@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "DS"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0601*07 to *09",
-    "Type: J"
+    "Type-approval number: e2*2007/46*0601*07 to *09, Type: J"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2 July and 22 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 2 July and 22 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 2 July and 22 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01198/20",
-   "mm:ds:type-approval-number-e2-2007-46-0601-07-to-09",
-   "mm:ds:type-j"
+   "mm:ds:type-approval-number-e2-2007-46-0601-07-to-09-type-j",
+   "ml:ds:the-affected-vehicles-were-manufactured-between-2-july-and-22-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7fdafbecf0437aeb"
+  "enriquecido": true,
+  "hashContenido": "820c619dde8c7cd1"
  },
  "slug": "turismos-ds-safety-gate-10001832"
 }

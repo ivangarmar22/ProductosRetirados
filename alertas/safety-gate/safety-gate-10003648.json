@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-13"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,22 @@
    ],
    "lotes": [
     {
-     "numero": "20200423 (production batch)EXP: 032023LOT:573627MFD: 032020"
+     "numero": "20200423 (production batch)"
+    },
+    {
+     "numero": "EXP: 032023"
+    },
+    {
+     "numero": "LOT:573627"
+    },
+    {
+     "numero": "MFD: 032020"
     }
    ],
    "ean": [],
    "descripcion": "Máscaras protectoras respiratorias blancas con clip externo de nariz metálica, cinco capas y «KN95» en relieve en el lado. El producto también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "embalaje plástico blanco/azul, cinco máscaras protectoras respiratorias por envase"
   }
  ],
  "riesgo": {
@@ -98,15 +108,18 @@
   "claves": [
    "ref:A12/00659/21",
    "mm:hg:kn95-a",
-   "ml:hg:20200423-production-batch-exp-032023lot-573627mfd-032020"
+   "ml:hg:20200423-production-batch",
+   "ml:hg:exp-032023",
+   "ml:hg:lot-573627",
+   "ml:hg:mfd-032020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "58a57384c97493a4"
+  "enriquecido": true,
+  "hashContenido": "5cfdebda4b6275f7"
  },
  "slug": "mascara-de-filtro-de-particulas-hg-safety-gate-10003648"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,42 +27,18 @@
     "Scania"
    ],
    "modelos": [
-    "Models: 4x2",
-    "4x4",
-    "4x4+2",
-    "6x2",
-    "6x4",
-    "6x6",
-    "8x2",
-    "8x4",
-    "6x2/4",
-    "8x2/4",
-    "6x2*4",
-    "8x2*6",
-    "8x2-2",
-    "8x2/*6",
-    "8x4+4",
-    "6x2/2",
-    "6x4/4",
-    "6x4*4",
-    "8x4/4",
-    "8x4*6",
-    "8x4-2",
-    "8x6",
-    "8x6/4",
-    "8x6+2",
-    "8x8",
-    "8x8-2",
-    "10x4*6",
-    "10x4/6",
-    "Type-approval numbers: e4*130/2012*130/2012*0025*05",
-    "e4*595/2009*627/2014C*0015*03",
-    "e4*595/2009*2018/932D*0015*07"
+    "Models: 4x2, 4x4, 4x4+2, 6x2, 6x4, 6x6, 8x2, 8x4, 6x2/4, 8x2/4, 6x2*4, 8x2*6, 8x2-2,8x2/*6, 8x4+4, 6x2/2, 6x4/4, 6x4*4, 8x4/4, 8x4*6, 8x4-2, 8x6, 8x6/4, 8x6+2, 8x8, 8x8-2, 10x4*6, 10x4/6.",
+    "Type-approval numbers: e4*130/2012*130/2012*0025*05; e4*595/2009*627/2014C*0015*03; e4*595/2009*2018/932D*0015*07"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 01/01/2019 to 30/12/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Combinación de camiones",
-   "fechasTexto": "From 01/01/2019 to 30/12/2020"
+   "fechasTexto": "From 01/01/2019 to 30/12/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -92,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "GR",
+   "HR",
+   "IE",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -102,40 +87,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00731/21",
-   "mm:scania:models-4x2",
-   "mm:scania:4x4",
-   "mm:scania:4x4-2",
-   "mm:scania:6x2",
-   "mm:scania:6x4",
-   "mm:scania:6x6",
-   "mm:scania:8x2",
-   "mm:scania:8x4",
-   "mm:scania:6x2-4",
-   "mm:scania:8x2-4",
-   "mm:scania:8x2-6",
-   "mm:scania:8x2-2",
-   "mm:scania:8x4-4",
-   "mm:scania:6x2-2",
-   "mm:scania:6x4-4",
-   "mm:scania:8x4-6",
-   "mm:scania:8x4-2",
-   "mm:scania:8x6",
-   "mm:scania:8x6-4",
-   "mm:scania:8x6-2",
-   "mm:scania:8x8",
-   "mm:scania:8x8-2",
-   "mm:scania:10x4-6",
-   "mm:scania:type-approval-numbers-e4-130-2012-130-2012-0025-05",
-   "mm:scania:e4-595-2009-627-2014c-0015-03",
-   "mm:scania:e4-595-2009-2018-932d-0015-07"
+   "mm:scania:models-4x2-4x4-4x4-2-6x2-6x4-6x6-8x2-8x4-6x2-4-8x2-4-6x2-4-8x2-6-8x2-2-8x2-6-8x4-4-6x2-2-6x4-4-6x4-4-8x4-4-8x4-6-8x4-2-8x6-8x6-4-8x6-2-8x8-8x8-2-10x4-6-10x4-6",
+   "mm:scania:type-approval-numbers-e4-130-2012-130-2012-0025-05-e4-595-2009-627-2014c-0015-03-e4-595-2009-2018-932d-0015-07",
+   "ml:scania:from-01-01-2019-to-30-12-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1d2175305beb72a4"
+  "enriquecido": true,
+  "hashContenido": "40ed35413194ce07"
  },
  "slug": "combinacion-de-camiones-scania-safety-gate-10003756"
 }

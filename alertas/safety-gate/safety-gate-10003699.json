@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-20"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -31,17 +31,15 @@
    ],
    "lotes": [
     {
-     "numero": "2020/G73"
-    },
-    {
-     "numero": "production date 14.05.2020"
+     "numero": "2020/G73; production date 14.05.2020"
     }
    ],
    "ean": [
     "8697422828798"
    ],
    "descripcion": "100 ml de gel de mano antibacteriano hidroalcohólico transparente.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico transparente. El producto también se vendió en línea, en particular a través de eMAG."
   }
  ],
  "riesgo": {
@@ -93,16 +91,15 @@
    "ref:A12/00686/21",
    "ean:8697422828798",
    "mm:smart:sej100",
-   "ml:smart:2020-g73",
-   "ml:smart:production-date-14-05-2020"
+   "ml:smart:2020-g73-production-date-14-05-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7bc8687f7801ccf1"
+  "enriquecido": true,
+  "hashContenido": "755a3b421676e799"
  },
  "slug": "desinfectante-de-manos-smart-safety-gate-10003699"
 }

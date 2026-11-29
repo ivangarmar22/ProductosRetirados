@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-06"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Mazda"
    ],
    "modelos": [
-    "e13*2007/46*2041*00",
-    "e13*2007/46*2041*01",
-    "e13*2007/46*2041*04",
-    "e13*2007/46*2041*06"
+    "e13*2007/46*2041*00, e13*2007/46*2041*01, e13*2007/46*2041*04, e13*2007/46*2041*06"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 25 April 2019 and 15 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Mazda CX-30 (DM); Países de producción: Japón y México. De VIN: JMZDM**** 00 100068-159370 y 3MVDM**** 0E 100020-114559.",
-   "fechasTexto": "The affected vehicles were manufactured between 25 April 2019 and 15 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 25 April 2019 and 15 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00670/21",
-   "mm:mazda:e13-2007-46-2041-00",
-   "mm:mazda:e13-2007-46-2041-01",
-   "mm:mazda:e13-2007-46-2041-04",
-   "mm:mazda:e13-2007-46-2041-06"
+   "mm:mazda:e13-2007-46-2041-00-e13-2007-46-2041-01-e13-2007-46-2041-04-e13-2007-46-2041-06",
+   "ml:mazda:the-affected-vehicles-were-manufactured-between-25-april-2019-and-15-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f0bdd0e025393c0c"
+  "enriquecido": true,
+  "hashContenido": "2b7f60f4a3595304"
  },
  "slug": "turismos-mazda-safety-gate-10003703"
 }

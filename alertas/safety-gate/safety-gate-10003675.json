@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Bmw"
    ],
    "modelos": [
-    "e1*2007/46*1213*01",
-    "e1*KS07/46*1213*00",
-    "Type: BMWi-1"
+    "e1*2007/46*1213*01, e1*KS07/46*1213*00, Type: BMWi-1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 February 2021 and 5 March 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 19 February 2021 and 5 March 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 19 February 2021 and 5 March 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "HR",
+   "PL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00652/21",
-   "mm:bmw:e1-2007-46-1213-01",
-   "mm:bmw:e1-ks07-46-1213-00",
-   "mm:bmw:type-bmwi-1"
+   "mm:bmw:e1-2007-46-1213-01-e1-ks07-46-1213-00-type-bmwi-1",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-19-february-2021-and-5-march-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6b651a13234b62c8"
+  "enriquecido": true,
+  "hashContenido": "ea7bf6636bf2c9f2"
  },
  "slug": "turismos-bmw-safety-gate-10003675"
 }

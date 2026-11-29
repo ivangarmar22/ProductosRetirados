@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-06-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Ski-doo"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 21 September 2020 - 26 January 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Todos los modelos 2021 y series de 2022 equipados con 600 motores EFI.",
-   "fechasTexto": "The affected vehicles were manufactured between 21 September 2020 - 26 January 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 21 September 2020 - 26 January 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Finlandia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,15 +96,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/00603/21"
+   "ref:A12/00603/21",
+   "ml:ski-doo:the-affected-vehicles-were-manufactured-between-21-september-2020-26-january-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1ad2a03c56a69429"
+  "enriquecido": true,
+  "hashContenido": "599bbc763622ec5b"
  },
  "slug": "moto-de-nieve-ski-doo-safety-gate-10003569"
 }

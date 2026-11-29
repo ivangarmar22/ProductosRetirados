@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Kia"
    ],
    "modelos": [
-    "e5*2007/46*1081",
-    "Type: QLE"
+    "e5*2007/46*1081, Type: QLE"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 March 2015 and 23 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos que no están equipados con control de crucero inteligente (SCC).",
-   "fechasTexto": "The affected vehicles were manufactured between 19 March 2015 and 23 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 19 March 2015 and 23 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +69,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,16 +94,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00736/21",
-   "mm:kia:e5-2007-46-1081",
-   "mm:kia:type-qle"
+   "mm:kia:e5-2007-46-1081-type-qle",
+   "ml:kia:the-affected-vehicles-were-manufactured-between-19-march-2015-and-23-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6edd803e7d2483b8"
+  "enriquecido": true,
+  "hashContenido": "71150a8bd4567ec7"
  },
  "slug": "turismos-kia-safety-gate-10003738"
 }

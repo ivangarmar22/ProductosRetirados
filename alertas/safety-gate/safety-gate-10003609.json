@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-03-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,47 +27,18 @@
     "Mercedes-Benz LKW"
    ],
    "modelos": [
-    "Type approval number: e1*2007/46*1553*",
-    "0726*",
-    "0735*",
-    "0732*",
-    "0736*",
-    "0727*",
-    "0729*",
-    "0728*",
-    "1170*",
-    "1171*",
-    "1174*",
-    "1175*",
-    "1176*",
-    "1223*",
-    "1222*",
-    "1641*",
-    "1650*",
-    "1651*",
-    "Type: 967PKX4-T",
-    "963-0-A",
-    "963-0-D",
-    "963-0-C",
-    "963-7-E",
-    "963-4-E",
-    "963-0-B",
-    "963-2-A",
-    "967PKX2",
-    "967PKX3",
-    "967KMU3",
-    "967FWU2",
-    "967FWU3",
-    "NGE-L42",
-    "NGE-L62N",
-    "967PKX4",
-    "967PKX3-T",
-    "967PKX2-T"
+    "Type approval number: e1*2007/46*1553*, 0726*, 0735*, 0732*, 0736*, 0727*, 0729*, 0728*, 1170*, 1171*, 1174*, 1175*, 1176*, 1223*, 1222*, 1641*, 1650*, 1651*",
+    "Type: 967PKX4-T, 963-0-A, 963-0-D, 963-0-C, 963-7-E, 963-4-E, 963-0-B, 963-2-A, 967PKX2, 967PKX3, 967KMU3, 967FWU2,967FWU3, NGE-L42, NGE-L62N, 967PKX4, 967PKX3-T, 967PKX2-T"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 15/12/2020 to 11/02/2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "From 15/12/2020 to 11/02/2021"
+   "fechasTexto": "From 15/12/2020 to 11/02/2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -97,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -107,50 +89,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00604/21",
-   "mm:mercedes-benz-lkw:type-approval-number-e1-2007-46-1553",
-   "mm:mercedes-benz-lkw:0726",
-   "mm:mercedes-benz-lkw:0735",
-   "mm:mercedes-benz-lkw:0732",
-   "mm:mercedes-benz-lkw:0736",
-   "mm:mercedes-benz-lkw:0727",
-   "mm:mercedes-benz-lkw:0729",
-   "mm:mercedes-benz-lkw:0728",
-   "mm:mercedes-benz-lkw:1170",
-   "mm:mercedes-benz-lkw:1171",
-   "mm:mercedes-benz-lkw:1174",
-   "mm:mercedes-benz-lkw:1175",
-   "mm:mercedes-benz-lkw:1176",
-   "mm:mercedes-benz-lkw:1223",
-   "mm:mercedes-benz-lkw:1222",
-   "mm:mercedes-benz-lkw:1641",
-   "mm:mercedes-benz-lkw:1650",
-   "mm:mercedes-benz-lkw:1651",
-   "mm:mercedes-benz-lkw:type-967pkx4-t",
-   "mm:mercedes-benz-lkw:963-0-a",
-   "mm:mercedes-benz-lkw:963-0-d",
-   "mm:mercedes-benz-lkw:963-0-c",
-   "mm:mercedes-benz-lkw:963-7-e",
-   "mm:mercedes-benz-lkw:963-4-e",
-   "mm:mercedes-benz-lkw:963-0-b",
-   "mm:mercedes-benz-lkw:963-2-a",
-   "mm:mercedes-benz-lkw:967pkx2",
-   "mm:mercedes-benz-lkw:967pkx3",
-   "mm:mercedes-benz-lkw:967kmu3",
-   "mm:mercedes-benz-lkw:967fwu2",
-   "mm:mercedes-benz-lkw:967fwu3",
-   "mm:mercedes-benz-lkw:nge-l42",
-   "mm:mercedes-benz-lkw:nge-l62n",
-   "mm:mercedes-benz-lkw:967pkx4",
-   "mm:mercedes-benz-lkw:967pkx3-t",
-   "mm:mercedes-benz-lkw:967pkx2-t"
+   "mm:mercedes-benz-lkw:type-approval-number-e1-2007-46-1553-0726-0735-0732-0736-0727-0729-0728-1170-1171-1174-1175-1176-1223-1222-1641-1650-1651",
+   "mm:mercedes-benz-lkw:type-967pkx4-t-963-0-a-963-0-d-963-0-c-963-7-e-963-4-e-963-0-b-963-2-a-967pkx2-967pkx3-967kmu3-967fwu2-967fwu3-nge-l42-nge-l62n-967pkx4-967pkx3-t-967pkx2-t",
+   "ml:mercedes-benz-lkw:from-15-12-2020-to-11-02-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f8849289cd95055d"
+  "enriquecido": true,
+  "hashContenido": "635f2c93af965191"
  },
  "slug": "camion-mercedes-benz-lkw-safety-gate-10003609"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Audi"
    ],
    "modelos": [
-    "e1*2007/46*1801*",
-    "e1*2001/116*0430*",
-    "Types: F2",
-    "B8"
+    "e1*2007/46*1801*, e1*2001/116*0430*, Types: F2, B8"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "January 2018, plus accessory retrofits from August 2015 to December 2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "January 2018, plus accessory retrofits from August 2015 to December 2018"
+   "fechasTexto": "January 2018, plus accessory retrofits from August 2015 to December 2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00752/21",
-   "mm:audi:e1-2007-46-1801",
-   "mm:audi:e1-2001-116-0430",
-   "mm:audi:types-f2"
+   "mm:audi:e1-2007-46-1801-e1-2001-116-0430-types-f2-b8",
+   "ml:audi:january-2018-plus-accessory-retrofits-from-august-2015-to-december-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "20981de13d2bec8e"
+  "enriquecido": true,
+  "hashContenido": "4bf9b977674288e1"
  },
  "slug": "turismos-audi-safety-gate-10003782"
 }

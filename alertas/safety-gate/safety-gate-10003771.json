@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,22 @@
     "Dacia"
    ],
    "modelos": [
-    "Logan (Pitesti): e19*2007/46*0026*01",
-    "e19*2007/46*0026*02",
-    "Sandero (Pitesti): e19*2007/46*0026*00",
-    "e19*2007/46*0026*01",
-    "e19*2007/46*0026*02",
-    "e19*2007/46*0026*03",
-    "e19*2007/46*0026*04",
-    "Sandero (Tanger): e19*2007/46*0026*00",
-    "e19*2007/46*0026*01",
-    "e19*2007/46*0026*02"
+    "Logan (Pitesti): e19*2007/46*0026*01; e19*2007/46*0026*02;",
+    "Sandero (Pitesti): e19*2007/46*0026*00; e19*2007/46*0026*01; e19*2007/46*0026*02; e19*2007/46*0026*03; e19*2007/46*0026*04;",
+    "Sandero (Tanger): e19*2007/46*0026*00; e19*2007/46*0026*01; e19*2007/46*0026*02."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Logan manufactured in the Pitesti Factory between 05/11/2020 and 23/12/2020;"
+    },
+    {
+     "numero": "Sandero manufactured in the Pitesti Factory between 02/09/2020 and 13/01/2021; - Sandero manufactured in the TANGER Factory between 08/10/2020 and 15/01/2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Modelo: Logan III y Sandero III; Países de producción: Marruecos y Rumanía.",
-   "fechasTexto": "Logan manufactured in the Pitesti Factory between 05/11/2020 and 23/12/2020; Sandero manufactured in the Pitesti Factory between 02/09/2020 and 13/01/2021; - Sandero manufactured in the TANGER Factory between 08/10/2020 and 15/01/2021."
+   "fechasTexto": "Logan manufactured in the Pitesti Factory between 05/11/2020 and 23/12/2020; Sandero manufactured in the Pitesti Factory between 02/09/2020 and 13/01/2021; - Sandero manufactured in the TANGER Factory between 08/10/2020 and 15/01/2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +72,18 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Marruecos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,21 +93,19 @@
  "dedup": {
   "claves": [
    "ref:A12/00737/21",
-   "mm:dacia:logan-pitesti-e19-2007-46-0026-01",
-   "mm:dacia:e19-2007-46-0026-02",
-   "mm:dacia:sandero-pitesti-e19-2007-46-0026-00",
-   "mm:dacia:e19-2007-46-0026-01",
-   "mm:dacia:e19-2007-46-0026-03",
-   "mm:dacia:e19-2007-46-0026-04",
-   "mm:dacia:sandero-tanger-e19-2007-46-0026-00"
+   "mm:dacia:logan-pitesti-e19-2007-46-0026-01-e19-2007-46-0026-02",
+   "mm:dacia:sandero-pitesti-e19-2007-46-0026-00-e19-2007-46-0026-01-e19-2007-46-0026-02-e19-2007-46-0026-03-e19-2007-46-0026-04",
+   "mm:dacia:sandero-tanger-e19-2007-46-0026-00-e19-2007-46-0026-01-e19-2007-46-0026-02",
+   "ml:dacia:logan-manufactured-in-the-pitesti-factory-between-05-11-2020-and-23-12-2020",
+   "ml:dacia:sandero-manufactured-in-the-pitesti-factory-between-02-09-2020-and-13-01-2021-sandero-manufactured-in-the-tanger-factory-between-08-10-2020-and-15-01-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d157470e27dd7c6a"
+  "enriquecido": true,
+  "hashContenido": "ae805f5aabab7bb0"
  },
  "slug": "turismos-dacia-safety-gate-10003771"
 }

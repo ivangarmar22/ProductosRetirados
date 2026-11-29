@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Fiat"
    ],
    "modelos": [
-    "e3*2018/858*00001*04",
-    "Type: FA1"
+    "e3*2018/858*00001*04, Type: FA1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 25 February and 6 April 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 25 February and 6 April 2021."
+   "fechasTexto": "The affected vehicles were manufactured between 25 February and 6 April 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +82,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00649/21",
-   "mm:fiat:e3-2018-858-00001-04",
-   "mm:fiat:type-fa1"
+   "mm:fiat:e3-2018-858-00001-04-type-fa1",
+   "ml:fiat:the-affected-vehicles-were-manufactured-between-25-february-and-6-april-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a668f8200ca986e3"
+  "enriquecido": true,
+  "hashContenido": "4a7facf506be5cd4"
  },
  "slug": "turismos-fiat-safety-gate-10003634"
 }

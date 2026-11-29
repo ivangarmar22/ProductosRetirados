@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,23 +27,18 @@
     "Renault"
    ],
    "modelos": [
-    "Types: ML",
-    "MA",
-    "MC",
-    "VC",
-    "VB",
-    "MB",
-    "e2*2007/46*0022*23-*26",
-    "e2*2007/46*0016*32-*34",
-    "e2*2007/46*0017*21-*23",
-    "e2*2007/46*0048*16-*18",
-    "e2*2007/46*0049*29-31",
-    "e2*2007/46*0019*28-*30"
+    "Types: ML, MA, MC, VC, VB, MB",
+    "e2*2007/46*0022*23-*26, e2*2007/46*0016*32-*34, e2*2007/46*0017*21-*23, e2*2007/46*0048*16-*18, e2*2007/46*0049*29-31, e2*2007/46*0019*28-*30"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2 January 2018 and 24 April 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 2 January 2018 and 24 April 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 2 January 2018 and 24 April 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,21 +91,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00650/21",
-   "mm:renault:types-ml",
-   "mm:renault:e2-2007-46-0022-23-26",
-   "mm:renault:e2-2007-46-0016-32-34",
-   "mm:renault:e2-2007-46-0017-21-23",
-   "mm:renault:e2-2007-46-0048-16-18",
-   "mm:renault:e2-2007-46-0049-29-31",
-   "mm:renault:e2-2007-46-0019-28-30"
+   "mm:renault:types-ml-ma-mc-vc-vb-mb",
+   "mm:renault:e2-2007-46-0022-23-26-e2-2007-46-0016-32-34-e2-2007-46-0017-21-23-e2-2007-46-0048-16-18-e2-2007-46-0049-29-31-e2-2007-46-0019-28-30",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-2-january-2018-and-24-april-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "857d4af6bf18715e"
+  "enriquecido": true,
+  "hashContenido": "871938a9788c13d3"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-renault-safety-gate-10003656"
 }

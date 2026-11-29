@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,23 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Types: 204",
-    "204 AMG",
-    "204 K",
-    "204 K AMG",
-    "204 X",
-    "204 X AMG",
-    "e1*2001/116*0431*38 to *62",
-    "e1*2001/116*0464*18 to *22",
-    "e1*2001/116*0463*17 bis *20",
-    "e1*2001/116*0457*37 to *52",
-    "e1*2001/116*0480*18 to *41",
-    "e1*2007/46*1884*00"
+    "Types: 204, 204 AMG, 204 K, 204 K AMG, 204 X, 204 X AMG",
+    "e1*2001/116*0431*38 to *62, e1*2001/116*0464*18 to *22, e1*2001/116*0463*17 bis *20, e1*2001/116*0457*37 to *52, e1*2001/116*0480*18 to *41, e1*2007/46*1884*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 5 February 2016 and 3 November 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: Clase C (BR 205), GLC (BR 253)",
-   "fechasTexto": "The affected vehicles were manufactured between 5 February 2016 and 3 November 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 5 February 2016 and 3 November 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +70,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,26 +101,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00669/21",
-   "mm:mercedes-benz:types-204",
-   "mm:mercedes-benz:204-amg",
-   "mm:mercedes-benz:204-k",
-   "mm:mercedes-benz:204-k-amg",
-   "mm:mercedes-benz:204-x",
-   "mm:mercedes-benz:204-x-amg",
-   "mm:mercedes-benz:e1-2001-116-0431-38-to-62",
-   "mm:mercedes-benz:e1-2001-116-0464-18-to-22",
-   "mm:mercedes-benz:e1-2001-116-0463-17-bis-20",
-   "mm:mercedes-benz:e1-2001-116-0457-37-to-52",
-   "mm:mercedes-benz:e1-2001-116-0480-18-to-41",
-   "mm:mercedes-benz:e1-2007-46-1884-00"
+   "mm:mercedes-benz:types-204-204-amg-204-k-204-k-amg-204-x-204-x-amg",
+   "mm:mercedes-benz:e1-2001-116-0431-38-to-62-e1-2001-116-0464-18-to-22-e1-2001-116-0463-17-bis-20-e1-2001-116-0457-37-to-52-e1-2001-116-0480-18-to-41-e1-2007-46-1884-00",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-5-february-2016-and-3-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c1634f8037265d7f"
+  "enriquecido": true,
+  "hashContenido": "21f53915e6470802"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003694"
 }

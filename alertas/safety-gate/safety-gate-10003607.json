@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Can-am"
    ],
    "modelos": [
-    "Item numbers: 715003610",
-    "715006190"
+    "Item numbers: 715003610, 715006190"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "March 2020 to June 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Tornillo jack, ofrecido como accesorio para ciertos modelos Can-Am Maverick.",
-   "fechasTexto": "March 2020 to June 2020"
+   "fechasTexto": "March 2020 to June 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Canadá",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00599/21",
-   "mm:can-am:item-numbers-715003610",
-   "mm:can-am:715006190"
+   "mm:can-am:item-numbers-715003610-715006190",
+   "ml:can-am:march-2020-to-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9eb22c215cfc1323"
+  "enriquecido": true,
+  "hashContenido": "112b45c04dbed709"
  },
  "slug": "gato-de-tornillo-can-am-safety-gate-10003607"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Peugeot"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0534*04 and *05",
-    "Type: M"
+    "Type-approval number: e2*2007/46*0534*04 and *05, Type: M"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 7 and 12 June 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 7 and 12 June 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 7 and 12 June 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00822/20",
-   "mm:peugeot:type-approval-number-e2-2007-46-0534-04-and-05",
-   "mm:peugeot:type-m"
+   "mm:peugeot:type-approval-number-e2-2007-46-0534-04-and-05-type-m",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-7-and-12-june-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8b1e0f9682e82294"
+  "enriquecido": true,
+  "hashContenido": "69b8348a814fee9f"
  },
  "slug": "coche-de-pasajeros-peugeot-safety-gate-10001292"
 }

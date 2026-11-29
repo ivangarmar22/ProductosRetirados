@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2007/46*1909*03-09",
-    "Type: F2B"
+    "e1*2007/46*1909*03-09, Type: F2B"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 23 April 2019 and 8 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: BR 247.",
-   "fechasTexto": "The affected vehicles were manufactured between 23 April 2019 and 8 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 23 April 2019 and 8 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +97,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00596/21",
-   "mm:mercedes-benz:e1-2007-46-1909-03-09",
-   "mm:mercedes-benz:type-f2b"
+   "mm:mercedes-benz:e1-2007-46-1909-03-09-type-f2b",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-23-april-2019-and-8-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c6753e9a872cc53e"
+  "enriquecido": true,
+  "hashContenido": "dbfa023d6919cd97"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10003605"
 }

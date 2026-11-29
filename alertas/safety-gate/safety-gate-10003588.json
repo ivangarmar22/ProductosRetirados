@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e1*168/2013*00032*01"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Model year: 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "Model year: 2020"
+   "fechasTexto": "Model year: 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Austria",
   "paisOrigen": "Austria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "GR",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,15 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00628/21",
-   "mm:husqvarna:e1-168-2013-00032-01"
+   "mm:husqvarna:e1-168-2013-00032-01",
+   "ml:husqvarna:model-year-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "683e4a03f533c775"
+  "enriquecido": true,
+  "hashContenido": "63380fc6f166f432"
  },
  "slug": "701-enduro-lr-husqvarna-safety-gate-10003588"
 }

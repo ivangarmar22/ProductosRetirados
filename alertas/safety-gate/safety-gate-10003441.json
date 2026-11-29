@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Hyundai"
    ],
    "modelos": [
-    "e4*2007/46*1318*01",
-    "e4*2007/46*1318*02"
+    "e4*2007/46*1318*01, e4*2007/46*1318*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in November 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Año modelo: 2020; ¿Qué dices? de KMHS5811DMU000200 a KMHS581HGMU355954.",
-   "fechasTexto": "The affected vehicles were manufactured in November 2020."
+   "fechasTexto": "The affected vehicles were manufactured in November 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "HR",
+   "LU",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,16 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00434/21",
-   "mm:hyundai:e4-2007-46-1318-01",
-   "mm:hyundai:e4-2007-46-1318-02"
+   "mm:hyundai:e4-2007-46-1318-01-e4-2007-46-1318-02",
+   "ml:hyundai:the-affected-vehicles-were-manufactured-in-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e45b943fabd0406a"
+  "enriquecido": true,
+  "hashContenido": "58a8f3c43126e1b2"
  },
  "slug": "coche-de-pasajeros-hyundai-safety-gate-10003441"
 }

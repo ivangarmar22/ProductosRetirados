@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,13 +28,17 @@
    ],
    "modelos": [
     "Type: Z",
-    "e2*2007/46*0597*02",
-    "e2*2007/46*0597*18"
+    "e2*2007/46*0597*02 , e2*2007/46*0597*18"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 7 November 2017 and 29 December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 7 November 2017 and 29 December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 7 November 2017 and 29 December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,16 +92,16 @@
   "claves": [
    "ref:A12/00728/21",
    "mm:opel:type-z",
-   "mm:opel:e2-2007-46-0597-02",
-   "mm:opel:e2-2007-46-0597-18"
+   "mm:opel:e2-2007-46-0597-02-e2-2007-46-0597-18",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-7-november-2017-and-29-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3f44c9c5b548217e"
+  "enriquecido": true,
+  "hashContenido": "81b3902ccb6749fd"
  },
  "slug": "coche-de-pasajeros-opel-safety-gate-10003755"
 }

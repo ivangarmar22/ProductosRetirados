@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-06-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-13"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,14 +31,15 @@
    ],
    "lotes": [
     {
-     "numero": "Products sold between 15.02. - 10.03 2021"
+     "numero": "Products sold between 15.02. - 10.03 2021."
     }
    ],
    "ean": [
     "3608459556665"
    ],
    "descripcion": "Chaleco salvavidas inflable para adultos. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -68,7 +69,18 @@
   "ccaa": [],
   "paisNotificante": "Rumanía",
   "paisOrigen": "Rumanía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "IE",
+   "IT",
+   "LV",
+   "MT",
+   "PL",
+   "PT",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -94,11 +106,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ea9e40d8551bad93"
+  "enriquecido": true,
+  "hashContenido": "e102f483aa7c55fb"
  },
  "slug": "chaleco-salvavidas-tribord-safety-gate-10003497"
 }

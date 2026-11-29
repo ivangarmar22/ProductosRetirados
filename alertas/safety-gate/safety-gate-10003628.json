@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "General Tire"
    ],
    "modelos": [
-    "E4- 0034499",
-    "Type: LT 265/70 R 17 121Q TL"
+    "E4- 0034499, Type: LT 265/70 R 17 121Q TL"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Calendar week 15/18"
+    }
+   ],
    "ean": [],
    "descripcion": "Neumático de automóvil, número de artículo: 04506200000",
-   "fechasTexto": "Calendar week 15/18"
+   "fechasTexto": "Calendar week 15/18",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -78,16 +82,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00620/21",
-   "mm:general-tire:e4-0034499",
-   "mm:general-tire:type-lt-265-70-r-17-121q-tl"
+   "mm:general-tire:e4-0034499-type-lt-265-70-r-17-121q-tl",
+   "ml:general-tire:calendar-week-15-18"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0fa46b6f69754fa5"
+  "enriquecido": true,
+  "hashContenido": "9464730b24c58ce5"
  },
  "slug": "neumatico-de-coche-general-tire-safety-gate-10003628"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-05-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,13 @@
     "APTIS"
    ],
    "modelos": [
-    "e2*2007/46*0715*00",
-    "e2*2007/46*0715*01",
-    "e2*2007/46*0715*02"
+    "e2*2007/46*0715*00, e2*2007/46*0715*01, e2*2007/46*0715*02"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Autobús eléctrico autónomo de 12 metros, piso bajo, con dos ejes de dirección; categoría M3, clase 1",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,17 +73,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00607/21",
-   "mm:aptis:e2-2007-46-0715-00",
-   "mm:aptis:e2-2007-46-0715-01",
-   "mm:aptis:e2-2007-46-0715-02"
+   "mm:aptis:e2-2007-46-0715-00-e2-2007-46-0715-01-e2-2007-46-0715-02"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2e0c7f7dab6d04e7"
+  "enriquecido": true,
+  "hashContenido": "f87c6fbaffc2ed37"
  },
  "slug": "autobus-electrico-autonomo-aptis-safety-gate-10003616"
 }
