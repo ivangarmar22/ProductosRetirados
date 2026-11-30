@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "AJS Motorcycles"
    ],
    "modelos": [
-    "AJS Cadwell",
-    "Tempest"
+    "AJS Cadwell, Tempest"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 November 2016 and 1 November 2018."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 1 November 2016 and 1 November 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 1 November 2016 and 1 November 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01773/20",
-   "mm:ajs-motorcycles:ajs-cadwell",
-   "mm:ajs-motorcycles:tempest"
+   "mm:ajs-motorcycles:ajs-cadwell-tempest",
+   "ml:ajs-motorcycles:the-affected-vehicles-were-manufactured-between-1-november-2016-and-1-november-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6572b73f6da086f2"
+  "enriquecido": true,
+  "hashContenido": "aafc406d1c5e1f1e"
  },
  "slug": "moto-ajs-motorcycles-safety-gate-10002458"
 }

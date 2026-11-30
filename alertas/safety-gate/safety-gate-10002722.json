@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "e2*2007/46*0537*10",
     "e2*2007/46*0537*11"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Production period from 19 November and 5 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "PROACE — WMI: Yar, Rango por número de marco: VDS — VAYHV# — GZ167169-GZ168226, VEAHK#-GZ167261-GZ168469, VEAHX#-GZ167129-GZ168486, VEEHZ#-GZ167075-GZ168506;",
-   "fechasTexto": "Production period from 19 November and 5 December 2019."
+   "fechasTexto": "Production period from 19 November and 5 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Bulgaria",
   "paisOrigen": "Bélgica",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +85,16 @@
   "claves": [
    "ref:A12/01822/20",
    "mm:toyota:e2-2007-46-0537-10",
-   "mm:toyota:e2-2007-46-0537-11"
+   "mm:toyota:e2-2007-46-0537-11",
+   "ml:toyota:production-period-from-19-november-and-5-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "907938834f5f6489"
+  "enriquecido": true,
+  "hashContenido": "3a948dc77ec5a63e"
  },
  "slug": "turismos-toyota-safety-gate-10002722"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e4*168/2013*00033*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 November 2017 and 27 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Modelo: CRF1000AJ, CRF1000AK, CRF1000A2J, CRF1000A2K, CRF1000DJ, CRF1000DK, CRF1000D2J, CRF1000D2K; Tipo: ED, 2ED, 3ED, 4ED; Año de modelo: 2018/2019.",
-   "fechasTexto": "The affected vehicles were manufactured between 29 November 2017 and 27 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 29 November 2017 and 27 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01772/20",
-   "mm:honda:e4-168-2013-00033-02"
+   "mm:honda:e4-168-2013-00033-02",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-29-november-2017-and-27-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d02b263346d1cc5e"
+  "enriquecido": true,
+  "hashContenido": "0239a75d9f1f91dd"
  },
  "slug": "motocicleta-honda-safety-gate-10002642"
 }

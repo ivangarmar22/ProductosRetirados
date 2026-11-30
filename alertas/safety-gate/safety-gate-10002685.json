@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,17 @@
     "Hyundai"
    ],
    "modelos": [
-    "e4*2007/46*1259*01",
-    "e4*2007/46*1259*02",
-    "e4*2007/46*1259*03",
-    "e4*2007/46*1259*04",
-    "e4*2007/46*1259*05",
-    "e4*2007/46*1259*06",
-    "e4*2007/46*1259*07",
-    "e4*2007/46*1259*08"
+    "e4*2007/46*1259*01, e4*2007/46*1259*02, e4*2007/46*1259*03, e4*2007/46*1259*04, e4*2007/46*1259*05, e4*2007/46*1259*06, e4*2007/46*1259*07, e4*2007/46*1259*08."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between January 2018 and March 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Año de modelo: 2018 ~ 2020.",
-   "fechasTexto": "The affected vehicles were manufactured between January 2018 and March 2020"
+   "fechasTexto": "The affected vehicles were manufactured between January 2018 and March 2020",
+   "envase": "De VIN: de KMHK381GFKU003838 a KMHK381EGLU021367."
   }
  ],
  "riesgo": {
@@ -69,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "NL",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01793/20",
-   "mm:hyundai:e4-2007-46-1259-01",
-   "mm:hyundai:e4-2007-46-1259-02",
-   "mm:hyundai:e4-2007-46-1259-03",
-   "mm:hyundai:e4-2007-46-1259-04",
-   "mm:hyundai:e4-2007-46-1259-05",
-   "mm:hyundai:e4-2007-46-1259-06",
-   "mm:hyundai:e4-2007-46-1259-07",
-   "mm:hyundai:e4-2007-46-1259-08"
+   "mm:hyundai:e4-2007-46-1259-01-e4-2007-46-1259-02-e4-2007-46-1259-03-e4-2007-46-1259-04-e4-2007-46-1259-05-e4-2007-46-1259-06-e4-2007-46-1259-07-e4-2007-46-1259-08",
+   "ml:hyundai:the-affected-vehicles-were-manufactured-between-january-2018-and-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8f32ab17917ffdb5"
+  "enriquecido": true,
+  "hashContenido": "6323a5735ecc20ba"
  },
  "slug": "turismos-hyundai-safety-gate-10002685"
 }

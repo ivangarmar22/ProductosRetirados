@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Ferrari spa"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between September 2016 and June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche GT de alto rendimiento.",
-   "fechasTexto": "The affected vehicles were manufactured between September 2016 and June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between September 2016 and June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -60,7 +65,11 @@
   "ccaa": [],
   "paisNotificante": "Italia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "DK",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -69,15 +78,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/01770/20"
+   "ref:A12/01770/20",
+   "ml:ferrari-spa:the-affected-vehicles-were-manufactured-between-september-2016-and-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6672e9646eb3086b"
+  "enriquecido": true,
+  "hashContenido": "dcce0ea4280dd31a"
  },
  "slug": "turismos-ferrari-spa-safety-gate-10002619"
 }

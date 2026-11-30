@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Audi"
    ],
    "modelos": [
-    "e1*2001/116*0151*",
-    "e1*98/14*0177*",
-    "e1*2001/116*0254*"
+    "e1*2001/116*0151*, e1*98/14*0177*, e1*2001/116*0254*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2004 and 2011."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con airbags Takata con generadores de gas de nitrato de amonio.",
-   "fechasTexto": "The affected vehicles were manufactured between 2004 and 2011."
+   "fechasTexto": "The affected vehicles were manufactured between 2004 and 2011.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01891/20",
-   "mm:audi:e1-2001-116-0151",
-   "mm:audi:e1-98-14-0177",
-   "mm:audi:e1-2001-116-0254"
+   "mm:audi:e1-2001-116-0151-e1-98-14-0177-e1-2001-116-0254",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-2004-and-2011"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "480217f7fb27c58c"
+  "enriquecido": true,
+  "hashContenido": "fb711ea03908991b"
  },
  "slug": "turismos-audi-safety-gate-10002653"
 }

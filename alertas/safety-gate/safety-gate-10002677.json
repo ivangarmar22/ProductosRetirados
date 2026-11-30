@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "Gemei"
    ],
    "modelos": [
-    "Model: GM-1737",
-    "N0.19221-15 (on the label)"
+    "Model: GM-1737, N0.19221-15 (on the label)"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Secador de pelo plegable rosa y blanco.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón colorida."
   }
  ],
  "riesgo": {
@@ -105,16 +105,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01779/20",
-   "mm:gemei:model-gm-1737",
-   "mm:gemei:n0-19221-15-on-the-label"
+   "mm:gemei:model-gm-1737-n0-19221-15-on-the-label"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1bd14e5250aa6883"
+  "enriquecido": true,
+  "hashContenido": "9e97e38342389288"
  },
  "slug": "secador-de-pelo-gemei-safety-gate-10002677"
 }

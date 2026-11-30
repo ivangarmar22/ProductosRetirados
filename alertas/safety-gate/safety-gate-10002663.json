@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-20"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -36,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Una pistola negra con 5 balas y 2 dardos, embalada en una caja de cartón con una foto de la pistola y los proyectiles",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón."
   }
  ],
  "riesgo": {
@@ -66,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -102,11 +105,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d144c26bd2917030"
+  "enriquecido": true,
+  "hashContenido": "4f92af4ebaf26900"
  },
  "slug": "pistola-de-juguete-senye-safety-gate-10002663"
 }

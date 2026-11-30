@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-09"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,20 +27,17 @@
     "Scotch & Soda"
    ],
    "modelos": [
-    "Style: 156872 20-FWMD-A15",
-    "Colour: 3602",
-    "Size: L",
-    "1. MEN 20-FWMD (156872",
-    "#3602/Explorer Yellow)",
-    "2. LADIES 20-FWLD (159403",
-    "#3791/Explorer Yellow)"
+    "Style: 156872 20-FWMD-A15, Colour: 3602, Size: L",
+    "1. MEN 20-FWMD (156872, #3602/Explorer Yellow)",
+    "2. LADIES 20-FWLD (159403, #3791/Explorer Yellow)"
    ],
    "lotes": [],
    "ean": [
     "8719029087405"
    ],
    "descripcion": "Chaqueta de cuero amarillo con botones metálicos de color plata y cierre de cremallera de metal plateado, emblema rectangular ‘SC’ en material sintético en la zona de la cadera y bolsillo interior en tejido amarillo.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,7 +71,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "India",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,21 +89,17 @@
   "claves": [
    "ref:A12/01273/20",
    "ean:8719029087405",
-   "mm:scotch-soda:style-156872-20-fwmd-a15",
-   "mm:scotch-soda:colour-3602",
-   "mm:scotch-soda:size-l",
-   "mm:scotch-soda:1-men-20-fwmd-156872",
-   "mm:scotch-soda:3602-explorer-yellow",
-   "mm:scotch-soda:2-ladies-20-fwld-159403",
-   "mm:scotch-soda:3791-explorer-yellow"
+   "mm:scotch-soda:style-156872-20-fwmd-a15-colour-3602-size-l",
+   "mm:scotch-soda:1-men-20-fwmd-156872-3602-explorer-yellow",
+   "mm:scotch-soda:2-ladies-20-fwld-159403-3791-explorer-yellow"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4577f16523462706"
+  "enriquecido": true,
+  "hashContenido": "d48c02c8d2deb841"
  },
  "slug": "chaqueta-de-cuero-scotch-soda-safety-gate-10001928"
 }

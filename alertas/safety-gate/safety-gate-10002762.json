@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-11-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Honda"
    ],
    "modelos": [
-    "e11*98/14*0190*00",
-    "e11*98/14*0190*01",
-    "e11*98/14*0190*02",
-    "e11*2001/116*0234*01"
+    "e11*98/14*0190*00, e11*98/14*0190*01, e11*98/14*0190*02, e11*2001/116*0234*01."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 7 November 2001 and 6 October 2006"
+    }
+   ],
    "ean": [],
    "descripcion": "Códigos de modelo: RD8, RD9; Años modelo: 2002 ~ 2009",
-   "fechasTexto": "The affected vehicles were manufactured between 7 November 2001 and 6 October 2006"
+   "fechasTexto": "The affected vehicles were manufactured between 7 November 2001 and 6 October 2006",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,21 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01870/20",
-   "mm:honda:e11-98-14-0190-00",
-   "mm:honda:e11-98-14-0190-01",
-   "mm:honda:e11-98-14-0190-02",
-   "mm:honda:e11-2001-116-0234-01"
+   "mm:honda:e11-98-14-0190-00-e11-98-14-0190-01-e11-98-14-0190-02-e11-2001-116-0234-01",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-7-november-2001-and-6-october-2006"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "365527aa8aa68afb"
+  "enriquecido": true,
+  "hashContenido": "a1661d9d2b89201b"
  },
  "slug": "coche-de-pasajeros-honda-safety-gate-10002762"
 }

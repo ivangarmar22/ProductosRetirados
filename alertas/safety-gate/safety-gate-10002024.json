@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-04"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,13 +27,13 @@
     "TY.UK.LTD"
    ],
    "modelos": [
-    "Ty Inc",
-    "Diamand Polyester & Pet 0918/17179"
+    "Ty Inc. / Diamand Polyester & Pet 0918/17179"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Juguete relleno suave cubierto con lentejuelas. El producto también se vende en línea, en particular, a través de Bol.com.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +63,9 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +80,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01760/20",
-   "mm:ty-uk:ty-inc",
-   "mm:ty-uk:diamand-polyester-pet-0918-17179"
+   "mm:ty-uk:ty-inc-diamand-polyester-pet-0918-17179"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9f8268885d561b51"
+  "enriquecido": true,
+  "hashContenido": "8ecc7dd0642ece42"
  },
  "slug": "juguete-de-relleno-suave-ty-uk-ltd-safety-gate-10002024"
 }

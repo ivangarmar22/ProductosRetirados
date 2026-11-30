@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "CITROEN"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0068*00 - *07",
-    "e2*2007/46*0157*00",
-    "Type: 1"
+    "Type-approval numbers: e2*2007/46*0068*00 - *07, e2*2007/46*0157*00, Type: 1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 October 2010 and 26 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 11 October 2010 and 26 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 11 October 2010 and 26 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,17 +94,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00067/21",
-   "mm:citroen:type-approval-numbers-e2-2007-46-0068-00-07",
-   "mm:citroen:e2-2007-46-0157-00",
-   "mm:citroen:type-1"
+   "mm:citroen:type-approval-numbers-e2-2007-46-0068-00-07-e2-2007-46-0157-00-type-1",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-11-october-2010-and-26-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b816d926ae3a78a0"
+  "enriquecido": true,
+  "hashContenido": "93317f60213cff34"
  },
  "slug": "turismos-citroen-safety-gate-10002896"
 }

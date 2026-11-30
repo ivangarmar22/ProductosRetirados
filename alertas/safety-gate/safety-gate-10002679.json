@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Equipos de alumbrado",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Lámpara de mesa hecha de una figura de coche rojo con enchufe E 14 y una pantalla de cartón.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón colorida"
   }
  ],
  "riesgo": {
@@ -64,7 +65,10 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "RO",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -107,11 +111,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b5dd12184908bfa7"
+  "enriquecido": true,
+  "hashContenido": "59a081a402c530fc"
  },
  "slug": "lampara-de-escritorio-smarter-safety-gate-10002679"
 }

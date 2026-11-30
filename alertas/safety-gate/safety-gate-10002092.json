@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-23"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,13 +27,13 @@
     "Waldfabrik BLACK FOREST"
    ],
    "modelos": [
-    "Rollies",
-    "Art.2106-1"
+    "Rollies / Art.2106-1"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Juguete de madera en forma de gato con ruedas. El producto se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "/"
   }
  ],
  "riesgo": {
@@ -86,16 +86,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01638/20",
-   "mm:waldfabrik-black-forest:rollies",
-   "mm:waldfabrik-black-forest:art-2106-1"
+   "mm:waldfabrik-black-forest:rollies-art-2106-1"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "440d38c968513776"
+  "enriquecido": true,
+  "hashContenido": "cfef7c071762868d"
  },
  "slug": "juguete-de-madera-waldfabrik-black-forest-safety-gate-10002092"
 }

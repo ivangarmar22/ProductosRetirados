@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,21 @@
     "Citroen & DS"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0642*07",
-    "e2*2007/46*0601*10",
-    "*11",
-    "*13",
-    "Types: A",
-    "J"
+    "Type-approval numbers: e2*2007/46*0642*07, e2*2007/46*0601*10,*11,*13",
+    "Types: A, J"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "C5 Aircross: 16/09/2020 to 18/09/2020"
+    },
+    {
+     "numero": "DS 7 Crossback: 28/08/2020 to 25/09/2020"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "C5 Aircross: 16/09/2020 to 18/09/2020DS 7 Crossback: 28/08/2020 to 25/09/2020"
+   "fechasTexto": "C5 Aircross: 16/09/2020 to 18/09/2020DS 7 Crossback: 28/08/2020 to 25/09/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +71,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "PT",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,17 +85,18 @@
  "dedup": {
   "claves": [
    "ref:A12/01823/20",
-   "mm:citroen-ds:type-approval-numbers-e2-2007-46-0642-07",
-   "mm:citroen-ds:e2-2007-46-0601-10",
-   "mm:citroen-ds:types-a"
+   "mm:citroen-ds:type-approval-numbers-e2-2007-46-0642-07-e2-2007-46-0601-10-11-13",
+   "mm:citroen-ds:types-a-j",
+   "ml:citroen-ds:c5-aircross-16-09-2020-to-18-09-2020",
+   "ml:citroen-ds:ds-7-crossback-28-08-2020-to-25-09-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "99b3538f7420bbe1"
+  "enriquecido": true,
+  "hashContenido": "27b6fe1c8af7083e"
  },
  "slug": "turismos-citroen-ds-safety-gate-10002657"
 }

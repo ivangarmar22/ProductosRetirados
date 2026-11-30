@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Evobus"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*0014",
-    "Model.: 633 04"
+    "Type-approval number: e1*2007/46*0014, Model.: 633 04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "April 2016-June 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "April 2016-June 2020"
+   "fechasTexto": "April 2016-June 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01759/20",
-   "mm:evobus:type-approval-number-e1-2007-46-0014",
-   "mm:evobus:model-633-04"
+   "mm:evobus:type-approval-number-e1-2007-46-0014-model-633-04",
+   "ml:evobus:april-2016-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "73beeabaf6a57163"
+  "enriquecido": true,
+  "hashContenido": "3a8b48c5b9cb7bf8"
  },
  "slug": "autobus-evobus-safety-gate-10002616"
 }

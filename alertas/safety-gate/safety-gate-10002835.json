@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-22"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -34,7 +34,8 @@
     "6957531095026"
    ],
    "descripcion": "Unidad de alimentación USB con cable tipo C. El producto tiene dos puertos USB",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un embalaje de cartón."
   }
  ],
  "riesgo": {
@@ -75,7 +76,12 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "GR",
+   "LT",
+   "LV"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -103,11 +109,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a0a2acf86df43c0d"
+  "enriquecido": true,
+  "hashContenido": "6bbe84d7941fc87b"
  },
  "slug": "unidad-de-alimentacion-usb-hoco-safety-gate-10002835"
 }

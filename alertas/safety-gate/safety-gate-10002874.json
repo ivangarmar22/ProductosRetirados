@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,13 @@
     "Ducati"
    ],
    "modelos": [
-    "e49*168/2013*00037*06",
-    "e9*168/2013*11506*00"
+    "e49*168/2013*00037*06; e9*168/2013*11506*00"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Año de modelo: 2020.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +63,14 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "EE",
+   "FR",
+   "GR",
+   "HR",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +80,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00023/21",
-   "mm:ducati:e49-168-2013-00037-06",
-   "mm:ducati:e9-168-2013-11506-00"
+   "mm:ducati:e49-168-2013-00037-06-e9-168-2013-11506-00"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0d6432fa2ebd5462"
+  "enriquecido": true,
+  "hashContenido": "8a5b3225780a07cb"
  },
  "slug": "motocicleta-ducati-safety-gate-10002874"
 }

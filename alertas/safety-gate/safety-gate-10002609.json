@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-26"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -29,14 +29,21 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "EXP: 2023-03-18MFD: 2020-03-19SC01526"
+     "numero": "EXP: 2023-03-18"
+    },
+    {
+     "numero": "MFD: 2020-03-19"
+    },
+    {
+     "numero": "SC01526"
     }
    ],
    "ean": [
     "6956654074413"
    ],
    "descripcion": "Desinfectante de manos vendido en un frasco de 50 ml con tapa volteada verde y etiquetado verde. El producto se vende en línea, en particular a través de AliBaba Group y eBay.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Frascos de plástico «accionable» de 50 ml y 250 ml «accion de bomba» con tapa volteada verde y etiquetado verde."
   }
  ],
  "riesgo": {
@@ -70,7 +77,9 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -94,15 +103,17 @@
   "claves": [
    "ref:A12/01851/20",
    "ean:6956654074413",
-   "ml:ibcccndc:exp-2023-03-18mfd-2020-03-19sc01526"
+   "ml:ibcccndc:exp-2023-03-18",
+   "ml:ibcccndc:mfd-2020-03-19",
+   "ml:ibcccndc:sc01526"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7332dfc5756ce358"
+  "enriquecido": true,
+  "hashContenido": "d5e1b456d99d98eb"
  },
  "slug": "desinfectante-de-manos-ibcccndc-safety-gate-10002609"
 }

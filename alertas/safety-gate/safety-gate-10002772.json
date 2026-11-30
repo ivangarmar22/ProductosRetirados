@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mitsubishi"
    ],
    "modelos": [
-    "e1*2007/46*0527*03",
-    "Type: HA0"
+    "e1*2007/46*0527*03, Type: HA0"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2010 and 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 2010 and 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 2010 and 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "IE",
+   "PL",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01858/20",
-   "mm:mitsubishi:e1-2007-46-0527-03",
-   "mm:mitsubishi:type-ha0"
+   "mm:mitsubishi:e1-2007-46-0527-03-type-ha0",
+   "ml:mitsubishi:the-affected-vehicles-were-manufactured-between-2010-and-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "baa1fee924ccc06f"
+  "enriquecido": true,
+  "hashContenido": "2267855793c2f920"
  },
  "slug": "coche-de-pasajeros-mitsubishi-safety-gate-10002772"
 }

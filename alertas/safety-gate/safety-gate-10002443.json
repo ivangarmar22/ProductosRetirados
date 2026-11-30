@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-09"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,26 +29,18 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "Lot 143 Manufacturing Date 22/5/2020"
+     "numero": "Lot 143 Manufacturing Date 22/5/2020, Expiry Date 22/5/2023, (3MAO)"
     },
     {
-     "numero": "Expiry Date 22/5/2023"
-    },
-    {
-     "numero": "(3MAO)Lot 252 Manufacturing Date 8/9/2020"
-    },
-    {
-     "numero": "Expiry Date 8/9/2023"
-    },
-    {
-     "numero": "(3MAO)"
+     "numero": "Lot 252 Manufacturing Date 8/9/2020, Expiry Date 8/9/2023, (3MAO)"
     }
    ],
    "ean": [
     "5304000204372"
    ],
    "descripcion": "Toallitas húmedas para piel delicada y normal.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Bolsa blanca de plástico de 100 piezas."
   }
  ],
  "riesgo": {
@@ -114,19 +106,16 @@
   "claves": [
    "ref:A12/01766/20",
    "ean:5304000204372",
-   "ml:optimal:lot-143-manufacturing-date-22-5-2020",
-   "ml:optimal:expiry-date-22-5-2023",
-   "ml:optimal:3mao-lot-252-manufacturing-date-8-9-2020",
-   "ml:optimal:expiry-date-8-9-2023",
-   "ml:optimal:3mao"
+   "ml:optimal:lot-143-manufacturing-date-22-5-2020-expiry-date-22-5-2023-3mao",
+   "ml:optimal:lot-252-manufacturing-date-8-9-2020-expiry-date-8-9-2023-3mao"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "be0178bd91438342"
+  "enriquecido": true,
+  "hashContenido": "68edbddadcfbed42"
  },
  "slug": "toallitas-humedas-optimal-safety-gate-10002443"
 }

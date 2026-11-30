@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e6*2007/46*0437*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 6 July and 3 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Modelo (código de marco): Yaris (KSP211, MXPA11, MXPH11); Año de modelo: 2020.",
-   "fechasTexto": "The affected vehicles were manufactured between 6 July and 3 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 6 July and 3 October 2020.",
+   "envase": "De VIN: KLAB3# 0A000502 ~ 0A001795; KAAC3# 0A000502 ~ 0A003171; KBAC3# 0A000502 ~ 0A029251."
   }
  ],
  "riesgo": {
@@ -62,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "GR",
+   "HU",
+   "IE",
+   "PL",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01872/20",
-   "mm:toyota:e6-2007-46-0437-00"
+   "mm:toyota:e6-2007-46-0437-00",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-6-july-and-3-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2377e871f1a573e1"
+  "enriquecido": true,
+  "hashContenido": "6f0876efd4bd830b"
  },
  "slug": "turismos-toyota-safety-gate-10002771"
 }

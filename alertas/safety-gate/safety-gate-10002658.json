@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Chassis numbers: from VSS ZZZ AA Z L D 502721 to VSS ZZZ AA Z L D 503477"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 May and 18 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros con motor eléctrico. Modelo del año 2020.",
-   "fechasTexto": "The affected vehicles were manufactured between 12 May and 18 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 12 May and 18 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "España",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01792/20",
-   "mm:seat:chassis-numbers-from-vss-zzz-aa-z-l-d-502721-to-vss-zzz-aa-z-l-d-503477"
+   "mm:seat:chassis-numbers-from-vss-zzz-aa-z-l-d-502721-to-vss-zzz-aa-z-l-d-503477",
+   "ml:seat:the-affected-vehicles-were-manufactured-between-12-may-and-18-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "abd3ea32fda71adf"
+  "enriquecido": true,
+  "hashContenido": "73bda0fce77bb2a8"
  },
  "slug": "coche-de-pasajeros-seat-safety-gate-10002658"
 }

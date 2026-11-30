@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "I.L. Motorsport"
    ],
    "modelos": [
-    "132XT0243-02",
-    "Type: NAB-0955"
+    "132XT0243-02; Type: NAB-0955"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "July 2019 to April 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Espaciador de ruedas.",
-   "fechasTexto": "July 2019 to April 2020"
+   "fechasTexto": "July 2019 to April 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00065/21",
-   "mm:i-l-motorsport:132xt0243-02",
-   "mm:i-l-motorsport:type-nab-0955"
+   "mm:i-l-motorsport:132xt0243-02-type-nab-0955",
+   "ml:i-l-motorsport:july-2019-to-april-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dbcf8a12083525f1"
+  "enriquecido": true,
+  "hashContenido": "07e01bcee5fae2c7"
  },
  "slug": "espaciador-de-piezas-ruedas-del-vehiculo-i-l-motorsport-safety-gate-10002894"
 }

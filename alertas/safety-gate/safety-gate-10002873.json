@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,13 @@
     "Ducati"
    ],
    "modelos": [
-    "e3*168/2013*00023*01",
-    "e49*168/2013*00039*01"
+    "e3*168/2013*00023*01; e49*168/2013*00039*01"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Ducati Scrambler 1100, Años de modelo: 2018-2021.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +63,16 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +82,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00022/21",
-   "mm:ducati:e3-168-2013-00023-01",
-   "mm:ducati:e49-168-2013-00039-01"
+   "mm:ducati:e3-168-2013-00023-01-e49-168-2013-00039-01"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "19d3407fdc157663"
+  "enriquecido": true,
+  "hashContenido": "5db2cf088fa4ff69"
  },
  "slug": "motocicleta-ducati-safety-gate-10002873"
 }

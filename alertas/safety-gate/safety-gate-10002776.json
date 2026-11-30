@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "e8*2007/46*0007",
     "e8*2007/46*0008"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2016 - 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "2016 - 2020"
+   "fechasTexto": "2016 - 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,9 @@
   "ccaa": [],
   "paisNotificante": "Chequia",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +83,16 @@
   "claves": [
    "ref:INFO/00001/21",
    "mm:solaris:e8-2007-46-0007",
-   "mm:solaris:e8-2007-46-0008"
+   "mm:solaris:e8-2007-46-0008",
+   "ml:solaris:2016-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "953b0330dd7a60c4"
+  "enriquecido": true,
+  "hashContenido": "019a9244e7504092"
  },
  "slug": "autobus-solaris-safety-gate-10002776"
 }

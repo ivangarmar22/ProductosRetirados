@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e1*2007/46*1096*17"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 24 September 2019 and 25 August 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos de base de ruedas largos de tránsito.",
-   "fechasTexto": "The affected vehicles were manufactured between 24 September 2019 and 25 August 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 24 September 2019 and 25 August 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Turquía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "IE",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01794/20",
-   "mm:ford:e1-2007-46-1096-17"
+   "mm:ford:e1-2007-46-1096-17",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-24-september-2019-and-25-august-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3e37a49273dc225c"
+  "enriquecido": true,
+  "hashContenido": "6fe765f3fa9e38b9"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-ford-safety-gate-10002701"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*2020",
-    "e1*2007/46*2066",
-    "Types: G6X",
-    "F56XM"
+    "Type-approval numbers: e1*2007/46*2020, e1*2007/46*2066",
+    "Types: G6X, F56XM"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 21 June and 23 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vagón de pasajeros.",
-   "fechasTexto": "The affected vehicles were manufactured between 21 June and 23 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 21 June and 23 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HU",
+   "PL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +83,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00031/21",
-   "mm:bmw:type-approval-numbers-e1-2007-46-2020",
-   "mm:bmw:e1-2007-46-2066",
-   "mm:bmw:types-g6x",
-   "mm:bmw:f56xm"
+   "mm:bmw:type-approval-numbers-e1-2007-46-2020-e1-2007-46-2066",
+   "mm:bmw:types-g6x-f56xm",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-21-june-and-23-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ce58f7255408c0ed"
+  "enriquecido": true,
+  "hashContenido": "2e37ac8b797f250b"
  },
  "slug": "turismos-bmw-safety-gate-10002877"
 }

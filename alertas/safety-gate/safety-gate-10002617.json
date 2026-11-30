@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-21"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Models: 967PKX2",
-    "967PKX3",
-    "Type-approval numbers: e1*2007/46*1170",
-    "e1*2007/46*1171"
+    "Models: 967PKX2, 967PKX3",
+    "Type-approval numbers: e1*2007/46*1170, e1*2007/46*1171"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "5/7/2019 to 28/5/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "5/7/2019 to 28/5/2020"
+   "fechasTexto": "5/7/2019 to 28/5/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "LU",
+   "PL",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +84,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01758/20",
-   "mm:mercedes-benz:models-967pkx2",
-   "mm:mercedes-benz:967pkx3",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1170",
-   "mm:mercedes-benz:e1-2007-46-1171"
+   "mm:mercedes-benz:models-967pkx2-967pkx3",
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1170-e1-2007-46-1171",
+   "ml:mercedes-benz:5-7-2019-to-28-5-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ff48cd4b208e6d5f"
+  "enriquecido": true,
+  "hashContenido": "3ed63d5836822952"
  },
  "slug": "camion-mercedes-benz-safety-gate-10002617"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 30 November 2017 and 21 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 30 November 2017 and 21 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 30 November 2017 and 21 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01865/20",
-   "mm:dodge:type-approval-number-individual-approval"
+   "mm:dodge:type-approval-number-individual-approval",
+   "ml:dodge:the-affected-vehicles-were-manufactured-between-30-november-2017-and-21-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "eac5a18958dbfbab"
+  "enriquecido": true,
+  "hashContenido": "b2e555bda3a868a7"
  },
  "slug": "turismos-dodge-safety-gate-10002705"
 }

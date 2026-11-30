@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-24"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -27,8 +27,7 @@
     "Welooo"
    ],
    "modelos": [
-    "KN95",
-    "FFP2"
+    "KN95 / FFP2"
    ],
    "lotes": [
     {
@@ -39,7 +38,8 @@
     "6973109940017"
    ],
    "descripcion": "Máscara de filtro de mitad cara de partícula de un solo uso para la protección contra partículas y aerosoles, etiquetados KN95 y FFP2. El producto está grabado con «KN95» en el lateral.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja plegable blanca y azul, con etiquetado negro/azul. Una caja contiene 10 máscaras, cada una de las cuales está envuelta en un sobre de lámina."
   }
  ],
  "riesgo": {
@@ -109,17 +109,16 @@
   "claves": [
    "ref:A12/01886/20",
    "ean:6973109940017",
-   "mm:welooo:kn95",
-   "mm:welooo:ffp2",
+   "mm:welooo:kn95-ffp2",
    "ml:welooo:20200417"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3ff131c0bd56ef51"
+  "enriquecido": true,
+  "hashContenido": "e2b3bd89a35f0c76"
  },
  "slug": "mascara-de-filtro-de-particulas-welooo-safety-gate-10002787"
 }

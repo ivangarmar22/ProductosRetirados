@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-30"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -34,7 +34,8 @@
     "4038162639024"
    ],
    "descripcion": "Juguete de madera en colores brillantes con una cola hecha de perlas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Paquete de cartón"
   }
  ],
  "riesgo": {
@@ -68,7 +69,10 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -88,11 +92,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ba329ab2738785df"
+  "enriquecido": true,
+  "hashContenido": "55d319306694e3da"
  },
  "slug": "juguete-de-madera-walter-nic-nictoys-de-safety-gate-10002070"
 }

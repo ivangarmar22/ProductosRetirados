@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2007/46*1829*10",
-    "e1*2001/116*0480*36",
-    "Type: F2A",
-    "204 X"
+    "e1*2007/46*1829*10, e1*2001/116*0480*36, Type: F2A, 204 X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 May and 3 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: Clase A (BR 177), GLC (BR 253).",
-   "fechasTexto": "The affected vehicles were manufactured between 12 May and 3 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 12 May and 3 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,18 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00021/21",
-   "mm:mercedes-benz:e1-2007-46-1829-10",
-   "mm:mercedes-benz:e1-2001-116-0480-36",
-   "mm:mercedes-benz:type-f2a",
-   "mm:mercedes-benz:204-x"
+   "mm:mercedes-benz:e1-2007-46-1829-10-e1-2001-116-0480-36-type-f2a-204-x",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-12-may-and-3-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "af4086dd4837f01f"
+  "enriquecido": true,
+  "hashContenido": "81d7152be84574ed"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10002830"
 }

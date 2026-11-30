@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-17"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Patinete plegable para niños mayores de 10 años y para adultos, vendido en una caja portátil.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +63,14 @@
   "ccaa": [],
   "paisNotificante": "Chequia",
   "paisOrigen": "Chequia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "EE",
+   "FI",
+   "PL",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,11 +98,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "49978324d9acd923"
+  "enriquecido": true,
+  "hashContenido": "501a0ba4e13b94d7"
  },
  "slug": "scooter-mecanico-plegable-skoda-auto-a-s-safety-gate-10002630"
 }

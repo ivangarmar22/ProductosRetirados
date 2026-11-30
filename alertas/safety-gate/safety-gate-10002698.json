@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-28"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,9 +27,7 @@
     "VIGA TOYS"
    ],
    "modelos": [
-    "Item N0. 51615",
-    "2465//pmi 617.E.5.D",
-    "SN:MM1903"
+    "Item N0. 51615; 2465//pmi 617.E.5.D; SN:MM1903;"
    ],
    "lotes": [
     {
@@ -38,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Tren de madera con rieles y accesorios 19 piezas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón."
   }
  ],
  "riesgo": {
@@ -70,7 +69,9 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,18 +98,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01802/20",
-   "mm:viga-toys:item-n0-51615",
-   "mm:viga-toys:2465-pmi-617-e-5-d",
-   "mm:viga-toys:sn-mm1903",
+   "mm:viga-toys:item-n0-51615-2465-pmi-617-e-5-d-sn-mm1903",
    "ml:viga-toys:6934510516154"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "96d5ff9f41fe1439"
+  "enriquecido": true,
+  "hashContenido": "fb2a75327b32885f"
  },
  "slug": "juguete-de-madera-viga-toys-safety-gate-10002698"
 }

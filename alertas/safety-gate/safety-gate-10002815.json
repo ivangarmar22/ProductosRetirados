@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Honda"
    ],
    "modelos": [
-    "e4*168/2013*00033*02",
-    "e4*168/2013*00115*00"
+    "e4*168/2013*00033*02, e4*168/2013*00115*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 November 2017 and 19 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Modelo: CRF1000A2, CRF1000D2, CRF1100A2, CREF1100A4, CRF1100D2, CRF1100D4; Años de modelo: 2018-2021.",
-   "fechasTexto": "The affected vehicles were manufactured between 29 November 2017 and 19 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 29 November 2017 and 19 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,21 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "LU",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,16 +92,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00014/21",
-   "mm:honda:e4-168-2013-00033-02",
-   "mm:honda:e4-168-2013-00115-00"
+   "mm:honda:e4-168-2013-00033-02-e4-168-2013-00115-00",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-29-november-2017-and-19-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2ac9c04b7393115c"
+  "enriquecido": true,
+  "hashContenido": "4ea77914271e3853"
  },
  "slug": "motocicleta-honda-safety-gate-10002815"
 }

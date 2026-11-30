@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-01"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -36,10 +36,12 @@
     }
    ],
    "ean": [
+    "8423564091932",
     "8423564092236"
    ],
    "descripcion": "Gel de desinfectante de manos transparente a base de alcohol.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un frasco de plástico transparente que contiene 250 ml o 500 ml."
   }
  ],
  "riesgo": {
@@ -97,6 +99,7 @@
  "dedup": {
   "claves": [
    "ref:A12/01604/20",
+   "ean:8423564091932",
    "ean:8423564092236",
    "mm:prady:250-ml-bottle-f2616",
    "mm:prady:500-ml-bottle-f2604-1",
@@ -104,11 +107,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ea3e67e98edbe232"
+  "enriquecido": true,
+  "hashContenido": "d8d90b952e24c75d"
  },
  "slug": "desinfectante-de-manos-prady-safety-gate-10002196"
 }

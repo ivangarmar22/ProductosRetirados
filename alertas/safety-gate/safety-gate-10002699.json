@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-15"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,8 +27,7 @@
     "Eichhorn"
    ],
    "modelos": [
-    "100001200",
-    "Made in EU 44441013"
+    "100001200, Made in EU 44441013"
    ],
    "lotes": [
     {
@@ -37,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Trenes de madera con carriles y accesorios 15 partes.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón"
   }
  ],
  "riesgo": {
@@ -90,17 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01801/20",
-   "mm:eichhorn:100001200",
-   "mm:eichhorn:made-in-eu-44441013",
+   "mm:eichhorn:100001200-made-in-eu-44441013",
    "ml:eichhorn:4003046012002"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0b946cb27f87964e"
+  "enriquecido": true,
+  "hashContenido": "ee682095027343d6"
  },
  "slug": "juguete-de-madera-eichhorn-safety-gate-10002699"
 }

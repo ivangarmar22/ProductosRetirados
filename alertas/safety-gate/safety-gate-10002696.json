@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Triumph Motorcycles"
    ],
    "modelos": [
-    "Rocket 3 GT e9*168/2013*11453",
-    "Rocket 3 R e9*168/2013*11453",
-    "Rocket 3 TFC e9*168/2013*11453"
+    "Rocket 3 GT e9*168/2013*11453, Rocket 3 R e9*168/2013*11453, Rocket 3 TFC e9*168/2013*11453"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 July 2019 and 1 September 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Modelos Rocket III, equipados con frenos antibloqueo (ABS).",
-   "fechasTexto": "The affected vehicles were manufactured between 11 July 2019 and 1 September 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 11 July 2019 and 1 September 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "GR",
+   "IE",
+   "LU",
+   "MT",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01795/20",
-   "mm:triumph-motorcycles:rocket-3-gt-e9-168-2013-11453",
-   "mm:triumph-motorcycles:rocket-3-r-e9-168-2013-11453",
-   "mm:triumph-motorcycles:rocket-3-tfc-e9-168-2013-11453"
+   "mm:triumph-motorcycles:rocket-3-gt-e9-168-2013-11453-rocket-3-r-e9-168-2013-11453-rocket-3-tfc-e9-168-2013-11453",
+   "ml:triumph-motorcycles:the-affected-vehicles-were-manufactured-between-11-july-2019-and-1-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5dc392fe3f9d895c"
+  "enriquecido": true,
+  "hashContenido": "5ab9c3292c9d9f93"
  },
  "slug": "motocicleta-triumph-motorcycles-safety-gate-10002696"
 }

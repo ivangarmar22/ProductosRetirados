@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Model year 2016-2018"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 18 November 2019 and 20 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Polaris General 2 y 4 asientos.",
-   "fechasTexto": "The affected vehicles were manufactured between 18 November 2019 and 20 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 18 November 2019 and 20 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "México",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "GR",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,15 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01507/20",
-   "mm:polaris:model-year-2016-2018"
+   "mm:polaris:model-year-2016-2018",
+   "ml:polaris:the-affected-vehicles-were-manufactured-between-18-november-2019-and-20-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c685fc2980657b16"
+  "enriquecido": true,
+  "hashContenido": "2d33a95506ae0fcd"
  },
  "slug": "spv-vehiculo-de-todo-terreno-polaris-safety-gate-10002420"
 }

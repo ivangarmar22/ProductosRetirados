@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Polaris"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 May and 8 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "SPV — Vehículo de todo terreno",
-   "fechasTexto": "The affected vehicles were manufactured between 12 May and 8 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 12 May and 8 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,15 +74,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/01874/20"
+   "ref:A12/01874/20",
+   "ml:polaris:the-affected-vehicles-were-manufactured-between-12-may-and-8-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "943987495a298c3d"
+  "enriquecido": true,
+  "hashContenido": "d3ccd90b9d24b2ee"
  },
  "slug": "spv-vehiculo-de-todo-terreno-polaris-safety-gate-10002795"
 }

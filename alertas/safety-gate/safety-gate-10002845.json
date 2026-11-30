@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e5*2007/46*0076"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between18 July 2018 and 14 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "2019 a 2021 Modelo Year Range Rover Evoque vehículos, equipados con asientos delanteros de especificación climática, recortados con tela «Dinamica».",
-   "fechasTexto": "The affected vehicles were manufactured between18 July 2018 and 14 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between18 July 2018 and 14 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,10 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "GR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +82,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00050/21",
-   "mm:jaguar-land-rover:e5-2007-46-0076"
+   "mm:jaguar-land-rover:e5-2007-46-0076",
+   "ml:jaguar-land-rover:the-affected-vehicles-were-manufactured-between18-july-2018-and-14-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ce351bec64b133c6"
+  "enriquecido": true,
+  "hashContenido": "6168d150ceb48ed8"
  },
  "slug": "turismos-jaguar-land-rover-safety-gate-10002845"
 }

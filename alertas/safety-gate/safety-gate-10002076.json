@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-01"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -35,7 +35,8 @@
     "5906554203773"
    ],
    "descripcion": "Avión de madera con piloto. El producto se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Paquete de cartón."
   }
  ],
  "riesgo": {
@@ -73,7 +74,9 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -94,11 +97,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "792de03c7d412c54"
+  "enriquecido": true,
+  "hashContenido": "1f5fbbf788aa9724"
  },
  "slug": "juguete-de-madera-bajo-safety-gate-10002076"
 }

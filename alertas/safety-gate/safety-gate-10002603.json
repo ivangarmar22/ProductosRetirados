@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-06"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -37,7 +37,8 @@
     "03583788020073"
    ],
    "descripcion": "Pantalones cortos para niños, de color verde.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Marruecos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "PL",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -98,11 +104,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1db607b40ee637b9"
+  "enriquecido": true,
+  "hashContenido": "2fbf686b8d2f449f"
  },
  "slug": "banador-para-ninos-olaian-safety-gate-10002603"
 }

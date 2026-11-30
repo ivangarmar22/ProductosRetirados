@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Opel"
    ],
    "modelos": [
-    "e2*2007/46*0597*11-*16",
-    "Type: Z"
+    "e2*2007/46*0597*11-*16, Type: Z"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured on 24 August 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured on 24 August 2020."
+   "fechasTexto": "The affected vehicles were manufactured on 24 August 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00004/21",
-   "mm:opel:e2-2007-46-0597-11-16",
-   "mm:opel:type-z"
+   "mm:opel:e2-2007-46-0597-11-16-type-z",
+   "ml:opel:the-affected-vehicles-were-manufactured-on-24-august-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "570dfddfe7886044"
+  "enriquecido": true,
+  "hashContenido": "a6dd47df440a35bf"
  },
  "slug": "turismos-opel-safety-gate-10002816"
 }

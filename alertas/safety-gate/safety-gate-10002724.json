@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-12"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Guantes de cuero negro con tachuela de metal y emblema de metal.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "LT",
+   "LU",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,11 +91,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8352688c364b6606"
+  "enriquecido": true,
+  "hashContenido": "0e102142e94be437"
  },
  "slug": "guantes-de-cuero-bmw-motorrad-safety-gate-10002724"
 }

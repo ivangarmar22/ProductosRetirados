@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,35 +27,18 @@
     "Yamaha"
    ],
    "modelos": [
-    "e13*168/2013*00067",
-    "e13*168/2013*00164 Types: SH13",
-    "SH08",
-    "RM11",
-    "RM14",
-    "RM30",
-    "DM07",
-    "DM08",
-    "SEE6",
-    "SH12",
-    "SE93",
-    "SEC7",
-    "RH12",
-    "RH07",
-    "e13*168/2013*00287",
-    "e13*168/2013*00043",
-    "e13*168/2013*00003",
-    "e13*168/2013*00024",
-    "e13*168/2013*00782",
-    "e13*168/2013*00648",
-    "e13*168/2013*00649",
-    "e13*168/2013*00284",
-    "e13*168/2013*00241",
-    "e13*2002/24*0747"
+    "e13*168/2013*00067, e13*168/2013*00164 Types: SH13, SH08, RM11, RM14, RM30, DM07, DM08, SEE6, SH12, SE93, SEC7, RH12, RH07",
+    "e13*168/2013*00287, e13*168/2013*00043, e13*168/2013*00003, e13*168/2013*00024, e13*168/2013*00782, e13*168/2013*00648, e13*168/2013*00649, e13*168/2013*00284, e13*168/2013*00241, e13*2002/24*0747,"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2013 and 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "The affected vehicles were manufactured between 2013 and 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 2013 and 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -85,7 +68,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "GR",
+   "HR",
+   "IE",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,38 +88,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01866/20",
-   "mm:yamaha:e13-168-2013-00067",
-   "mm:yamaha:e13-168-2013-00164-types-sh13",
-   "mm:yamaha:sh08",
-   "mm:yamaha:rm11",
-   "mm:yamaha:rm14",
-   "mm:yamaha:rm30",
-   "mm:yamaha:dm07",
-   "mm:yamaha:dm08",
-   "mm:yamaha:see6",
-   "mm:yamaha:sh12",
-   "mm:yamaha:se93",
-   "mm:yamaha:sec7",
-   "mm:yamaha:rh12",
-   "mm:yamaha:rh07",
-   "mm:yamaha:e13-168-2013-00287",
-   "mm:yamaha:e13-168-2013-00043",
-   "mm:yamaha:e13-168-2013-00003",
-   "mm:yamaha:e13-168-2013-00024",
-   "mm:yamaha:e13-168-2013-00782",
-   "mm:yamaha:e13-168-2013-00648",
-   "mm:yamaha:e13-168-2013-00649",
-   "mm:yamaha:e13-168-2013-00284",
-   "mm:yamaha:e13-168-2013-00241",
-   "mm:yamaha:e13-2002-24-0747"
+   "mm:yamaha:e13-168-2013-00067-e13-168-2013-00164-types-sh13-sh08-rm11-rm14-rm30-dm07-dm08-see6-sh12-se93-sec7-rh12-rh07",
+   "mm:yamaha:e13-168-2013-00287-e13-168-2013-00043-e13-168-2013-00003-e13-168-2013-00024-e13-168-2013-00782-e13-168-2013-00648-e13-168-2013-00649-e13-168-2013-00284-e13-168-2013-00241-e13-2002-24-0747",
+   "ml:yamaha:the-affected-vehicles-were-manufactured-between-2013-and-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "eb3883dd621601b8"
+  "enriquecido": true,
+  "hashContenido": "83f787ea63cd33e9"
  },
  "slug": "motocicleta-yamaha-safety-gate-10002784"
 }

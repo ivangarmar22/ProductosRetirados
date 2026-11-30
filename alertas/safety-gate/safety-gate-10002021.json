@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-02"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,13 +27,13 @@
     "Glitzies PMS International Group PLC"
    ],
    "modelos": [
-    "Glitzies",
-    "PMS International Group PLC Item453028 Batch 713910 Gosh! Design"
+    "Glitzies / PMS International Group PLC Item453028 Batch 713910 Gosh! Design"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Juguete de relleno suave cubierto con lentejuelas en azul y rosa. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +63,9 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +80,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01749/20",
-   "mm:glitzies-pms-international-group-plc:glitzies",
-   "mm:glitzies-pms-international-group-plc:pms-international-group-plc-item453028-batch-713910-gosh-design"
+   "mm:glitzies-pms-international-group-plc:glitzies-pms-international-group-plc-item453028-batch-713910-gosh-design"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3bf56f1b1f1e9e11"
+  "enriquecido": true,
+  "hashContenido": "566b407aa04b7783"
  },
  "slug": "juguete-de-relleno-suave-glitzies-pms-international-group-plc-safety-gate-10002021"
 }

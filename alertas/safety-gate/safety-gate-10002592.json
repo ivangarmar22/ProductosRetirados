@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e4*2007/46*1530*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "10.08.2020 - 28.09.2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Kia Sorento (MQ4)",
-   "fechasTexto": "10.08.2020 - 28.09.2020"
+   "fechasTexto": "10.08.2020 - 28.09.2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,14 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "LU",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01909/20",
-   "mm:kia:e4-2007-46-1530-00"
+   "mm:kia:e4-2007-46-1530-00",
+   "ml:kia:10-08-2020-28-09-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4c955f755d165d6b"
+  "enriquecido": true,
+  "hashContenido": "ca85c599e1607396"
  },
  "slug": "turismos-kia-safety-gate-10002592"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Hyundai"
    ],
    "modelos": [
-    "e4*2007/46*1318*02",
-    "e4*2007/46*1318*01"
+    "e4*2007/46*1318*02, e4*2007/46*1318*01."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between August and November 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos con opción avnt, modelo año: 2020; De VIN: KMHS5811DMU000200 ~ KMHS581HGMU355954, TMAJD81BAMJ000192 ~ TMAJE81BHMJ012785.",
-   "fechasTexto": "The affected vehicles were manufactured between August and November 2020."
+   "fechasTexto": "The affected vehicles were manufactured between August and November 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,22 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IS",
+   "LU",
+   "MT",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +92,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00015/21",
-   "mm:hyundai:e4-2007-46-1318-02",
-   "mm:hyundai:e4-2007-46-1318-01"
+   "mm:hyundai:e4-2007-46-1318-02-e4-2007-46-1318-01",
+   "ml:hyundai:the-affected-vehicles-were-manufactured-between-august-and-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c0a3b5deb67a13d2"
+  "enriquecido": true,
+  "hashContenido": "b3b02ab0aee5971c"
  },
  "slug": "turismos-hyundai-safety-gate-10002851"
 }

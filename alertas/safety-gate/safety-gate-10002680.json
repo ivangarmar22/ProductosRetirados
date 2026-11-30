@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-19"
  },
  "categoria": {
   "literal": "Equipos de alumbrado",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Globo blanco en forma de escritorio o lámpara de pared. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón blanco"
   }
  ],
  "riesgo": {
@@ -68,7 +69,11 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "LV",
+   "RO"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -103,11 +108,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "aff2b21dd0920703"
+  "enriquecido": true,
+  "hashContenido": "52fd03de383d933c"
  },
  "slug": "lampara-de-escritorio-pared-lucide-safety-gate-10002680"
 }

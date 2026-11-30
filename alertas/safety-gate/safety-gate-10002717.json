@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e2*2001/116*0314*93"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 May and 25 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Logan II MCV producido en la fábrica de TANGIER desde el 29/05/2020 hasta el 25/06/2020.",
-   "fechasTexto": "The affected vehicles were manufactured between 29 May and 25 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 29 May and 25 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,13 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Marruecos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01829/20",
-   "mm:dacia:e2-2001-116-0314-93"
+   "mm:dacia:e2-2001-116-0314-93",
+   "ml:dacia:the-affected-vehicles-were-manufactured-between-29-may-and-25-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e8416d7f00b6919c"
+  "enriquecido": true,
+  "hashContenido": "12d8ca8420127d71"
  },
  "slug": "turismos-dacia-safety-gate-10002717"
 }

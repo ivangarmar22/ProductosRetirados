@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Peugeot"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0068*06",
-    "e2*2007/46*0069*00 - *07",
-    "e2*2007/46*0158*00",
-    "Type: 1"
+    "Type-approval numbers: e2*2007/46*0068*06, e2*2007/46*0069*00 - *07, e2*2007/46*0158*00, Type: 1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 October 2010 and 26 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 11 October 2010 and 26 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 11 October 2010 and 26 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,18 +96,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00066/21",
-   "mm:peugeot:type-approval-numbers-e2-2007-46-0068-06",
-   "mm:peugeot:e2-2007-46-0069-00-07",
-   "mm:peugeot:e2-2007-46-0158-00",
-   "mm:peugeot:type-1"
+   "mm:peugeot:type-approval-numbers-e2-2007-46-0068-06-e2-2007-46-0069-00-07-e2-2007-46-0158-00-type-1",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-11-october-2010-and-26-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "481202592817b155"
+  "enriquecido": true,
+  "hashContenido": "645c602333513527"
  },
  "slug": "turismos-peugeot-safety-gate-10002895"
 }

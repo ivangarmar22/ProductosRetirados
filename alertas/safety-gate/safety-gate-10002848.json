@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -24,13 +24,20 @@
   {
    "nombre": "SX-E5",
    "marcas": [
-    "GASGAS, HQV, KTM"
+    "GASGAS",
+    "HQV",
+    "KTM"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Model year 2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Mini motocicleta eléctrica de motocross (véase https://www.ktm.com/de-at/models/e-ride/mx/ktm-sx-e-5-2021.html); no destinados a uso en carretera.",
-   "fechasTexto": "Model year 2021"
+   "fechasTexto": "Model year 2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -60,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Austria",
   "paisOrigen": "Austria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -69,15 +81,18 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/00048/21"
+   "ref:A12/00048/21",
+   "ml:gasgas:model-year-2021",
+   "ml:hqv:model-year-2021",
+   "ml:ktm:model-year-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "252646dc53cb1d28"
+  "enriquecido": true,
+  "hashContenido": "b91dc61d07a85443"
  },
  "slug": "motocicleta-electrica-gasgas-hqv-ktm-safety-gate-10002848"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-21"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -32,7 +32,8 @@
     "4008177322501"
    ],
    "descripcion": "Aceite de suspensión para motocicleta.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Frasco de PE gris, capacidad 500 ml, dos tapones de tornillo rojos no resistentes a niños, el primero en la punta de vertido que debe extraerse y un segundo directamente en la botella, contenido: 500 ml de petróleo."
   }
  ],
  "riesgo": {
@@ -66,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "GR",
+   "LT",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,11 +85,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5f4f7fe204eccecd"
+  "enriquecido": true,
+  "hashContenido": "450d06f0d2c21c7c"
  },
  "slug": "aceite-de-suspension-castrol-safety-gate-10002844"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-19"
  },
  "categoria": {
   "literal": "Equipos de alumbrado",
@@ -24,7 +24,8 @@
   {
    "nombre": "GYEREKLÁMPÁK",
    "marcas": [
-    "RL (on the packaging), kika (on the label)"
+    "RL (on the packaging)",
+    "kika (on the label)"
    ],
    "modelos": [
     "R5341-87"
@@ -36,7 +37,8 @@
    ],
    "ean": [],
    "descripcion": "Lámpara de mesa de lunares tipo bola (luz portátil) con lámpara incandescente halógena. La sombra de la lámpara gira durante el funcionamiento.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón."
   }
  ],
  "riesgo": {
@@ -75,7 +77,9 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LV"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -114,16 +118,18 @@
  "dedup": {
   "claves": [
    "ref:A12/01787/20",
-   "mm:rl-on-the-packaging-kika-on-the-label:r5341-87",
-   "ml:rl-on-the-packaging-kika-on-the-label:1094"
+   "mm:rl-on-the-packaging:r5341-87",
+   "ml:rl-on-the-packaging:1094",
+   "mm:kika-on-the-label:r5341-87",
+   "ml:kika-on-the-label:1094"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f2116ce970d283f9"
+  "enriquecido": true,
+  "hashContenido": "acb7540f05551ab6"
  },
  "slug": "lampara-de-escritorio-rl-on-the-packaging-kika-on-the-label-safety-gate-10002672"
 }

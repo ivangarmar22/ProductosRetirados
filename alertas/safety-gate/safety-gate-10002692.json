@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-21"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e5*2007/46*0076"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 18 December 2018 and 11 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Modelo año 2020 vehículos, fabricados en la planta de montaje Halewood UK.",
-   "fechasTexto": "The affected vehicles were manufactured between 18 December 2018 and 11 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 18 December 2018 and 11 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01798/20",
-   "mm:jaguar-land-rover:e5-2007-46-0076"
+   "mm:jaguar-land-rover:e5-2007-46-0076",
+   "ml:jaguar-land-rover:the-affected-vehicles-were-manufactured-between-18-december-2018-and-11-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "290cf78dba778d7c"
+  "enriquecido": true,
+  "hashContenido": "054ff48f243c323e"
  },
  "slug": "turismos-jaguar-land-rover-safety-gate-10002692"
 }
