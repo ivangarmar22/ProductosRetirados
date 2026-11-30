@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0431*31 to 46",
-    "e1*2001/116*0457*25 to 37",
-    "Types: 204",
-    "204 K"
+    "Type-approval numbers: e1*2001/116*0431*31 to 46, e1*2001/116*0457*25 to 37, Types: 204, 204 K"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 March 2014 and 28 February 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con un motor de gasolina de cuatro cilindros. Serie de modelos: BR 205.",
-   "fechasTexto": "The affected vehicles were manufactured between 1 March 2014 and 28 February 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 1 March 2014 and 28 February 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,18 +97,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00323/21",
-   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0431-31-to-46",
-   "mm:mercedes-benz:e1-2001-116-0457-25-to-37",
-   "mm:mercedes-benz:types-204",
-   "mm:mercedes-benz:204-k"
+   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0431-31-to-46-e1-2001-116-0457-25-to-37-types-204-204-k",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-1-march-2014-and-28-february-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "694b3234156b7070"
+  "enriquecido": true,
+  "hashContenido": "a6a075d8cb5719e3"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003305"
 }

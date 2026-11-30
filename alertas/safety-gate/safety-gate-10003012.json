@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46*1949",
     "Type: G4Z"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 15 March 2019 and 17 September 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 15 March 2019 and 17 September 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 15 March 2019 and 17 September 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Austria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +83,16 @@
   "claves": [
    "ref:A12/00133/21",
    "mm:bmw:type-approval-number-e1-2007-46-1949",
-   "mm:bmw:type-g4z"
+   "mm:bmw:type-g4z",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-15-march-2019-and-17-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fbed70c4246668b8"
+  "enriquecido": true,
+  "hashContenido": "5e0872e9e0425912"
  },
  "slug": "turismos-bmw-safety-gate-10003012"
 }

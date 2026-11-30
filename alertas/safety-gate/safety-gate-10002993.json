@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0294*14",
-    "e1*2007/46*0300*19",
-    "Types: 906BA50",
-    "906BA35"
+    "Type-approval numbers: e1*2007/46*0294*14, e1*2007/46*0300*19",
+    "Types: 906BA50, 906BA35"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 and 24 August 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 11 and 24 August 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 11 and 24 August 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "GR",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +83,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00126/21",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0294-14",
-   "mm:mercedes-benz:e1-2007-46-0300-19",
-   "mm:mercedes-benz:types-906ba50",
-   "mm:mercedes-benz:906ba35"
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0294-14-e1-2007-46-0300-19",
+   "mm:mercedes-benz:types-906ba50-906ba35",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-11-and-24-august-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fa4b498765675a65"
+  "enriquecido": true,
+  "hashContenido": "b9827c9b28b1d2a5"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10002993"
 }

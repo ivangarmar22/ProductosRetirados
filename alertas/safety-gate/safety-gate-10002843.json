@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-28"
  },
  "categoria": {
   "literal": "Productos de construcción",
@@ -27,15 +27,13 @@
     "Bauer"
    ],
    "modelos": [
-    "Grey",
-    "Micropack",
-    "5 Kg",
-    "DoP No.: Aquasil 06 05 1014"
+    "Grey, Micropack, 5 Kg, DoP No.: Aquasil 06 05 1014"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Purines de sellado a base de cemento cepilable para impermeabilizar materiales de construcción de hormigón y minerales con acción de impermeabilización cristalina.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Bolsa de papel, 5 Kg."
   }
  ],
  "riesgo": {
@@ -92,18 +90,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00110/21",
-   "mm:bauer:grey",
-   "mm:bauer:micropack",
-   "mm:bauer:5-kg",
-   "mm:bauer:dop-no-aquasil-06-05-1014"
+   "mm:bauer:grey-micropack-5-kg-dop-no-aquasil-06-05-1014"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a8d575a77d90f03e"
+  "enriquecido": true,
+  "hashContenido": "43e5c108104987e2"
  },
  "slug": "purines-de-sellado-bauer-safety-gate-10002843"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0431*53 to 61",
-    "e1*2001/116*0457*44",
-    "Types: 204",
-    "204 K"
+    "Type-approval numbers: e1*2001/116*0431*53 to 61, e1*2001/116*0457*44",
+    "Types: 204, 204 K"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 13 August 2019 and 6 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Gama de modelos C-Class (205) Plug-in-Hybrid. Vehículos, ordenados con la opción de dos juegos de neumáticos y entregados desde la fábrica con neumáticos de verano.",
-   "fechasTexto": "The affected vehicles were manufactured between 13 August 2019 and 6 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 13 August 2019 and 6 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,18 +78,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00131/21",
-   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0431-53-to-61",
-   "mm:mercedes-benz:e1-2001-116-0457-44",
-   "mm:mercedes-benz:types-204",
-   "mm:mercedes-benz:204-k"
+   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0431-53-to-61-e1-2001-116-0457-44",
+   "mm:mercedes-benz:types-204-204-k",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-13-august-2019-and-6-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bf4898324eb10527"
+  "enriquecido": true,
+  "hashContenido": "74eedf25667b6f9e"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003010"
 }

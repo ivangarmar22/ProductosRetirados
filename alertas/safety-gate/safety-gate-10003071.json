@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Tesla"
    ],
    "modelos": [
-    "e4*2007/46*0667*09",
-    "*10",
-    "*11",
-    "Type: 002"
+    "e4*2007/46*0667*09, *10, *11; Type: 002"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 17 September 2015 and 31 July 2016."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 17 September 2015 and 31 July 2016."
+   "fechasTexto": "The affected vehicles were manufactured between 17 September 2015 and 31 July 2016.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "IS",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,16 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00162/21",
-   "mm:tesla:e4-2007-46-0667-09",
-   "mm:tesla:type-002"
+   "mm:tesla:e4-2007-46-0667-09-10-11-type-002",
+   "ml:tesla:the-affected-vehicles-were-manufactured-between-17-september-2015-and-31-july-2016"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "06a01ec7437de9b3"
+  "enriquecido": true,
+  "hashContenido": "1f4dbae88120de69"
  },
  "slug": "turismos-tesla-safety-gate-10003071"
 }

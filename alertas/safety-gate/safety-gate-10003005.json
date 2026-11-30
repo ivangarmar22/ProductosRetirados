@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Peugeot"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0115*06",
-    "Type: B"
+    "Type-approval number: e2*2007/46*0115*06, Type: B"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 28 January and 2 June 2016."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 28 January and 2 June 2016."
+   "fechasTexto": "The affected vehicles were manufactured between 28 January and 2 June 2016.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00129/21",
-   "mm:peugeot:type-approval-number-e2-2007-46-0115-06",
-   "mm:peugeot:type-b"
+   "mm:peugeot:type-approval-number-e2-2007-46-0115-06-type-b",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-28-january-and-2-june-2016"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fae64f0a0d9726d6"
+  "enriquecido": true,
+  "hashContenido": "87dd05da3224e9a0"
  },
  "slug": "turismos-peugeot-safety-gate-10003005"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "E13 271"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2016-2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Paquete de 2 bombillas halógenas H4 de repuesto con marca Michiba H4 12V60/55 W E13 271 1810. El producto se vende en línea, en particular a través de Amazon.",
-   "fechasTexto": "2016-2019"
+   "fechasTexto": "2016-2019",
+   "envase": "PLEXIGLAS/caja de plástico."
   }
  ],
  "riesgo": {
@@ -77,15 +82,16 @@
  "dedup": {
   "claves": [
    "ref:INFO/00005/21",
-   "mm:carpoint:e13-271"
+   "mm:carpoint:e13-271",
+   "ml:carpoint:2016-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0c3df9c91527c1cd"
+  "enriquecido": true,
+  "hashContenido": "e6f7a1c560306340"
  },
  "slug": "bombilla-de-luz-carpoint-safety-gate-10002750"
 }

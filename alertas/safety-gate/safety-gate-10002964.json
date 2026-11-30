@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e6*2007/46*0350*03",
     "Typе: P"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 27 August and 1 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 27 August and 1 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 27 August and 1 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Chequia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,15 +88,16 @@
   "claves": [
    "ref:A12/00102/21",
    "mm:peugeot:type-approval-number-e6-2007-46-0350-03",
-   "mm:peugeot:typ-p"
+   "mm:peugeot:typ-p",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-27-august-and-1-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "13fe71a826776be0"
+  "enriquecido": true,
+  "hashContenido": "d7d6afb38229e3b0"
  },
  "slug": "turismos-peugeot-safety-gate-10002964"
 }

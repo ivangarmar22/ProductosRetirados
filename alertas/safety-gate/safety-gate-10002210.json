@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e11*2007/46*3421*01*02 e9*2007/46*6619*00*00 e11*2007/46*3421*00*01 e5*2007/46*0079*02*02 e11*2007/46*3421*03*04e9*KS07/46*6716*01*01 e9*2007/46*6619*01*01 e11*2007/46*3421*00*00 e5*2007/46*0079*03*03"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 17 August 2016 and 8 May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 17 August 2016 and 8 May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 17 August 2016 and 8 May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01360/20",
-   "mm:aston-martin:e11-2007-46-3421-01-02-e9-2007-46-6619-00-00-e11-2007-46-3421-00-01-e5-2007-46-0079-02-02-e11-2007-46-3421-03-04e9-ks07-46-6716-01-01-e9-2007-46-6619-01-01-e11-2007-46-3421-00-00-e5-2007-46-0079-03-03"
+   "mm:aston-martin:e11-2007-46-3421-01-02-e9-2007-46-6619-00-00-e11-2007-46-3421-00-01-e5-2007-46-0079-02-02-e11-2007-46-3421-03-04e9-ks07-46-6716-01-01-e9-2007-46-6619-01-01-e11-2007-46-3421-00-00-e5-2007-46-0079-03-03",
+   "ml:aston-martin:the-affected-vehicles-were-manufactured-between-17-august-2016-and-8-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "97ec5c3ecabc60f4"
+  "enriquecido": true,
+  "hashContenido": "b116279cab976896"
  },
  "slug": "turismos-aston-martin-safety-gate-10002210"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,32 +27,19 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0354*21 - *23",
-    "e1*2007/46*0294*10 - *11",
-    "e1*2007/46*0296*10 - *12",
-    "e1*2007/46*0300*15 - *16",
-    "e1*2007/46*0301*17 - *19",
-    "e1*2007/46*0304*06",
-    "e1*2007/46*0305*11",
-    "Types: 906 AC 35",
-    "906BA50",
-    "906BB50",
-    "906BA35",
-    "906BB35",
-    "906BB50/4x4",
-    "906BB35/4x4",
-    "906BA50/4x4",
-    "906BA35/4x4",
-    "KL3A4",
-    "FL3A4",
-    "e1*2007/46*0308*06",
-    "e1*2007/46*0312*12",
-    "e1*2007/46*1760*00 - *01 e1*2007/46*1761*00"
+    "Type-approval numbers: e1*2001/116*0354*21 - *23, e1*2007/46*0294*10 - *11, e1*2007/46*0296*10 - *12, e1*2007/46*0300*15 - *16, e1*2007/46*0301*17 - *19, e1*2007/46*0304*06, e1*2007/46*0305*11",
+    "Types: 906 AC 35, 906BA50, 906BB50, 906BA35, 906BB35, 906BB50/4x4, 906BB35/4x4, 906BA50/4x4, 906BA35/4x4, KL3A4, FL3A4",
+    "e1*2007/46*0308*06, e1*2007/46*0312*12, e1*2007/46*1760*00 - *01 e1*2007/46*1761*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 10 April 2018 and 12 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 10 April 2018 and 12 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 10 April 2018 and 12 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -82,7 +69,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "HU",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -92,35 +90,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00125/21",
-   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0354-21-23",
-   "mm:mercedes-benz:e1-2007-46-0294-10-11",
-   "mm:mercedes-benz:e1-2007-46-0296-10-12",
-   "mm:mercedes-benz:e1-2007-46-0300-15-16",
-   "mm:mercedes-benz:e1-2007-46-0301-17-19",
-   "mm:mercedes-benz:e1-2007-46-0304-06",
-   "mm:mercedes-benz:e1-2007-46-0305-11",
-   "mm:mercedes-benz:types-906-ac-35",
-   "mm:mercedes-benz:906ba50",
-   "mm:mercedes-benz:906bb50",
-   "mm:mercedes-benz:906ba35",
-   "mm:mercedes-benz:906bb35",
-   "mm:mercedes-benz:906bb50-4x4",
-   "mm:mercedes-benz:906bb35-4x4",
-   "mm:mercedes-benz:906ba50-4x4",
-   "mm:mercedes-benz:906ba35-4x4",
-   "mm:mercedes-benz:kl3a4",
-   "mm:mercedes-benz:fl3a4",
-   "mm:mercedes-benz:e1-2007-46-0308-06",
-   "mm:mercedes-benz:e1-2007-46-0312-12",
-   "mm:mercedes-benz:e1-2007-46-1760-00-01-e1-2007-46-1761-00"
+   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0354-21-23-e1-2007-46-0294-10-11-e1-2007-46-0296-10-12-e1-2007-46-0300-15-16-e1-2007-46-0301-17-19-e1-2007-46-0304-06-e1-2007-46-0305-11",
+   "mm:mercedes-benz:types-906-ac-35-906ba50-906bb50-906ba35-906bb35-906bb50-4x4-906bb35-4x4-906ba50-4x4-906ba35-4x4-kl3a4-fl3a4",
+   "mm:mercedes-benz:e1-2007-46-0308-06-e1-2007-46-0312-12-e1-2007-46-1760-00-01-e1-2007-46-1761-00",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-10-april-2018-and-12-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d24854045302b870"
+  "enriquecido": true,
+  "hashContenido": "9df0125c0fbad9ef"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10002992"
 }

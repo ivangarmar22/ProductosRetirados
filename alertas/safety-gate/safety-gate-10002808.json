@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-03"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -36,7 +36,8 @@
     "4752215002831"
    ],
    "descripcion": "Líquido transparente en una botella de plástico.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Frasco de plástico transparente con tapa verde, que contiene 500 ml."
   }
  ],
  "riesgo": {
@@ -66,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Suecia",
   "paisOrigen": "Letonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "LV"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,11 +94,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c5533a8afb227082"
+  "enriquecido": true,
+  "hashContenido": "22fa7cf3c1de54cb"
  },
  "slug": "desinfectante-de-manos-pilot-safety-gate-10002808"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e9*168/2013*11329*00-*01",
     "Type: Z4"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 14 February 2019 and 19 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "The affected vehicles were manufactured between 14 February 2019 and 19 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 14 February 2019 and 19 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "IE",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +85,16 @@
   "claves": [
    "ref:A12/00124/21",
    "mm:zero-motorcycles:type-approval-number-e9-168-2013-11329-00-01",
-   "mm:zero-motorcycles:type-z4"
+   "mm:zero-motorcycles:type-z4",
+   "ml:zero-motorcycles:the-affected-vehicles-were-manufactured-between-14-february-2019-and-19-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "46225ce3f69c7b87"
+  "enriquecido": true,
+  "hashContenido": "f02a216403e1b33c"
  },
  "slug": "motocicleta-zero-motorcycles-safety-gate-10002986"
 }

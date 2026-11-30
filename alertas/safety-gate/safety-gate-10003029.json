@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-08"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -27,8 +27,7 @@
     "Headrush/Quickjump"
    ],
    "modelos": [
-    "QJ-150-12A QUICKjump",
-    "QJXL-150-20A QUICKjump XL"
+    "QJ-150-12A QUICKjump, QJXL-150-20A QUICKjump XL"
    ],
    "lotes": [
     {
@@ -37,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Dispositivo de frenado diseñado para ser utilizado como componente dentro de un sistema de caída libre en colores verde y azul. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -86,17 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00241/21",
-   "mm:headrush-quickjump:qj-150-12a-quickjump",
-   "mm:headrush-quickjump:qjxl-150-20a-quickjump-xl",
+   "mm:headrush-quickjump:qj-150-12a-quickjump-qjxl-150-20a-quickjump-xl",
    "ml:headrush-quickjump:all-batches"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6b26973b6a1da2aa"
+  "enriquecido": true,
+  "hashContenido": "68a5cdcdee4a8059"
  },
  "slug": "sistema-de-frenado-de-colector-automatico-headrush-quickjump-safety-gate-10003029"
 }

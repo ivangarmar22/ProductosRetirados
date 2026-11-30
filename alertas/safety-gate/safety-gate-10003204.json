@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Seat"
    ],
    "modelos": [
-    "e9*2007/46*6666*",
-    "e9*2007/46*6394*",
-    "Types: KN",
-    "KH"
+    "e9*2007/46*6666*, e9*2007/46*6394*, Types: KN, KH"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in 2020 and 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured in 2020 and 2021."
+   "fechasTexto": "The affected vehicles were manufactured in 2020 and 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00259/21",
-   "mm:seat:e9-2007-46-6666",
-   "mm:seat:e9-2007-46-6394",
-   "mm:seat:types-kn"
+   "mm:seat:e9-2007-46-6666-e9-2007-46-6394-types-kn-kh",
+   "ml:seat:the-affected-vehicles-were-manufactured-in-2020-and-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0e94d69fb085dc4b"
+  "enriquecido": true,
+  "hashContenido": "44491b392b2c2848"
  },
  "slug": "turismos-seat-safety-gate-10003204"
 }

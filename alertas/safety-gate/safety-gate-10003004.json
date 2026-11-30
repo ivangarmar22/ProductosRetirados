@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-31"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "12 January 2019 and 2 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Camión de recogida",
-   "fechasTexto": "12 January 2019 and 2 March 2020."
+   "fechasTexto": "12 January 2019 and 2 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00128/21",
-   "mm:dodge:type-approval-number-individual-approval"
+   "mm:dodge:type-approval-number-individual-approval",
+   "ml:dodge:12-january-2019-and-2-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2e419c49e279ec4f"
+  "enriquecido": true,
+  "hashContenido": "4c8362d474d1cae5"
  },
  "slug": "camion-de-recogida-dodge-safety-gate-10003004"
 }

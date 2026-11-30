@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Complete trailer wheel 175/70R13 86N Kenda KR209 RF mounted on steel rim 4.5Jx13 5/67&112 ET30 16"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "June to November 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Ruedas completas para remolques",
-   "fechasTexto": "June to November 2020"
+   "fechasTexto": "June to November 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Bélgica",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00217/21",
-   "mm:starco:complete-trailer-wheel-175-70r13-86n-kenda-kr209-rf-mounted-on-steel-rim-4-5jx13-5-67-112-et30-16"
+   "mm:starco:complete-trailer-wheel-175-70r13-86n-kenda-kr209-rf-mounted-on-steel-rim-4-5jx13-5-67-112-et30-16",
+   "ml:starco:june-to-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "10e6005783e7c1cb"
+  "enriquecido": true,
+  "hashContenido": "112e604ddb2d1102"
  },
  "slug": "ruedas-para-remolques-starco-safety-gate-10003136"
 }

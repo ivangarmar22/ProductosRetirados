@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e13*2007/46*1169*",
     "Type: AA"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 May and 24 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 11 May and 24 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 11 May and 24 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Chequia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "HU",
+   "PL",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +86,16 @@
   "claves": [
    "ref:A12/00136/21",
    "mm:skoda:type-approval-number-e13-2007-46-1169",
-   "mm:skoda:type-aa"
+   "mm:skoda:type-aa",
+   "ml:skoda:the-affected-vehicles-were-manufactured-between-11-may-and-24-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "07ebb3d735114041"
+  "enriquecido": true,
+  "hashContenido": "0ab484068d5cad22"
  },
  "slug": "turismos-skoda-safety-gate-10003036"
 }

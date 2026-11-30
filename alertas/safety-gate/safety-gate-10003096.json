@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-20"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval number: e1*2001/116*0450*",
-    "Type: 5N"
+    "Type-approval number: e1*2001/116*0450*, Type: 5N"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 15 December 2015 and 30 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos Tiguan R-Line.",
-   "fechasTexto": "The affected vehicles were manufactured between 15 December 2015 and 30 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 15 December 2015 and 30 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "IS",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +93,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00181/21",
-   "mm:vw:type-approval-number-e1-2001-116-0450",
-   "mm:vw:type-5n"
+   "mm:vw:type-approval-number-e1-2001-116-0450-type-5n",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-15-december-2015-and-30-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8267a8179e10282f"
+  "enriquecido": true,
+  "hashContenido": "94fd6ea461b9ac9f"
  },
  "slug": "turismos-vw-safety-gate-10003096"
 }

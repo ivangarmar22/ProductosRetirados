@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Ford"
    ],
    "modelos": [
-    "e13*2001/116*0185",
-    "Type: WA6"
+    "e13*2001/116*0185, Type: WA6"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 January 2015 and 18 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 20 January 2015 and 18 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 20 January 2015 and 18 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "IS",
+   "MT",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +93,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00273/21",
-   "mm:ford:e13-2001-116-0185",
-   "mm:ford:type-wa6"
+   "mm:ford:e13-2001-116-0185-type-wa6",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-20-january-2015-and-18-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b1e486d19f055edc"
+  "enriquecido": true,
+  "hashContenido": "e45c7a9b412afcc7"
  },
  "slug": "turismos-ford-safety-gate-10003233"
 }

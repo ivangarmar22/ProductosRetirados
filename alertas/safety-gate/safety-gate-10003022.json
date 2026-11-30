@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*0377",
-    "Type: M3"
+    "Type-approval number: e1*2007/46*0377, Type: M3"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 28 February and 14 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 28 February and 14 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 28 February and 14 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "GR",
+   "HU",
+   "PL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00134/21",
-   "mm:bmw:type-approval-number-e1-2007-46-0377",
-   "mm:bmw:type-m3"
+   "mm:bmw:type-approval-number-e1-2007-46-0377-type-m3",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-28-february-and-14-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9d1572a6ed1fb47c"
+  "enriquecido": true,
+  "hashContenido": "f0b7f7ca08bfc112"
  },
  "slug": "turismos-bmw-safety-gate-10003022"
 }

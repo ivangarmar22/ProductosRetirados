@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1918",
-    "e1*2007/46*2020",
-    "Types: G5X",
-    "G6X"
+    "Type-approval numbers: e1*2007/46*1918, e1*2007/46*2020, Types: G5X, G6X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 14 and 28 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 14 and 28 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 14 and 28 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "FR",
+   "HU",
+   "IE",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00099/21",
-   "mm:bmw:type-approval-numbers-e1-2007-46-1918",
-   "mm:bmw:e1-2007-46-2020",
-   "mm:bmw:types-g5x",
-   "mm:bmw:g6x"
+   "mm:bmw:type-approval-numbers-e1-2007-46-1918-e1-2007-46-2020-types-g5x-g6x",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-14-and-28-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "cbc7c4017f6cd80a"
+  "enriquecido": true,
+  "hashContenido": "85ff0d7a422da8b9"
  },
  "slug": "coche-de-pasajeros-bmw-safety-gate-10002944"
 }

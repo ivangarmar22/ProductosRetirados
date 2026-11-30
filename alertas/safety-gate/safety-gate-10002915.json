@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-14"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -34,7 +34,8 @@
     "092389798852"
    ],
    "descripcion": "Juguete suave que representa un halcón. Hace un sonido cuando se aplica presión sobre el vientre. Capucha en la cabeza y dos campanas metálicas unidas a los pies por un hilo de tela.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -68,7 +69,11 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -96,11 +101,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "92c191b03cc38a7f"
+  "enriquecido": true,
+  "hashContenido": "bfde9d43535cf760"
  },
  "slug": "juguete-suave-wild-republic-safety-gate-10002915"
 }

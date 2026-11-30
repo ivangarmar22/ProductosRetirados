@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Volvo"
    ],
    "modelos": [
-    "e9*2007/46*3146*07",
-    "e9*2007/46*3146*08"
+    "e9*2007/46*3146*07, e9*2007/46*3146*08"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 31 October 2019 and 19 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 31 October 2019 and 19 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 31 October 2019 and 19 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "LU",
+   "MT",
+   "PL",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00166/21",
-   "mm:volvo:e9-2007-46-3146-07",
-   "mm:volvo:e9-2007-46-3146-08"
+   "mm:volvo:e9-2007-46-3146-07-e9-2007-46-3146-08",
+   "ml:volvo:the-affected-vehicles-were-manufactured-between-31-october-2019-and-19-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a11ab55fda42248c"
+  "enriquecido": true,
+  "hashContenido": "492e559dc6dd1ea6"
  },
  "slug": "coche-de-pasajeros-volvo-safety-gate-10003068"
 }

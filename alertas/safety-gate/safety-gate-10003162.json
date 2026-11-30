@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e1*168/2013*00185*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Model year 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "Model year 2020"
+   "fechasTexto": "Model year 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Austria",
   "paisOrigen": "Austria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,15 +93,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00269/21",
-   "mm:ktm:e1-168-2013-00185-00"
+   "mm:ktm:e1-168-2013-00185-00",
+   "ml:ktm:model-year-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c3994a62d5e90738"
+  "enriquecido": true,
+  "hashContenido": "d21f5fe27c9317cf"
  },
  "slug": "motocicleta-ktm-safety-gate-10003162"
 }

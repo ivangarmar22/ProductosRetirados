@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Bürstner"
    ],
    "modelos": [
-    "Typ lt.Typgen.: E-2007/46",
-    "T-2007/46",
-    "Typgenehmigungsnummer: e13*2007/46*1873*06",
-    "e13*2007/46*1877*03"
+    "Typ lt.Typgen.: E-2007/46, T-2007/46",
+    "Typgenehmigungsnummer: e13*2007/46*1873*06, e13*2007/46*1877*03"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between March 2019 and March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Caravana",
-   "fechasTexto": "The affected vehicles were manufactured between March 2019 and March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between March 2019 and March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,18 +78,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00150/21",
-   "mm:burstner:typ-lt-typgen-e-2007-46",
-   "mm:burstner:t-2007-46",
-   "mm:burstner:typgenehmigungsnummer-e13-2007-46-1873-06",
-   "mm:burstner:e13-2007-46-1877-03"
+   "mm:burstner:typ-lt-typgen-e-2007-46-t-2007-46",
+   "mm:burstner:typgenehmigungsnummer-e13-2007-46-1873-06-e13-2007-46-1877-03",
+   "ml:burstner:the-affected-vehicles-were-manufactured-between-march-2019-and-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e9039cb0216749a7"
+  "enriquecido": true,
+  "hashContenido": "297e41f68d103dbe"
  },
  "slug": "caravana-burstner-safety-gate-10003057"
 }

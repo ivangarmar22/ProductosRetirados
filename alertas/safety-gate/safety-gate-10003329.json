@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e9*2007/46*3146*08 - e9*2007/46*3146*10"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2021"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "2021"
+   "fechasTexto": "2021",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "FR",
+   "LU",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +82,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00320/21",
-   "mm:volvo:e9-2007-46-3146-08-e9-2007-46-3146-10"
+   "mm:volvo:e9-2007-46-3146-08-e9-2007-46-3146-10",
+   "ml:volvo:2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e7e9a976488a746d"
+  "enriquecido": true,
+  "hashContenido": "65e1acb2660fcc1f"
  },
  "slug": "turismos-volvo-safety-gate-10003329"
 }

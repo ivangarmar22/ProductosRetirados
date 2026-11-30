@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-06"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Bugatti"
    ],
    "modelos": [
-    "Type-approval numbers: e1*KS07/46*0008*05 - e1*KS07/46*0008*13",
-    "Type: 5B"
+    "Type-approval numbers: e1*KS07/46*0008*05 - e1*KS07/46*0008*13, Type: 5B"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 January 2018 and 23 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vagón de pasajeros.",
-   "fechasTexto": "The affected vehicles were manufactured between 19 January 2018 and 23 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 19 January 2018 and 23 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,16 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00180/21",
-   "mm:bugatti:type-approval-numbers-e1-ks07-46-0008-05-e1-ks07-46-0008-13",
-   "mm:bugatti:type-5b"
+   "mm:bugatti:type-approval-numbers-e1-ks07-46-0008-05-e1-ks07-46-0008-13-type-5b",
+   "ml:bugatti:the-affected-vehicles-were-manufactured-between-19-january-2018-and-23-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0883bc72ac63b520"
+  "enriquecido": true,
+  "hashContenido": "74a5c10f7f95816b"
  },
  "slug": "turismos-bugatti-safety-gate-10003097"
 }

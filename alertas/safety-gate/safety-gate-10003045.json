@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Audi"
    ],
    "modelos": [
-    "e1*2001/116*0369*35-*36",
-    "e1*2007/46*1686 Typ: 8J"
+    "e1*2001/116*0369*35-*36, e1*2007/46*1686 Typ: 8J"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From January 2020 to September 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Vagón de pasajeros.",
-   "fechasTexto": "From January 2020 to September 2020"
+   "fechasTexto": "From January 2020 to September 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,16 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00137/21",
-   "mm:audi:e1-2001-116-0369-35-36",
-   "mm:audi:e1-2007-46-1686-typ-8j"
+   "mm:audi:e1-2001-116-0369-35-36-e1-2007-46-1686-typ-8j",
+   "ml:audi:from-january-2020-to-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "01472b0446759054"
+  "enriquecido": true,
+  "hashContenido": "1cabed1ccfb234eb"
  },
  "slug": "turismos-audi-safety-gate-10003045"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-04"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -36,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Avión azul con hélice. El producto se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón."
   }
  ],
  "riesgo": {
@@ -71,7 +72,12 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "MT",
+   "NO",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -104,11 +110,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9514a16e5b591a72"
+  "enriquecido": true,
+  "hashContenido": "20fc677d0dbde68f"
  },
  "slug": "plano-de-plastico-baghera-safety-gate-10003101"
 }

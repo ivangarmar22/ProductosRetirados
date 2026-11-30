@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e4*2007/46*1530*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 June and 14 December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 19 June and 14 December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 19 June and 14 December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "FI",
+   "FR",
+   "LU",
+   "PL",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00165/21",
-   "mm:kia:e4-2007-46-1530-00"
+   "mm:kia:e4-2007-46-1530-00",
+   "ml:kia:the-affected-vehicles-were-manufactured-between-19-june-and-14-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c08fefed083099bb"
+  "enriquecido": true,
+  "hashContenido": "abc17c10b32cb4b0"
  },
  "slug": "turismos-kia-safety-gate-10003069"
 }

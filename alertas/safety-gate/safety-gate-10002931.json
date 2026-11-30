@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,14 @@
     "Audi"
    ],
    "modelos": [
-    "Type-approval numbers: e13*2007/46*1084*",
-    "e1*2001/116*0430*",
-    "e13*2007/46*1083*",
-    "e1*2001/116*0473*",
-    "e13*2007/46*1179*",
-    "Types: B8",
-    "B81",
-    "8R",
-    "8R1",
-    "8R2"
+    "Type-approval numbers: e13*2007/46*1084*, e1*2001/116*0430*, e13*2007/46*1083*, e1*2001/116*0473*, e13*2007/46*1179*",
+    "Types: B8, B81, 8R, 8R1, 8R2"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Vehículos con airbag de conductor fabricados por Takata.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,7 +65,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "GR",
+   "MT",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -82,23 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00080/21",
-   "mm:audi:type-approval-numbers-e13-2007-46-1084",
-   "mm:audi:e1-2001-116-0430",
-   "mm:audi:e13-2007-46-1083",
-   "mm:audi:e1-2001-116-0473",
-   "mm:audi:e13-2007-46-1179",
-   "mm:audi:types-b8",
-   "mm:audi:b81",
-   "mm:audi:8r1",
-   "mm:audi:8r2"
+   "mm:audi:type-approval-numbers-e13-2007-46-1084-e1-2001-116-0430-e13-2007-46-1083-e1-2001-116-0473-e13-2007-46-1179",
+   "mm:audi:types-b8-b81-8r-8r1-8r2"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "31f7b63fb1644646"
+  "enriquecido": true,
+  "hashContenido": "fa8d492536c702a8"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10002931"
 }

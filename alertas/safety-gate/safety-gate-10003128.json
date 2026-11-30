@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Ssangyong"
    ],
    "modelos": [
-    "e9*2007/46*6294*",
-    "e8*2007/46*0360*",
-    "Types: XK",
-    "CW"
+    "e9*2007/46*6294*, e8*2007/46*0360*, Types: XK, CW"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 July 2015 and 7 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 1 July 2015 and 7 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1 July 2015 and 7 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "GR",
+   "LU",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00197/21",
-   "mm:ssangyong:e9-2007-46-6294",
-   "mm:ssangyong:e8-2007-46-0360",
-   "mm:ssangyong:types-xk"
+   "mm:ssangyong:e9-2007-46-6294-e8-2007-46-0360-types-xk-cw",
+   "ml:ssangyong:the-affected-vehicles-were-manufactured-between-1-july-2015-and-7-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "27306d4eaef3742f"
+  "enriquecido": true,
+  "hashContenido": "d907d16d0d4f3ce2"
  },
  "slug": "turismos-ssangyong-safety-gate-10003128"
 }

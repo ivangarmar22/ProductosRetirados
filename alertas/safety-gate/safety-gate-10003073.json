@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-05-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2001/116*0480*30 to 32",
-    "e1*2007/46*1884*00",
-    "Types: 204X",
-    "204X AMG"
+    "e1*2001/116*0480*30 to 32, e1*2007/46*1884*00, Types: 204X, 204X AMG"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 24 January and 17 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos BR 253.",
-   "fechasTexto": "The affected vehicles were manufactured between 24 January and 17 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 24 January and 17 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -80,18 +82,16 @@
  "dedup": {
   "claves": [
    "ref:INFO/00017/21",
-   "mm:mercedes-benz:e1-2001-116-0480-30-to-32",
-   "mm:mercedes-benz:e1-2007-46-1884-00",
-   "mm:mercedes-benz:types-204x",
-   "mm:mercedes-benz:204x-amg"
+   "mm:mercedes-benz:e1-2001-116-0480-30-to-32-e1-2007-46-1884-00-types-204x-204x-amg",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-24-january-and-17-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dde95efec4ee3f31"
+  "enriquecido": true,
+  "hashContenido": "6375657b83035fa6"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003073"
 }

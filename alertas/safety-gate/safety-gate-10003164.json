@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,40 +27,19 @@
     "Unsinn"
    ],
    "modelos": [
-    "K 825-13-1260",
-    "K 825-13-1400",
-    "K 825-13-1400-K",
-    "KC 2042-13-1750",
-    "KIK 2030-13-1500",
-    "LK 2030-13-1570",
-    "LK 825-13-1280",
-    "LK 825-13-1420",
-    "PK 2036-13-2040",
-    "WEB 22",
-    "WEB 24",
-    "WEB 44",
-    "Models: AS 826-13-1550",
-    "GTP 2027-13-1500",
-    "GTP 2030-13-1750",
-    "GTP 2036-13-1750",
-    "GTP 2036-13-2040",
-    "GTP 2027-13-1500",
-    "GTP 2030-13-2040",
-    "K 1021-13-1100",
-    "K 2025-13-1400",
-    "K 2030-13-1550",
-    "K 2030-13-1550-K",
-    "Type-approval numbers: e1*2007/46*0616*03",
-    "e1*2007/46*0116*03",
-    "e1*2007/46*0234*03",
-    "Types: U75",
-    "GTP 35",
-    "KK 20-30"
+    "K 825-13-1260; K 825-13-1400; K 825-13-1400-K; KC 2042-13-1750; KIK 2030-13-1500; LK 2030-13-1570; LK 825-13-1280; LK 825-13-1420; PK 2036-13-2040; WEB 22; WEB 24; WEB 44",
+    "Models: AS 826-13-1550; GTP 2027-13-1500; GTP 2030-13-1750; GTP 2036-13-1750; GTP 2036-13-2040; GTP 2027-13-1500; GTP 2030-13-2040; K 1021-13-1100; K 2025-13-1400; K 2030-13-1550; K 2030-13-1550-K;",
+    "Type-approval numbers: e1*2007/46*0616*03; e1*2007/46*0116*03; e1*2007/46*0234*03; Types: U75, GTP 35, KK 20-30"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected trailers were manufactured between 28 July 25 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Remolque",
-   "fechasTexto": "The affected trailers were manufactured between 28 July 25 October 2020."
+   "fechasTexto": "The affected trailers were manufactured between 28 July 25 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -90,7 +69,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -100,42 +82,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00223/21",
-   "mm:unsinn:k-825-13-1260",
-   "mm:unsinn:k-825-13-1400",
-   "mm:unsinn:k-825-13-1400-k",
-   "mm:unsinn:kc-2042-13-1750",
-   "mm:unsinn:kik-2030-13-1500",
-   "mm:unsinn:lk-2030-13-1570",
-   "mm:unsinn:lk-825-13-1280",
-   "mm:unsinn:lk-825-13-1420",
-   "mm:unsinn:pk-2036-13-2040",
-   "mm:unsinn:web-22",
-   "mm:unsinn:web-24",
-   "mm:unsinn:web-44",
-   "mm:unsinn:models-as-826-13-1550",
-   "mm:unsinn:gtp-2027-13-1500",
-   "mm:unsinn:gtp-2030-13-1750",
-   "mm:unsinn:gtp-2036-13-1750",
-   "mm:unsinn:gtp-2036-13-2040",
-   "mm:unsinn:gtp-2030-13-2040",
-   "mm:unsinn:k-1021-13-1100",
-   "mm:unsinn:k-2025-13-1400",
-   "mm:unsinn:k-2030-13-1550",
-   "mm:unsinn:k-2030-13-1550-k",
-   "mm:unsinn:type-approval-numbers-e1-2007-46-0616-03",
-   "mm:unsinn:e1-2007-46-0116-03",
-   "mm:unsinn:e1-2007-46-0234-03",
-   "mm:unsinn:types-u75",
-   "mm:unsinn:gtp-35",
-   "mm:unsinn:kk-20-30"
+   "mm:unsinn:k-825-13-1260-k-825-13-1400-k-825-13-1400-k-kc-2042-13-1750-kik-2030-13-1500-lk-2030-13-1570-lk-825-13-1280-lk-825-13-1420-pk-2036-13-2040-web-22-web-24-web-44",
+   "mm:unsinn:models-as-826-13-1550-gtp-2027-13-1500-gtp-2030-13-1750-gtp-2036-13-1750-gtp-2036-13-2040-gtp-2027-13-1500-gtp-2030-13-2040-k-1021-13-1100-k-2025-13-1400-k-2030-13-1550-k-2030-13-1550-k",
+   "mm:unsinn:type-approval-numbers-e1-2007-46-0616-03-e1-2007-46-0116-03-e1-2007-46-0234-03-types-u75-gtp-35-kk-20-30",
+   "ml:unsinn:the-affected-trailers-were-manufactured-between-28-july-25-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "eddd0875cc31a7c1"
+  "enriquecido": true,
+  "hashContenido": "10bfed5350fc613b"
  },
  "slug": "remolque-unsinn-safety-gate-10003164"
 }

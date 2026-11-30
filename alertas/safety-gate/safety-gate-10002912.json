@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-13"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,18 @@
     "Volvo"
    ],
    "modelos": [
-    "Types: 225",
-    "227",
-    "235",
-    "236",
-    "246",
-    "256",
-    "Chassis: 0421125 - 0422417 // 0067970 - 0068306 // 0161949 - 0162075 // 0132890 - 0133072 // 0722021 - 0728723 // 0688074 - 0692218",
-    "e4*2007/46*1315*09",
-    "e4*2007/46*1315*09",
-    "e4*2007/46*1067*10",
-    "e4*2007/46*1067*09",
-    "e4*2007/46*1067*10",
-    "e4*2007/46*1220*10",
-    "e4*2007/46*0929*15"
+    "Types: 225, 227, 235, 236, 246, 256; Chassis: 0421125 - 0422417 // 0067970 - 0068306 // 0161949 - 0162075 // 0132890 - 0133072 // 0722021 - 0728723 // 0688074 - 0692218.",
+    "e4*2007/46*1315*09, e4*2007/46*1315*09, e4*2007/46*1067*10, e4*2007/46*1067*09, e4*2007/46*1067*10, e4*2007/46*1220*10, e4*2007/46*0929*15"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in 2021."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos Volvo V60, V60CC, V90, V90CC, XC60 y XC90 (modelo del año 2021).",
-   "fechasTexto": "The affected vehicles were manufactured in 2021."
+   "fechasTexto": "The affected vehicles were manufactured in 2021.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE",
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,26 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00068/21",
-   "mm:volvo:types-225",
-   "mm:volvo:227",
-   "mm:volvo:235",
-   "mm:volvo:236",
-   "mm:volvo:246",
-   "mm:volvo:256",
-   "mm:volvo:chassis-0421125-0422417-0067970-0068306-0161949-0162075-0132890-0133072-0722021-0728723-0688074-0692218",
-   "mm:volvo:e4-2007-46-1315-09",
-   "mm:volvo:e4-2007-46-1067-10",
-   "mm:volvo:e4-2007-46-1067-09",
-   "mm:volvo:e4-2007-46-1220-10",
-   "mm:volvo:e4-2007-46-0929-15"
+   "mm:volvo:types-225-227-235-236-246-256-chassis-0421125-0422417-0067970-0068306-0161949-0162075-0132890-0133072-0722021-0728723-0688074-0692218",
+   "mm:volvo:e4-2007-46-1315-09-e4-2007-46-1315-09-e4-2007-46-1067-10-e4-2007-46-1067-09-e4-2007-46-1067-10-e4-2007-46-1220-10-e4-2007-46-0929-15",
+   "ml:volvo:the-affected-vehicles-were-manufactured-in-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dcc3de5bfe0f8fc8"
+  "enriquecido": true,
+  "hashContenido": "a58a04871d5c2b80"
  },
  "slug": "coche-de-pasajeros-volvo-safety-gate-10002912"
 }

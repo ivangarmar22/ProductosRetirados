@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-08-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Man"
    ],
    "modelos": [
-    "Models: B.2007.46.017",
-    "B.2007.46.018",
-    "Type-approval numbers: e1*2007/46*1955*01 bis *05",
-    "e1*2007/46*1956*02 bis *05"
+    "Models: B.2007.46.017, B.2007.46.018",
+    "Type-approval numbers: e1*2007/46*1955*01 bis *05, e1*2007/46*1956*02 bis *05"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "February 2018 to November 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "February 2018 to November 2020"
+   "fechasTexto": "February 2018 to November 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +81,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00096/21",
-   "mm:man:models-b-2007-46-017",
-   "mm:man:b-2007-46-018",
-   "mm:man:type-approval-numbers-e1-2007-46-1955-01-bis-05",
-   "mm:man:e1-2007-46-1956-02-bis-05"
+   "mm:man:models-b-2007-46-017-b-2007-46-018",
+   "mm:man:type-approval-numbers-e1-2007-46-1955-01-bis-05-e1-2007-46-1956-02-bis-05",
+   "ml:man:february-2018-to-november-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "541fd715a54d5900"
+  "enriquecido": true,
+  "hashContenido": "16442311bd142206"
  },
  "slug": "autobus-man-safety-gate-10002929"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-25"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -27,18 +27,15 @@
     "Garnier"
    ],
    "modelos": [
-    "Fructis Hair Food (Banana",
-    "Aloe Vera",
-    "Macadamia",
-    "Papaya",
-    "...)"
+    "Fructis Hair Food (Banana, Aloe Vera, Macadamia, Papaya,...)"
    ],
    "lotes": [],
    "ean": [
     "3600542315388"
    ],
    "descripcion": "Champú y acondicionador en una botella de plástico",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Botella con una foto de fruta en la etiqueta"
   }
  ],
  "riesgo": {
@@ -68,7 +65,12 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "GR",
+   "PL",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,18 +86,15 @@
   "claves": [
    "ref:A11/00001/21",
    "ean:3600542315388",
-   "mm:garnier:fructis-hair-food-banana",
-   "mm:garnier:aloe-vera",
-   "mm:garnier:macadamia",
-   "mm:garnier:papaya"
+   "mm:garnier:fructis-hair-food-banana-aloe-vera-macadamia-papaya"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7955d22901dc13c9"
+  "enriquecido": true,
+  "hashContenido": "d1c685cb3475dc5d"
  },
  "slug": "champu-y-acondicionador-garnier-safety-gate-10002629"
 }

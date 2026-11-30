@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,23 +27,18 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0450*",
-    "e1*2007/46*2014*",
-    "e1*2007/46*0623*",
-    "e1*2001/116*0211*",
-    "e13*2007/46*1845*",
-    "e1*2007/46*0627*",
-    "Types: 5N",
-    "CD",
-    "AU",
-    "1T",
-    "AUV",
-    "A1"
+    "Type-approval numbers: e1*2001/116*0450* , e1*2007/46*2014*, e1*2007/46*0623*, e1*2001/116*0211*, e13*2007/46*1845*, e1*2007/46*0627*",
+    "Types: 5N, CD, AU, 1T, AUV, A1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 June and 31 August 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos con caja de cambios automática.",
-   "fechasTexto": "The affected vehicles were manufactured between 26 June and 31 August 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 26 June and 31 August 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,7 +68,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,22 +92,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00262/21",
-   "mm:vw:type-approval-numbers-e1-2001-116-0450",
-   "mm:vw:e1-2007-46-2014",
-   "mm:vw:e1-2007-46-0623",
-   "mm:vw:e1-2001-116-0211",
-   "mm:vw:e13-2007-46-1845",
-   "mm:vw:e1-2007-46-0627",
-   "mm:vw:types-5n",
-   "mm:vw:auv"
+   "mm:vw:type-approval-numbers-e1-2001-116-0450-e1-2007-46-2014-e1-2007-46-0623-e1-2001-116-0211-e13-2007-46-1845-e1-2007-46-0627",
+   "mm:vw:types-5n-cd-au-1t-auv-a1",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-26-june-and-31-august-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "af8ad1a00f925a68"
+  "enriquecido": true,
+  "hashContenido": "6d026f1c20c1256f"
  },
  "slug": "turismos-vw-safety-gate-10003199"
 }

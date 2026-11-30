@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Jeep Wrangler: 20 June 2019 – 24 July 2019; Jeep Gladiator: 17 June 2019 – 16 July 2019; RAM 1500 Pickup Truck: 22 June 2019 – 2 August 2019; RAM 2500 Pickup Truck: 17 June 2019 – 24 June 2019"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "Jeep Wrangler: 20 June 2019 – 24 July 2019; Jeep Gladiator: 17 June 2019 – 16 July 2019; RAM 1500 Pickup Truck: 22 June 2019 – 2 August 2019; RAM 2500 Pickup Truck: 17 June 2019 – 24 June 2019"
+   "fechasTexto": "Jeep Wrangler: 20 June 2019 – 24 July 2019; Jeep Gladiator: 17 June 2019 – 16 July 2019; RAM 1500 Pickup Truck: 22 June 2019 – 2 August 2019; RAM 2500 Pickup Truck: 17 June 2019 – 24 June 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00163/21",
-   "mm:jeep-dodge:type-approval-number-individual-approval"
+   "mm:jeep-dodge:type-approval-number-individual-approval",
+   "ml:jeep-dodge:jeep-wrangler-20-june-2019-24-july-2019-jeep-gladiator-17-june-2019-16-july-2019-ram-1500-pickup-truck-22-june-2019-2-august-2019-ram-2500-pickup-truck-17-june-2019-24-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c4e675fa9da1e1fe"
+  "enriquecido": true,
+  "hashContenido": "f1d81041abd133e3"
  },
  "slug": "turismos-jeep-dodge-safety-gate-10003084"
 }

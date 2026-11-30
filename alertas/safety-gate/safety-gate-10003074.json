@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Models: 963-0-A",
-    "963-4-A",
-    "963-0-C",
-    "963-4-C",
-    "963-0-D",
-    "963-7-E",
-    "963-4-E",
-    "Type-approval numbers: e1*2007/46*0726",
-    "e1*2007/46*0727",
-    "e1*2007/46*0732",
-    "e1*2007/46*0734",
-    "e1*2007/46*0735",
-    "e1*2007/46*0736",
-    "e1*2007/46*0737"
+    "Models: 963-0-A, 963-4-A, 963-0-C, 963-4-C, 963-0-D, 963-7-E, 963-4-E",
+    "Type-approval numbers: e1*2007/46*0726, e1*2007/46*0727, e1*2007/46*0732, e1*2007/46*0734, e1*2007/46*0735, e1*2007/46*0736, e1*2007/46*0737"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "12 June 2020 to 19 June 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "12 June 2020 to 19 June 2020"
+   "fechasTexto": "12 June 2020 to 19 June 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "PL",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,28 +84,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00177/21",
-   "mm:mercedes-benz:models-963-0-a",
-   "mm:mercedes-benz:963-4-a",
-   "mm:mercedes-benz:963-0-c",
-   "mm:mercedes-benz:963-4-c",
-   "mm:mercedes-benz:963-0-d",
-   "mm:mercedes-benz:963-7-e",
-   "mm:mercedes-benz:963-4-e",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0726",
-   "mm:mercedes-benz:e1-2007-46-0727",
-   "mm:mercedes-benz:e1-2007-46-0732",
-   "mm:mercedes-benz:e1-2007-46-0734",
-   "mm:mercedes-benz:e1-2007-46-0735",
-   "mm:mercedes-benz:e1-2007-46-0736",
-   "mm:mercedes-benz:e1-2007-46-0737"
+   "mm:mercedes-benz:models-963-0-a-963-4-a-963-0-c-963-4-c-963-0-d-963-7-e-963-4-e",
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0726-e1-2007-46-0727-e1-2007-46-0732-e1-2007-46-0734-e1-2007-46-0735-e1-2007-46-0736-e1-2007-46-0737",
+   "ml:mercedes-benz:12-june-2020-to-19-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6f1f8d67dc54681f"
+  "enriquecido": true,
+  "hashContenido": "84bfc12597db0d11"
  },
  "slug": "camion-mercedes-benz-safety-gate-10003074"
 }

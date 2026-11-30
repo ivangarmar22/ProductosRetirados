@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2024-03-13"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -43,7 +43,8 @@
     "8717953275486"
    ],
    "descripcion": "Juguete suave con caja de música en forma de zorro (Robin el zorro) y una ballena (Moby the Whal).",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón."
   }
  ],
  "riesgo": {
@@ -73,7 +74,13 @@
   "ccaa": [],
   "paisNotificante": "Suecia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE",
+   "DE",
+   "FI",
+   "FR",
+   "LU"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -124,11 +131,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "db3c5451cfa88b5f"
+  "enriquecido": true,
+  "hashContenido": "a9d5be9d2c41ade4"
  },
  "slug": "juguete-suave-flow-safety-gate-10002911"
 }

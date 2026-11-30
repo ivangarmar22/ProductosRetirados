@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0431*55-58",
-    "e1*2001/116*0457*46-49",
-    "e1*2001/116*0480*35-36",
-    "Types: 204",
-    "204 K",
-    "204 X"
+    "Type-approval numbers: e1*2001/116*0431*55-58, e1*2001/116*0457*46-49, e1*2001/116*0480*35-36",
+    "Types: 204, 204 K, 204 X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 December 2019 and 18 May 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: Clase C (BR 205), GLC (BR 253) y EQC (BR 293).",
-   "fechasTexto": "The affected vehicles were manufactured between 11 December 2019 and 18 May 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 11 December 2019 and 18 May 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +70,25 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,20 +103,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00149/21",
-   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0431-55-58",
-   "mm:mercedes-benz:e1-2001-116-0457-46-49",
-   "mm:mercedes-benz:e1-2001-116-0480-35-36",
-   "mm:mercedes-benz:types-204",
-   "mm:mercedes-benz:204-k",
-   "mm:mercedes-benz:204-x"
+   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0431-55-58-e1-2001-116-0457-46-49-e1-2001-116-0480-35-36",
+   "mm:mercedes-benz:types-204-204-k-204-x",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-11-december-2019-and-18-may-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "36217c29505896c9"
+  "enriquecido": true,
+  "hashContenido": "926d523d7c4a2312"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003056"
 }

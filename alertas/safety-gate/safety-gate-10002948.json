@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 November 2009 and 25 January 2013."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 22 November 2009 and 25 January 2013."
+   "fechasTexto": "The affected vehicles were manufactured between 22 November 2009 and 25 January 2013.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,15 +78,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00100/21",
-   "mm:infiniti:type-approval-number-individual-approval"
+   "mm:infiniti:type-approval-number-individual-approval",
+   "ml:infiniti:the-affected-vehicles-were-manufactured-between-22-november-2009-and-25-january-2013"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e734117209470278"
+  "enriquecido": true,
+  "hashContenido": "b52d259606b3f42d"
  },
  "slug": "turismos-infiniti-safety-gate-10002948"
 }

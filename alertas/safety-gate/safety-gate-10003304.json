@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0480*24 to *36",
-    "Type: 204X"
+    "Type-approval numbers: e1*2001/116*0480*24 to *36, Type: 204X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 January 2018 and 21 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: BR 253. Vehículos equipados con un motor de gasolina AMG y 4MATIC.",
-   "fechasTexto": "The affected vehicles were manufactured between 12 January 2018 and 21 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 12 January 2018 and 21 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +69,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "LU",
+   "MT",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,16 +98,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00338/21",
-   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0480-24-to-36",
-   "mm:mercedes-benz:type-204x"
+   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0480-24-to-36-type-204x",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-12-january-2018-and-21-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5422a7644bb07cda"
+  "enriquecido": true,
+  "hashContenido": "499638fb2dc51a56"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003304"
 }

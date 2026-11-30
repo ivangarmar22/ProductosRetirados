@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-13"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "E1*44R04/17*301383*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "29 June 2020 to 7 October 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Sistema de retención infantil.",
-   "fechasTexto": "29 June 2020 to 7 October 2020"
+   "fechasTexto": "29 June 2020 to 7 October 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "HR",
+   "IE",
+   "IS",
+   "LV",
+   "PL",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,15 +94,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00138/21",
-   "mm:recaro:e1-44r04-17-301383-00"
+   "mm:recaro:e1-44r04-17-301383-00",
+   "ml:recaro:29-june-2020-to-7-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "be0bf8f75de79d98"
+  "enriquecido": true,
+  "hashContenido": "3462ccc163e5b5e8"
  },
  "slug": "asiento-de-coche-para-ninos-recaro-safety-gate-10002994"
 }

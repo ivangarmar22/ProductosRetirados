@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,21 @@
     "Dacia"
    ],
    "modelos": [
-    "e2*2001/116*0314*83",
-    "e2*2001/116*0314*84",
-    "e2*2001/116*0314*85",
-    "e2*2001/116*0314*86",
-    "e2*2001/116*0314*87",
-    "e2*2001/116*0314*88",
-    "e2*2007/46*0030*40",
-    "e2*2007/46*0030*41",
-    "e2*2007/46*0030*42",
-    "e2*2007/46*0030*43"
+    "e2*2001/116*0314*83, e2*2001/116*0314*84, e2*2001/116*0314*85, e2*2001/116*0314*86, e2*2001/116*0314*87,",
+    "e2*2001/116*0314*88, e2*2007/46*0030*40, e2*2007/46*0030*41, e2*2007/46*0030*42, e2*2007/46*0030*43"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Dacia Duster: manufactured between 1 September 2017 and the end of 28 April 2018"
+    },
+    {
+     "numero": "Dacia Sandero: manufactured between 1 September 2017 and 19 October 2018;"
+    }
+   ],
    "ean": [],
    "descripcion": "Dacia Sandero II y Logan II MCV DàD con un motor diésel dCi de 1,5 litros fabricado en Tánger y Pitesti. Dacia Duster DàD con un motor diésel dCi de 1,5 litros fabricado en Pitesti.",
-   "fechasTexto": "Dacia Duster: manufactured between 1 September 2017 and the end of 28 April 2018Dacia Sandero: manufactured between 1 September 2017 and 19 October 2018;"
+   "fechasTexto": "Dacia Duster: manufactured between 1 September 2017 and the end of 28 April 2018Dacia Sandero: manufactured between 1 September 2017 and 19 October 2018;",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +71,10 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE",
+   "MT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,24 +84,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00104/21",
-   "mm:dacia:e2-2001-116-0314-83",
-   "mm:dacia:e2-2001-116-0314-84",
-   "mm:dacia:e2-2001-116-0314-85",
-   "mm:dacia:e2-2001-116-0314-86",
-   "mm:dacia:e2-2001-116-0314-87",
-   "mm:dacia:e2-2001-116-0314-88",
-   "mm:dacia:e2-2007-46-0030-40",
-   "mm:dacia:e2-2007-46-0030-41",
-   "mm:dacia:e2-2007-46-0030-42",
-   "mm:dacia:e2-2007-46-0030-43"
+   "mm:dacia:e2-2001-116-0314-83-e2-2001-116-0314-84-e2-2001-116-0314-85-e2-2001-116-0314-86-e2-2001-116-0314-87",
+   "mm:dacia:e2-2001-116-0314-88-e2-2007-46-0030-40-e2-2007-46-0030-41-e2-2007-46-0030-42-e2-2007-46-0030-43",
+   "ml:dacia:dacia-duster-manufactured-between-1-september-2017-and-the-end-of-28-april-2018",
+   "ml:dacia:dacia-sandero-manufactured-between-1-september-2017-and-19-october-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "28d9fffa8302cb85"
+  "enriquecido": true,
+  "hashContenido": "4276a6958f0e7e4f"
  },
  "slug": "coche-de-pasajeros-dacia-safety-gate-10002822"
 }

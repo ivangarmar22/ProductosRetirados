@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-04"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -24,7 +24,8 @@
   {
    "nombre": "Lauren Deluxe - Little Sister",
    "marcas": [
-    "Nugar, TOI-TOYS"
+    "Nugar",
+    "TOI-TOYS"
    ],
    "modelos": [
     "Art no. 04585Z"
@@ -36,7 +37,8 @@
    ],
    "ean": [],
    "descripcion": "Dos muñecas, una con cabello castaño y la otra con cabello rubio.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Espalda de cartón con blíster de plástico transparente."
   }
  ],
  "riesgo": {
@@ -93,16 +95,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00326/21",
-   "mm:nugar-toi-toys:art-no-04585z",
-   "ml:nugar-toi-toys:1900155"
+   "mm:nugar:art-no-04585z",
+   "ml:nugar:1900155",
+   "mm:toi-toys:art-no-04585z",
+   "ml:toi-toys:1900155"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "40704e89e7d93946"
+  "enriquecido": true,
+  "hashContenido": "aa99f2e33854d57b"
  },
  "slug": "muneca-de-plastico-nugar-toi-toys-safety-gate-10003273"
 }

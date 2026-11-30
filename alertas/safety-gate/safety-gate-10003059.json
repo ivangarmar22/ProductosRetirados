@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2007/46*2115*01",
-    "Type: R2S"
+    "e1*2007/46*2115*01, Type: R2S"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 July and 21 December 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos BR 223.",
-   "fechasTexto": "The affected vehicles were manufactured between 22 July and 21 December 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 22 July and 21 December 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +96,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00152/21",
-   "mm:mercedes-benz:e1-2007-46-2115-01",
-   "mm:mercedes-benz:type-r2s"
+   "mm:mercedes-benz:e1-2007-46-2115-01-type-r2s",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-22-july-and-21-december-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "06b18ffbcbc088d1"
+  "enriquecido": true,
+  "hashContenido": "c9fac8347c52f42e"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003059"
 }

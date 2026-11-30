@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-12"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -25,13 +25,13 @@
    "nombre": "Limo de juguete",
    "marcas": [],
    "modelos": [
-    "BDD: 12/2019",
-    "Lot# 0151843"
+    "BDD: 12/2019; Lot# 0151843"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Limo de juguete en un pequeño paquete con forma de fantasma.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +66,9 @@
   "ccaa": [],
   "paisNotificante": "Dinamarca",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,11 +86,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2ea65feb63cc4666"
+  "enriquecido": true,
+  "hashContenido": "10807dd4e6db0b12"
  },
  "slug": "limo-de-juguete-safety-gate-10002908"
 }

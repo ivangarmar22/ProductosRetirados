@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46*1878*06",
     "Types: R1EAMG"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 17 May 2018 and 30 April 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie AMG GT Coupé de 4 puertas (BR 290).",
-   "fechasTexto": "The affected vehicles were manufactured between 17 May 2018 and 30 April 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 17 May 2018 and 30 April 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FR",
+   "GR",
+   "HU",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,15 +97,16 @@
   "claves": [
    "ref:A12/00222/21",
    "mm:mercedes-benz:type-approval-number-e1-2007-46-1878-06",
-   "mm:mercedes-benz:types-r1eamg"
+   "mm:mercedes-benz:types-r1eamg",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-17-may-2018-and-30-april-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d6a2bbc7b92058e0"
+  "enriquecido": true,
+  "hashContenido": "0bbce14cde79b5a9"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10003163"
 }

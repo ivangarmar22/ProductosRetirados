@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Nimoto"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between January 2012 and January 2015."
+    }
+   ],
    "ean": [],
    "descripcion": "Scooter eléctrico (versión de 25 km/h y versión de 40 km/h) con dos baterías de iones de litio extraíbles.",
-   "fechasTexto": "The affected vehicles were manufactured between January 2012 and January 2015."
+   "fechasTexto": "The affected vehicles were manufactured between January 2012 and January 2015.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -70,15 +75,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/00132/21"
+   "ref:A12/00132/21",
+   "ml:nimoto:the-affected-vehicles-were-manufactured-between-january-2012-and-january-2015"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6952dc5db03690b7"
+  "enriquecido": true,
+  "hashContenido": "de3f638f7c506e3a"
  },
  "slug": "scooter-electrico-nimoto-safety-gate-10002962"
 }

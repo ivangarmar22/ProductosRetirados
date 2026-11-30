@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-11"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -34,7 +34,8 @@
    ],
    "ean": [],
    "descripcion": "Bola de estrés con carcasa verde hecha de plástico muy suave y con un relleno muy suave (fluido), en una red negra. Cuando la bola es apretada, la cáscara sobresale a través de la malla de la red para formar burbujas azules.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Producto suelto con etiqueta adjunta."
   }
  ],
  "riesgo": {
@@ -68,7 +69,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -87,11 +91,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a768060ace04deaa"
+  "enriquecido": true,
+  "hashContenido": "809515cca627da31"
  },
  "slug": "juguete-exprimible-eddy-toys-safety-gate-10003064"
 }

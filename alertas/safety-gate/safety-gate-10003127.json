@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2024-04-16"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Bomba de agua sumergible, alimentada por red.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón."
   }
  ],
  "riesgo": {
@@ -66,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HU"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,11 +100,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "38c793d2670c0752"
+  "enriquecido": true,
+  "hashContenido": "698e1bd9dfba001f"
  },
  "slug": "bomba-de-agua-sumergible-olsa-safety-gate-10003127"
 }

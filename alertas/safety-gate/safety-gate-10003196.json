@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-06-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e2*2007/46*0538*05"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 3 March 2016 and 30 May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Modelo (código de marco): Proace (MDZ, MPY); Año de modelo: 2016~2019.",
-   "fechasTexto": "The affected vehicles were manufactured between 3 March 2016 and 30 May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 3 March 2016 and 30 May 2019.",
+   "envase": "De VIN: VABHS# GZ066917 — GZ125440; VABHV# GZ011089 — GZ128143; VABHX# GZ029569 — GZ128397; VB9HF# GZ128895 — GZ135305; VBBHS# GZ052460 — GZ126906; VBBHV# GZ010225 — GZ152266; VBBHX# GZ010228 — GZ152479; VCBHV# GZ108675 — GZ108675."
   }
  ],
  "riesgo": {
@@ -62,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00246/21",
-   "mm:toyota:e2-2007-46-0538-05"
+   "mm:toyota:e2-2007-46-0538-05",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-3-march-2016-and-30-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "575de4ff1c943fdf"
+  "enriquecido": true,
+  "hashContenido": "62d43f7d190b0b6a"
  },
  "slug": "turismos-toyota-safety-gate-10003196"
 }

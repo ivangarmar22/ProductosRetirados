@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-13"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -24,7 +24,8 @@
   {
    "nombre": "Kids' watch Call Me",
    "marcas": [
-    "1) TF1- Tel Force One, FOREVER 2) TF1- T, Forever Active"
+    "1) TF1- Tel Force One, FOREVER 2) TF1- T",
+    "Forever Active"
    ],
    "modelos": [
     "GSM036541",
@@ -32,14 +33,18 @@
    ],
    "lotes": [
     {
-     "numero": "323707615111756IMEI: 359423071511753"
+     "numero": "323707615111756"
+    },
+    {
+     "numero": "IMEI: 359423071511753"
     }
    ],
    "ean": [
     "5900495681904"
    ],
    "descripcion": "Reloj inteligente para niños.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de tarjetas blanca con foto y texto."
   }
  ],
  "riesgo": {
@@ -77,7 +82,10 @@
   "ccaa": [],
   "paisNotificante": "Dinamarca",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LT",
+   "LV"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,17 +105,22 @@
   "claves": [
    "ref:A12/00250/21",
    "ean:5900495681904",
-   "mm:1-tf1-tel-force-one-forever-2-tf1-t-forever-active:gsm036541",
-   "mm:1-tf1-tel-force-one-forever-2-tf1-t-forever-active:kw-50",
-   "ml:1-tf1-tel-force-one-forever-2-tf1-t-forever-active:323707615111756imei-359423071511753"
+   "mm:1-tf1-tel-force-one-forever-2-tf1-t:gsm036541",
+   "mm:1-tf1-tel-force-one-forever-2-tf1-t:kw-50",
+   "ml:1-tf1-tel-force-one-forever-2-tf1-t:323707615111756",
+   "ml:1-tf1-tel-force-one-forever-2-tf1-t:imei-359423071511753",
+   "mm:forever-active:gsm036541",
+   "mm:forever-active:kw-50",
+   "ml:forever-active:323707615111756",
+   "ml:forever-active:imei-359423071511753"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "302928d5483a0a7b"
+  "enriquecido": true,
+  "hashContenido": "24e45de73db072a4"
  },
  "slug": "reloj-inteligente-para-ninos-1-tf1-tel-force-one-forever-2-tf1-t-forev-safety-gate-10003185"
 }

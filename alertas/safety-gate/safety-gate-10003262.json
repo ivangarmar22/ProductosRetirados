@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e13*2007/46*1911*04",
     "Type: DEH"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 7 May 2018 and 5 July 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 7 May 2018 and 5 July 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 7 May 2018 and 5 July 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FR",
+   "GR",
+   "HR",
+   "PL",
+   "RO",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +88,16 @@
   "claves": [
    "ref:INFO/00058/21",
    "mm:ford:type-approval-number-e13-2007-46-1911-04",
-   "mm:ford:type-deh"
+   "mm:ford:type-deh",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-7-may-2018-and-5-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3d67d8cb2aa2cdeb"
+  "enriquecido": true,
+  "hashContenido": "a22de13fde74ffff"
  },
  "slug": "coche-de-pasajeros-ford-safety-gate-10003262"
 }

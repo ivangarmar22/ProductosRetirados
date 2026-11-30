@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e11*2007/46*4002*03"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 25 January 2018 and 28 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Kia Stinger (CK), Años de modelo: 2018, 2019.",
-   "fechasTexto": "The affected vehicles were manufactured between 25 January 2018 and 28 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 25 January 2018 and 28 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,15 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "IS",
+   "LU",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00085/21",
-   "mm:kia:e11-2007-46-4002-03"
+   "mm:kia:e11-2007-46-4002-03",
+   "ml:kia:the-affected-vehicles-were-manufactured-between-25-january-2018-and-28-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a6665699b713d0e7"
+  "enriquecido": true,
+  "hashContenido": "98cb49d1ca504dbc"
  },
  "slug": "turismos-kia-safety-gate-10002926"
 }

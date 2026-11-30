@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e6*2007/46*0348*03"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 27 August and 8 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Aygo — código de marco KGB40, WMI: JTD, Rango por número de marco: VDS — VIS: JGNEC# — 0N569824-0N577423, KGNEC# — 0N569303-0N577522",
-   "fechasTexto": "The affected vehicles were manufactured between 27 August and 8 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 27 August and 8 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Bulgaria",
   "paisOrigen": "Bélgica",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "GR",
+   "HR",
+   "HU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00082/21",
-   "mm:toyota:e6-2007-46-0348-03"
+   "mm:toyota:e6-2007-46-0348-03",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-27-august-and-8-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1efb10f436c32c3a"
+  "enriquecido": true,
+  "hashContenido": "2e975e3c41a1153d"
  },
  "slug": "turismos-toyota-safety-gate-10002933"
 }

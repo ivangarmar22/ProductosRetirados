@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Mitsubishi"
    ],
    "modelos": [
-    "Outlander: e1*2007/46*1218*xx",
-    "Outlander PHE: e1*2001/116*046*xx",
-    "Eclipse Cross: e1*2007/46*1769*xx"
+    "Outlander: e1*2007/46*1218*xx; Outlander PHE: e1*2001/116*046*xx; Eclipse Cross: e1*2007/46*1769*xx"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured up to June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Los vehículos con la parte genuina de la selección de valor reemplazaron el parabrisas calentado. Año de modelo: 2013-2020 (Outlander, Outlander PHEV); 2018-2020 (Eclipse Cross).",
-   "fechasTexto": "The affected vehicles were manufactured up to June 2019."
+   "fechasTexto": "The affected vehicles were manufactured up to June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +82,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00310/21",
-   "mm:mitsubishi:outlander-e1-2007-46-1218-xx",
-   "mm:mitsubishi:outlander-phe-e1-2001-116-046-xx",
-   "mm:mitsubishi:eclipse-cross-e1-2007-46-1769-xx"
+   "mm:mitsubishi:outlander-e1-2007-46-1218-xx-outlander-phe-e1-2001-116-046-xx-eclipse-cross-e1-2007-46-1769-xx",
+   "ml:mitsubishi:the-affected-vehicles-were-manufactured-up-to-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e614c6fe773a3404"
+  "enriquecido": true,
+  "hashContenido": "8ddf347e5e887273"
  },
  "slug": "turismos-mitsubishi-safety-gate-10003315"
 }

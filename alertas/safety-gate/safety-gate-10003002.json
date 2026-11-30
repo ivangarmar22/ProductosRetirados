@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,29 +27,18 @@
     "Yamaha"
    ],
    "modelos": [
-    "Type-approval numbers: e13*2002/24*0574",
-    "e13*168/2013*00001",
-    "e13*168/2013*00008",
-    "e13*168/2013*00286",
-    "e13*168/2013*00332",
-    "e13*168/2013*00047",
-    "e13*168/2013*00660",
-    "e13*2002/24*0653",
-    "e13*168/2013*00062",
-    "Types: RP23",
-    "RP28",
-    "RN45",
-    "RN57",
-    "RN58",
-    "SJ14",
-    "SJ18",
-    "DP04",
-    "DP07"
+    "Type-approval numbers: e13*2002/24*0574, e13*168/2013*00001, e13*168/2013*00008, e13*168/2013*00286, e13*168/2013*00332, e13*168/2013*00047, e13*168/2013*00660, e13*2002/24*0653, e13*168/2013*00062",
+    "Types: RP23, RP28, RN45, RN57, RN58, SJ14, SJ18, DP04, DP07"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2012 and 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "The affected vehicles were manufactured between 2012 and 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 2012 and 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,7 +68,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "GR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,32 +90,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00127/21",
-   "mm:yamaha:type-approval-numbers-e13-2002-24-0574",
-   "mm:yamaha:e13-168-2013-00001",
-   "mm:yamaha:e13-168-2013-00008",
-   "mm:yamaha:e13-168-2013-00286",
-   "mm:yamaha:e13-168-2013-00332",
-   "mm:yamaha:e13-168-2013-00047",
-   "mm:yamaha:e13-168-2013-00660",
-   "mm:yamaha:e13-2002-24-0653",
-   "mm:yamaha:e13-168-2013-00062",
-   "mm:yamaha:types-rp23",
-   "mm:yamaha:rp28",
-   "mm:yamaha:rn45",
-   "mm:yamaha:rn57",
-   "mm:yamaha:rn58",
-   "mm:yamaha:sj14",
-   "mm:yamaha:sj18",
-   "mm:yamaha:dp04",
-   "mm:yamaha:dp07"
+   "mm:yamaha:type-approval-numbers-e13-2002-24-0574-e13-168-2013-00001-e13-168-2013-00008-e13-168-2013-00286-e13-168-2013-00332-e13-168-2013-00047-e13-168-2013-00660-e13-2002-24-0653-e13-168-2013-00062",
+   "mm:yamaha:types-rp23-rp28-rn45-rn57-rn58-sj14-sj18-dp04-dp07",
+   "ml:yamaha:the-affected-vehicles-were-manufactured-between-2012-and-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "94fc0206376951d7"
+  "enriquecido": true,
+  "hashContenido": "f4d00b76e5a6a79e"
  },
  "slug": "motocicleta-yamaha-safety-gate-10003002"
 }

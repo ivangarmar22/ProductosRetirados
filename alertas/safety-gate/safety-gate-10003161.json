@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-02"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -27,8 +27,7 @@
     "VADES"
    ],
    "modelos": [
-    "VADESEPT 110",
-    "750 ml"
+    "VADESEPT 110, 750 ml"
    ],
    "lotes": [
     {
@@ -39,7 +38,8 @@
     "5060422940259"
    ],
    "descripcion": "Biocida en un frasco de 750 ml con dispensador de pulverización.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Botella blanca y verde para 750 ml de producto, con un tapón verde dispensador de aerosol."
   }
  ],
  "riesgo": {
@@ -69,7 +69,9 @@
   "ccaa": [],
   "paisNotificante": "Eslovenia",
   "paisOrigen": "Croacia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,17 +87,16 @@
   "claves": [
    "ref:A12/00210/21",
    "ean:5060422940259",
-   "mm:vades:vadesept-110",
-   "mm:vades:750-ml",
+   "mm:vades:vadesept-110-750-ml",
    "ml:vades:batch-with-exp-date-12-2022"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9124bb60de1b2344"
+  "enriquecido": true,
+  "hashContenido": "bec3e071a98bb181"
  },
  "slug": "biocida-vades-safety-gate-10003161"
 }

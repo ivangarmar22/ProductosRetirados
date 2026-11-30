@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-01"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -32,7 +32,8 @@
    ],
    "ean": [],
    "descripcion": "Juguete sensorial consistente en un tubo continuo de color verde neón de plástico, lleno de una solución acuosa y animales plásticos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una carcasa de plástico incolora, transparente y flexible."
   }
  ],
  "riesgo": {
@@ -66,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "HR",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,11 +89,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "75085cd754a57a10"
+  "enriquecido": true,
+  "hashContenido": "5506bd6e43941355"
  },
  "slug": "juguete-sensorial-water-wiggler-safety-gate-10002752"
 }

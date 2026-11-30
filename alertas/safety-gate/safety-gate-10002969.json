@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-03-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-01"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "CAMDEMS"
    ],
    "modelos": [
-    "CA-11",
-    "GS-0051"
+    "CA-11 / GS-0051"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Adaptador de cargador de pared blanca. El producto se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -86,16 +86,15 @@
  "dedup": {
   "claves": [
    "ref:INFO/00053/21",
-   "mm:camdems:ca-11",
-   "mm:camdems:gs-0051"
+   "mm:camdems:ca-11-gs-0051"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5998999430ad81bb"
+  "enriquecido": true,
+  "hashContenido": "3437210d13abd7a8"
  },
  "slug": "adaptador-de-cargador-camdems-safety-gate-10002969"
 }

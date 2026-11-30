@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2021-02-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-11-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0211",
-    "e1*2001/116*0307*58",
-    "Types.: 1T",
-    "3C"
+    "Type-approval numbers: e1*2001/116*0211, e1*2001/116*0307*58",
+    "Types.: 1T, 3C"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 June and 23 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 20 June and 23 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 20 June and 23 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +81,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00220/21",
-   "mm:vw:type-approval-numbers-e1-2001-116-0211",
-   "mm:vw:e1-2001-116-0307-58",
-   "mm:vw:types-1t"
+   "mm:vw:type-approval-numbers-e1-2001-116-0211-e1-2001-116-0307-58",
+   "mm:vw:types-1t-3c",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-20-june-and-23-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "64a6db089c956224"
+  "enriquecido": true,
+  "hashContenido": "1ac4ed9ea12b406b"
  },
  "slug": "turismos-vw-safety-gate-10003155"
 }
