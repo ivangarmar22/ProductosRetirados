@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-31"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Mitsubishi"
    ],
    "modelos": [
-    "e1*2007/46*0527*01",
-    "e1*2007/46*0527*00",
-    "e1*2007/46*0527*02"
+    "e1*2007/46*0527*01, e1*2007/46*0527*00, e1*2007/46*0527*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Model year: 2010-2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Mitsubishi i-MiEV (HA3W, HA4W)",
-   "fechasTexto": "Model year: 2010-2019."
+   "fechasTexto": "Model year: 2010-2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "HR",
+   "IE",
+   "LU",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01467/20",
-   "mm:mitsubishi:e1-2007-46-0527-01",
-   "mm:mitsubishi:e1-2007-46-0527-00",
-   "mm:mitsubishi:e1-2007-46-0527-02"
+   "mm:mitsubishi:e1-2007-46-0527-01-e1-2007-46-0527-00-e1-2007-46-0527-02",
+   "ml:mitsubishi:model-year-2010-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5a5278414ea16296"
+  "enriquecido": true,
+  "hashContenido": "780c4e5168b24b82"
  },
  "slug": "turismos-mitsubishi-safety-gate-10002380"
 }

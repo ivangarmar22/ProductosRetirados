@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,7 +30,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Arnés de 4 puntos vendido como accesorio para vehículos BRP Can-Am Maverick.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -60,7 +61,9 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "México",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,11 +86,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a4ee6c23079446e0"
+  "enriquecido": true,
+  "hashContenido": "12b46ac37efbabfc"
  },
  "slug": "arnes-para-vehiculos-de-motor-immi-safety-gate-10002291"
 }

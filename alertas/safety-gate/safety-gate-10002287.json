@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-18"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "FBA15D0XCWQJU000013TOYHE0603"
+     "numero": "FBA15D0XCWQJU000013"
+    },
+    {
+     "numero": "TOYHE0603"
     }
    ],
    "ean": [],
    "descripcion": "Baby playmat con un arco y juguetes colgantes y un piano en la parte inferior para los pies. Número ASIN — X000ZPMFYR. El producto se vendió en línea, en particular a través de Amazon.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón con imagen y nombre del producto en la parte delantera."
   }
  ],
  "riesgo": {
@@ -83,15 +87,16 @@
   "claves": [
    "ref:A12/01573/20",
    "mm:kafmda:he0603",
-   "ml:kafmda:fba15d0xcwqju000013toyhe0603"
+   "ml:kafmda:fba15d0xcwqju000013",
+   "ml:kafmda:toyhe0603"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e7f808d3dac6ab15"
+  "enriquecido": true,
+  "hashContenido": "fc35cf064a8ddb2d"
  },
  "slug": "alfombrilla-de-platino-kafmda-safety-gate-10002287"
 }

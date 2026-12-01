@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-26"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "27.04.2020EXP04.2022"
+     "numero": "27.04.2020"
+    },
+    {
+     "numero": "EXP04.2022"
     }
    ],
    "ean": [],
    "descripcion": "Gel de mano antibacteriano para desinfección",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Envase de plástico de 100 ml sin cierre a prueba de niños"
   }
  ],
  "riesgo": {
@@ -83,15 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01598/20",
-   "ml:mir-24:27-04-2020exp04-2022"
+   "ml:mir-24:27-04-2020",
+   "ml:mir-24:exp04-2022"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "76c1ee9958b4d3ac"
+  "enriquecido": true,
+  "hashContenido": "f58dd8f74c023487"
  },
  "slug": "desinfectante-de-manos-mir-24-safety-gate-10002485"
 }

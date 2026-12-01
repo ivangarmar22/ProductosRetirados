@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,17 @@
     "Renault"
    ],
    "modelos": [
-    "e2*2007/46*0016*33",
-    "e2*2007*46*0016*34",
-    "e2*2007/46*0022*24",
-    "e2*2007*46*0022*25",
-    "e2*2007/46*0022*26",
-    "e2*2007*46*0047*27",
-    "e2*2007/46*0047*28",
-    "e2*2007*46*0047*29"
+    "e2*2007/46*0016*33, e2*2007*46*0016*34, e2*2007/46*0022*24, e2*2007*46*0022*25, e2*2007/46*0022*26, e2*2007*46*0047*27, e2*2007/46*0047*28, e2*2007*46*0047*29"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Master III - X62 products from the plant in Batilly."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos afectados: Renault Master III X62, socios interesados: Nissan (505 vehículos) Renault Truck (107 vehículos) Opel (725 vehículos). Producido del 27/02/2019 al 07/11/2019.",
-   "fechasTexto": "Master III - X62 products from the plant in Batilly."
+   "fechasTexto": "Master III - X62 products from the plant in Batilly.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +67,14 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "PL",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01609/20",
-   "mm:renault:e2-2007-46-0016-33",
-   "mm:renault:e2-2007-46-0016-34",
-   "mm:renault:e2-2007-46-0022-24",
-   "mm:renault:e2-2007-46-0022-25",
-   "mm:renault:e2-2007-46-0022-26",
-   "mm:renault:e2-2007-46-0047-27",
-   "mm:renault:e2-2007-46-0047-28",
-   "mm:renault:e2-2007-46-0047-29"
+   "mm:renault:e2-2007-46-0016-33-e2-2007-46-0016-34-e2-2007-46-0022-24-e2-2007-46-0022-25-e2-2007-46-0022-26-e2-2007-46-0047-27-e2-2007-46-0047-28-e2-2007-46-0047-29",
+   "ml:renault:master-iii-x62-products-from-the-plant-in-batilly"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f10e294c194db7ca"
+  "enriquecido": true,
+  "hashContenido": "fc594b77ba206872"
  },
  "slug": "vehiculo-de-utilidad-renault-safety-gate-10002083"
 }

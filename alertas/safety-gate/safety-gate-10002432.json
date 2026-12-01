@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e3*2001/116*0232*31",
     "Type: 250"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 June 2019 and 27 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 1 June 2019 and 27 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1 June 2019 and 27 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "RO"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +82,16 @@
   "claves": [
    "ref:A12/01550/20",
    "mm:fiat:type-approval-number-e3-2001-116-0232-31",
-   "mm:fiat:type-250"
+   "mm:fiat:type-250",
+   "ml:fiat:the-affected-vehicles-were-manufactured-between-1-june-2019-and-27-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d586a9d5a428b8fe"
+  "enriquecido": true,
+  "hashContenido": "7d5f66f5f780bfb7"
  },
  "slug": "turismos-fiat-safety-gate-10002432"
 }

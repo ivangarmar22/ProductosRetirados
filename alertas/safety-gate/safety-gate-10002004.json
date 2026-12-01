@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-04-06"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Piaggio"
    ],
    "modelos": [
-    "e9*168/2013*11015*04",
-    "e9*168/2013*11015*05",
-    "e9*168/2013*11015*06 e9*168/2013*11015*07",
-    "e9*168/2013*11015*08",
-    "e9*168/2013*11015*09",
-    "e9*168/2013*11015*10",
-    "e9*168/2013*11086*00",
-    "e9*168/2013*11358*00 e9*168/2013*11358*01"
+    "e9*168/2013*11015*04,e9*168/2013*11015*05,e9*168/2013*11015*06 e9*168/2013*11015*07,e9*168/2013*11015*08,e9*168/2013*11015*09",
+    "e9*168/2013*11015*10,e9*168/2013*11086*00,e9*168/2013*11358*00 e9*168/2013*11358*01"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "October 2018 to October 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Scooter",
-   "fechasTexto": "October 2018 to October 2019"
+   "fechasTexto": "October 2018 to October 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,19 @@
   "ccaa": [],
   "paisNotificante": "Italia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +90,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01452/20",
-   "mm:piaggio:e9-168-2013-11015-04",
-   "mm:piaggio:e9-168-2013-11015-05",
-   "mm:piaggio:e9-168-2013-11015-06-e9-168-2013-11015-07",
-   "mm:piaggio:e9-168-2013-11015-08",
-   "mm:piaggio:e9-168-2013-11015-09",
-   "mm:piaggio:e9-168-2013-11015-10",
-   "mm:piaggio:e9-168-2013-11086-00",
-   "mm:piaggio:e9-168-2013-11358-00-e9-168-2013-11358-01"
+   "mm:piaggio:e9-168-2013-11015-04-e9-168-2013-11015-05-e9-168-2013-11015-06-e9-168-2013-11015-07-e9-168-2013-11015-08-e9-168-2013-11015-09",
+   "mm:piaggio:e9-168-2013-11015-10-e9-168-2013-11086-00-e9-168-2013-11358-00-e9-168-2013-11358-01",
+   "ml:piaggio:october-2018-to-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0f5e6cda802d8357"
+  "enriquecido": true,
+  "hashContenido": "ae29b317dfaec479"
  },
  "slug": "scooter-piaggio-safety-gate-10002004"
 }

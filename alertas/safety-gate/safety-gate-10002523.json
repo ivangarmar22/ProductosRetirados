@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-28"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "C 20206 1TP TC 019/2011"
+     "numero": "C 20206 1"
+    },
+    {
+     "numero": "TP TC 019/2011"
     }
    ],
    "ean": [],
    "descripcion": "Máscara protectora de filtración respiratoria de media cara etiquetada como FFP3 NR D con válvula.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envasa individualmente en una bolsa de plástico transparente, y se distribuye en cajas de cartón con una capacidad de 500 piezas. La caja carece de elementos de identificación y caracterización del producto u otra etiqueta aplicada en la caja."
   }
  ],
  "riesgo": {
@@ -66,7 +70,9 @@
   "ccaa": [],
   "paisNotificante": "Rumanía",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -98,15 +104,16 @@
   "claves": [
    "ref:INFO/00174/20",
    "mm:3m-counterfeit:3m-9332",
-   "ml:3m-counterfeit:c-20206-1tp-tc-019-2011"
+   "ml:3m-counterfeit:c-20206-1",
+   "ml:3m-counterfeit:tp-tc-019-2011"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c53167e3ef08ddbf"
+  "enriquecido": true,
+  "hashContenido": "0e24112425ca61f6"
  },
  "slug": "mascara-de-filtro-de-particulas-3m-counterfeit-safety-gate-10002523"
 }

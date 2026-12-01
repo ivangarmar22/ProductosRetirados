@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "e1*2007/46*1909*03 to *08",
-    "Type F2B"
+    "e1*2007/46*1909*03 to *08, Type F2B"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 April 2019 and 5 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: X247.",
-   "fechasTexto": "The affected vehicles were manufactured between 22 April 2019 and 5 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 22 April 2019 and 5 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,24 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +94,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01599/20",
-   "mm:mercedes-benz:e1-2007-46-1909-03-to-08",
-   "mm:mercedes-benz:type-f2b"
+   "mm:mercedes-benz:e1-2007-46-1909-03-to-08-type-f2b",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-22-april-2019-and-5-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0ae161d19a6e2c27"
+  "enriquecido": true,
+  "hashContenido": "ae3a3e5f2f26f34b"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10002470"
 }

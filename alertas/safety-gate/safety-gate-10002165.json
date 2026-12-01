@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-25"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,10 +27,8 @@
     "Nattou"
    ],
    "modelos": [
-    "337794",
-    "879644",
-    "337795",
-    "879651",
+    "337794 / 879644 /",
+    "337795 / 879651",
     "879637"
    ],
    "lotes": [],
@@ -40,7 +38,8 @@
     "5414673879651"
    ],
    "descripcion": "Anillo de dentición de silicona con un ratón rosado o un oso y una cadena de perlas de madera y silicona adheridas a él. El producto se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -70,7 +69,12 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE",
+   "DK",
+   "FI",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -93,19 +97,17 @@
    "ean:5414673879637",
    "ean:5414673879644",
    "ean:5414673879651",
-   "mm:nattou:337794",
-   "mm:nattou:879644",
-   "mm:nattou:337795",
-   "mm:nattou:879651",
+   "mm:nattou:337794-879644",
+   "mm:nattou:337795-879651",
    "mm:nattou:879637"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "496f55231eece203"
+  "enriquecido": true,
+  "hashContenido": "20f6498ba2ed5efb"
  },
  "slug": "mordedor-de-bebe-nattou-safety-gate-10002165"
 }

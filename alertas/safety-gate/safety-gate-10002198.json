@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-26"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,7 +29,13 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "1/0606/201/0638/201/0938/20"
+     "numero": "1/0606/20"
+    },
+    {
+     "numero": "1/0638/20"
+    },
+    {
+     "numero": "1/0938/20"
     }
    ],
    "ean": [
@@ -38,7 +44,8 @@
     "9120071315603"
    ],
    "descripcion": "Crema de ducha con tres aromas/aromas diferentes: «Clima & Matcha» (verde), «Raspberry & Coconut» (rosa), y «Blueberry & Vanilla» (azul), respectivamente.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una bolsa de plástico con una ventana transparente y un cierre de tornillo con una tapa de plástico. Las bolsas son verdes, rosadas o azules dependiendo del aroma del producto."
   }
  ],
  "riesgo": {
@@ -99,15 +106,17 @@
    "ean:9120071315573",
    "ean:9120071315580",
    "ean:9120071315603",
-   "ml:waltz-7:1-0606-201-0638-201-0938-20"
+   "ml:waltz-7:1-0606-20",
+   "ml:waltz-7:1-0638-20",
+   "ml:waltz-7:1-0938-20"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7b085177f01d2fb0"
+  "enriquecido": true,
+  "hashContenido": "a9236368c4f8a346"
  },
  "slug": "crema-de-ducha-waltz-7-safety-gate-10002198"
 }

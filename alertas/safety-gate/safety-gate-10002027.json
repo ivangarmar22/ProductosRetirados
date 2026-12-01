@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-15"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,9 +27,7 @@
     "eolo"
    ],
    "modelos": [
-    "37088",
-    "37090",
-    "37089"
+    "37088; 37090; 37089"
    ],
    "lotes": [],
    "ean": [
@@ -38,7 +36,8 @@
     "8411936715807"
    ],
    "descripcion": "Juguete con pilas en forma de perro, disponible en diferentes colores (púrpura, rosa, blanca — tipo «Bobtail»). El compartimiento de baterías se encuentra en el vientre (2 pilas AA x 1,5 V, incluidas).",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón con ventana de celofán."
   }
  ],
  "riesgo": {
@@ -68,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Austria",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,17 +91,15 @@
    "ean:8411936715791",
    "ean:8411936715814",
    "ean:8411936715807",
-   "mm:eolo:37088",
-   "mm:eolo:37090",
-   "mm:eolo:37089"
+   "mm:eolo:37088-37090-37089"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bb6c7c81175cea87"
+  "enriquecido": true,
+  "hashContenido": "8c7f5917140391c4"
  },
  "slug": "juguete-suave-eolo-safety-gate-10002027"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,20 +27,17 @@
     "Renault"
    ],
    "modelos": [
-    "e2*2007*46*0470*00",
-    "e2*2007/46*0470*01",
-    "e2*2007/46*0470*03",
-    "e2*2007/46*0470*04",
-    "e2*2007/46*0470*05",
-    "e2*2007/46*0470*06",
-    "e2*2007/46*0470*07",
-    "e2*2007/46*0470*08",
-    "e2*2007/46*0470*09"
+    "e2*2007*46*0470*00, e2*2007/46*0470*01, e2*2007/46*0470*03, e2*2007/46*0470*04, e2*2007/46*0470*05, e2*2007/46*0470*06, e2*2007/46*0470*07, e2*2007/46*0470*08, e2*2007/46*0470*09"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 January 2015 and 15 October 2018."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 1 January 2015 and 15 October 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 1 January 2015 and 15 October 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -70,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "NL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,23 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01466/20",
-   "mm:renault:e2-2007-46-0470-00",
-   "mm:renault:e2-2007-46-0470-01",
-   "mm:renault:e2-2007-46-0470-03",
-   "mm:renault:e2-2007-46-0470-04",
-   "mm:renault:e2-2007-46-0470-05",
-   "mm:renault:e2-2007-46-0470-06",
-   "mm:renault:e2-2007-46-0470-07",
-   "mm:renault:e2-2007-46-0470-08",
-   "mm:renault:e2-2007-46-0470-09"
+   "mm:renault:e2-2007-46-0470-00-e2-2007-46-0470-01-e2-2007-46-0470-03-e2-2007-46-0470-04-e2-2007-46-0470-05-e2-2007-46-0470-06-e2-2007-46-0470-07-e2-2007-46-0470-08-e2-2007-46-0470-09",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-1-january-2015-and-15-october-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f7ca807d07a9cd01"
+  "enriquecido": true,
+  "hashContenido": "69504ab5b0aa6a7f"
  },
  "slug": "turismos-renault-safety-gate-10002085"
 }

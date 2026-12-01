@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-19"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -37,7 +37,8 @@
     "745883796038"
    ],
    "descripcion": "Cargador inalámbrico portátil para dispositivos móviles.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,7 +74,12 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "IE",
+   "LU",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -100,11 +106,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "82097d32dd4cb45d"
+  "enriquecido": true,
+  "hashContenido": "e31844cf010b2a2c"
  },
  "slug": "cargador-inalambrico-portatil-belkin-safety-gate-10002541"
 }

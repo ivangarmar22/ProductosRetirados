@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Volvo"
    ],
    "modelos": [
-    "Type: 184: Chassis: from 0147860 to 0317579",
-    "Type: 384: Chassis: from 0000167 to 0287593"
+    "Type: 184: Chassis: from 0147860 to 0317579 ; Type: 384: Chassis: from 0000167 to 0287593."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2001 and 2003."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos Volvo S60 y S80, modelo año 2001-2003, equipados con airbags del conductor que contienen infladores FG2 Twin con propulsor 5AT 148N.",
-   "fechasTexto": "The affected vehicles were manufactured between 2001 and 2003."
+   "fechasTexto": "The affected vehicles were manufactured between 2001 and 2003.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "GR",
+   "HR",
+   "MT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,16 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01535/20",
-   "mm:volvo:type-184-chassis-from-0147860-to-0317579",
-   "mm:volvo:type-384-chassis-from-0000167-to-0287593"
+   "mm:volvo:type-184-chassis-from-0147860-to-0317579-type-384-chassis-from-0000167-to-0287593",
+   "ml:volvo:the-affected-vehicles-were-manufactured-between-2001-and-2003"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9cbc2bba3827a770"
+  "enriquecido": true,
+  "hashContenido": "b404dc7ee436a576"
  },
  "slug": "turismos-volvo-safety-gate-10002439"
 }

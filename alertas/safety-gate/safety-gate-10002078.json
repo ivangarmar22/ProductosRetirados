@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-17"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -31,12 +31,19 @@
    ],
    "lotes": [
     {
-     "numero": "101017 101717102417"
+     "numero": "101017"
+    },
+    {
+     "numero": "101717"
+    },
+    {
+     "numero": "102417"
     }
    ],
    "ean": [],
    "descripcion": "Juguete de madera con forma de perro con cuatro ruedas rojas de colores, una cola negra y orejas marrones.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalado en una caja de cartón."
   }
  ],
  "riesgo": {
@@ -98,15 +105,17 @@
   "claves": [
    "ref:A11/00094/20",
    "mm:plan-toys:5101",
-   "ml:plan-toys:101017-101717102417"
+   "ml:plan-toys:101017",
+   "ml:plan-toys:101717",
+   "ml:plan-toys:102417"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d73bd4a59ff3177d"
+  "enriquecido": true,
+  "hashContenido": "21a086b436cca965"
  },
  "slug": "juguete-de-madera-plan-toys-safety-gate-10002078"
 }

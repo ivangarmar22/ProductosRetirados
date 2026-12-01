@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Peugeot"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0070*44",
-    "e2*2007/46*0639*08",
-    "e2*2007/46*0625*08",
-    "Types: C",
-    "U",
-    "E"
+    "Type-approval numbers: e2*2007/46*0070*44, e2*2007/46*0639*08, e2*2007/46*0625*08",
+    "Types: C, U, E"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 14 January 2019 and 11 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 14 January 2019 and 11 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 14 January 2019 and 11 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Marruecos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,18 +80,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01462/20",
-   "mm:peugeot:type-approval-numbers-e2-2007-46-0070-44",
-   "mm:peugeot:e2-2007-46-0639-08",
-   "mm:peugeot:e2-2007-46-0625-08",
-   "mm:peugeot:types-c"
+   "mm:peugeot:type-approval-numbers-e2-2007-46-0070-44-e2-2007-46-0639-08-e2-2007-46-0625-08",
+   "mm:peugeot:types-c-u-e",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-14-january-2019-and-11-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ba47559dd7621b74"
+  "enriquecido": true,
+  "hashContenido": "832b95bbc3ac328c"
  },
  "slug": "coche-de-pasajeros-peugeot-safety-gate-10002323"
 }

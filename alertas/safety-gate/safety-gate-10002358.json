@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between May 2017 and June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between May 2017 and June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between May 2017 and June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01465/20",
-   "mm:adly-moto:type-approval-number-individual-approval"
+   "mm:adly-moto:type-approval-number-individual-approval",
+   "ml:adly-moto:the-affected-vehicles-were-manufactured-between-may-2017-and-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "017f8272db7a7f94"
+  "enriquecido": true,
+  "hashContenido": "2ace70cfd3bf7e59"
  },
  "slug": "vehiculo-de-todo-terreno-adly-moto-safety-gate-10002358"
 }

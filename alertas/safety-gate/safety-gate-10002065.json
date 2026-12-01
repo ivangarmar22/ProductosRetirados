@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-17"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,8 +27,7 @@
     "Small Foot"
    ],
    "modelos": [
-    "7545",
-    "01776"
+    "7545 / 01776"
    ],
    "lotes": [
     {
@@ -37,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Caja de música de madera. El producto se vendió en línea, en particular a través de bol.com.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalado en un paquete de cartón."
   }
  ],
  "riesgo": {
@@ -90,17 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01492/20",
-   "mm:small-foot:7545",
-   "mm:small-foot:01776",
+   "mm:small-foot:7545-01776",
    "ml:small-foot:4020972075451"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "02730100c2ef269e"
+  "enriquecido": true,
+  "hashContenido": "fcdfbb197dae806a"
  },
  "slug": "juguete-de-madera-small-foot-safety-gate-10002065"
 }

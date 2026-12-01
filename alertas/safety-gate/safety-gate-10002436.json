@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,17 @@
     "Hyundai"
    ],
    "modelos": [
-    "e4*2007/46*1259*01",
-    "e4*2007/46*1259*04",
-    "e4*2007/46*1259*05",
-    "e4*2007/46*1259*06",
-    "e4*2007/46*1259*07",
-    "e4*2007/46*1259*08"
+    "e4*2007/46*1259*01, e4*2007/46*1259*04, e4*2007/46*1259*05, e4*2007/46*1259*06, e4*2007/46*1259*07, e4*2007/46*1259*08"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between January 2018 and March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Año de modelo: 2018 ~ 2020. De VIN: KMHK581GFJU000076 — KMHK381HFLU077579.",
-   "fechasTexto": "The affected vehicles were manufactured between January 2018 and March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between January 2018 and March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01534/20",
-   "mm:hyundai:e4-2007-46-1259-01",
-   "mm:hyundai:e4-2007-46-1259-04",
-   "mm:hyundai:e4-2007-46-1259-05",
-   "mm:hyundai:e4-2007-46-1259-06",
-   "mm:hyundai:e4-2007-46-1259-07",
-   "mm:hyundai:e4-2007-46-1259-08"
+   "mm:hyundai:e4-2007-46-1259-01-e4-2007-46-1259-04-e4-2007-46-1259-05-e4-2007-46-1259-06-e4-2007-46-1259-07-e4-2007-46-1259-08",
+   "ml:hyundai:the-affected-vehicles-were-manufactured-between-january-2018-and-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fccd3ff9ee02cfe9"
+  "enriquecido": true,
+  "hashContenido": "188f9f6934a32726"
  },
  "slug": "turismos-hyundai-safety-gate-10002436"
 }

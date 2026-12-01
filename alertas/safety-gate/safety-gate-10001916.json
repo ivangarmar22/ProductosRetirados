@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-10"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -27,8 +27,7 @@
     "SOFTSHEEN-CARSON Dark and Lovely"
    ],
    "modelos": [
-    "dry",
-    "dull hair"
+    "dry, dull hair"
    ],
    "lotes": [
     {
@@ -37,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Tratamiento hidratante del cabello anunciado para el cabello seco/dull. El producto también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico de 150 ml."
   }
  ],
  "riesgo": {
@@ -71,7 +71,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Sudáfrica",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -86,17 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01310/20",
-   "mm:softsheen-carson-dark-and-lovely:dry",
-   "mm:softsheen-carson-dark-and-lovely:dull-hair",
+   "mm:softsheen-carson-dark-and-lovely:dry-dull-hair",
    "ml:softsheen-carson-dark-and-lovely:z-h-347"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f081e9487b05e4fc"
+  "enriquecido": true,
+  "hashContenido": "92e9e8297035b2ec"
  },
  "slug": "crema-para-el-tratamiento-del-cabello-softsheen-carson-dark-and-lovely-safety-gate-10001916"
 }

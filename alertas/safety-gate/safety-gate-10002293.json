@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Can-am"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 7 October 2019 and 27 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 7 October 2019 and 27 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 7 October 2019 and 27 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -60,7 +65,14 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "México",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FI",
+   "LU",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -69,15 +81,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/01503/20"
+   "ref:A12/01503/20",
+   "ml:can-am:the-affected-vehicles-were-manufactured-between-7-october-2019-and-27-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dfbe34930615948d"
+  "enriquecido": true,
+  "hashContenido": "f54ac4ccabc4b4bb"
  },
  "slug": "vehiculo-de-motor-de-tres-ruedas-can-am-safety-gate-10002293"
 }

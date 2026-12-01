@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-11"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Adaptador de CA. Especificaciones eléctricas: Naciones Unidas: 400v, en 16A, 50 Hz, IP44",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Finlandia",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,11 +92,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ca2153a0360404a6"
+  "enriquecido": true,
+  "hashContenido": "ceebd3e8a5ccaba6"
  },
  "slug": "adaptador-de-ca-a-collection-safety-gate-10002217"
 }

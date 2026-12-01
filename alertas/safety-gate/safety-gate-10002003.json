@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Bearmach"
    ],
    "modelos": [
-    "Bearmach Front wheel hub for Discovery 2 vehicles",
-    "batch range 1044 - 1907"
+    "Bearmach Front wheel hub for Discovery 2 vehicles, batch range 1044 - 1907"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "01/10/2019 to 31/10/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Cubo de la rueda delantera",
-   "fechasTexto": "01/10/2019 to 31/10/2019"
+   "fechasTexto": "01/10/2019 to 31/10/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01537/20",
-   "mm:bearmach:bearmach-front-wheel-hub-for-discovery-2-vehicles",
-   "mm:bearmach:batch-range-1044-1907"
+   "mm:bearmach:bearmach-front-wheel-hub-for-discovery-2-vehicles-batch-range-1044-1907",
+   "ml:bearmach:01-10-2019-to-31-10-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "be4e37818fffc0cf"
+  "enriquecido": true,
+  "hashContenido": "ca3d2134578ff83f"
  },
  "slug": "componente-del-vehiculo-bearmach-safety-gate-10002003"
 }

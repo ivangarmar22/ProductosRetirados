@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-06"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,31 +27,18 @@
     "Evobus"
    ],
    "modelos": [
-    "Models: 410 01",
-    "410 03",
-    "410 02",
-    "410 04",
-    "410 05",
-    "628 02",
-    "628 03",
-    "633 04",
-    "633 05",
-    "633 01",
-    "Type-approval numbers: e1*2007/46*0013",
-    "e1*2007/46*1160",
-    "e1*2007/46*1133",
-    "e1*2007/46*1569",
-    "e1*2007/46*1853",
-    "e1*2007/46*0087",
-    "e1*2007/46*0090",
-    "e1*2007/46*0014",
-    "e1*2007/46*0018",
-    "e1*2007/46*0012"
+    "Models: 410 01, 410 03, 410 02, 410 04, 410 05, 628 02, 628 03, 633 04, 633 05, 633 01",
+    "Type-approval numbers: e1*2007/46*0013, e1*2007/46*1160, e1*2007/46*1133, e1*2007/46*1569, e1*2007/46*1853, e1*2007/46*0087, e1*2007/46*0090, e1*2007/46*0014, e1*2007/46*0018, e1*2007/46*0012"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "8 March 2019 to 10 June 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "8 March 2019 to 10 June 2020"
+   "fechasTexto": "8 March 2019 to 10 June 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -81,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -91,34 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01501/20",
-   "mm:evobus:models-410-01",
-   "mm:evobus:410-03",
-   "mm:evobus:410-02",
-   "mm:evobus:410-04",
-   "mm:evobus:410-05",
-   "mm:evobus:628-02",
-   "mm:evobus:628-03",
-   "mm:evobus:633-04",
-   "mm:evobus:633-05",
-   "mm:evobus:633-01",
-   "mm:evobus:type-approval-numbers-e1-2007-46-0013",
-   "mm:evobus:e1-2007-46-1160",
-   "mm:evobus:e1-2007-46-1133",
-   "mm:evobus:e1-2007-46-1569",
-   "mm:evobus:e1-2007-46-1853",
-   "mm:evobus:e1-2007-46-0087",
-   "mm:evobus:e1-2007-46-0090",
-   "mm:evobus:e1-2007-46-0014",
-   "mm:evobus:e1-2007-46-0018",
-   "mm:evobus:e1-2007-46-0012"
+   "mm:evobus:models-410-01-410-03-410-02-410-04-410-05-628-02-628-03-633-04-633-05-633-01",
+   "mm:evobus:type-approval-numbers-e1-2007-46-0013-e1-2007-46-1160-e1-2007-46-1133-e1-2007-46-1569-e1-2007-46-1853-e1-2007-46-0087-e1-2007-46-0090-e1-2007-46-0014-e1-2007-46-0018-e1-2007-46-0012",
+   "ml:evobus:8-march-2019-to-10-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0a238e6d09ba75f4"
+  "enriquecido": true,
+  "hashContenido": "3151fe8c7207d4ee"
  },
  "slug": "autobus-evobus-safety-gate-10002391"
 }

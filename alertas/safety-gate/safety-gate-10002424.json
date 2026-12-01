@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Land Rover"
    ],
    "modelos": [
-    "e5*2007/46*1053",
-    "e5*2007/46*1056"
+    "e5*2007/46*1053, e5*2007/46*1056"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 25 May 2018 and 2 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "2019 y 2020 modelos de vehículos Range Rover Evoque y Discovery Sport MHEV.",
-   "fechasTexto": "The affected vehicles were manufactured between 25 May 2018 and 2 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 25 May 2018 and 2 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "IS",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01580/20",
-   "mm:land-rover:e5-2007-46-1053",
-   "mm:land-rover:e5-2007-46-1056"
+   "mm:land-rover:e5-2007-46-1053-e5-2007-46-1056",
+   "ml:land-rover:the-affected-vehicles-were-manufactured-between-25-may-2018-and-2-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fba1bc729253bf22"
+  "enriquecido": true,
+  "hashContenido": "13aba81b0369da3e"
  },
  "slug": "turismos-land-rover-safety-gate-10002424"
 }

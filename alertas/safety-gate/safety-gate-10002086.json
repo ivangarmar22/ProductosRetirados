@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-03-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,13 @@
     "Renault"
    ],
    "modelos": [
-    "e2*2007/46*0475*03",
-    "e2*2007/46*0475*04",
-    "e2*2007/46*0475*05",
-    "e2*2007/46*0475*06",
-    "e2*2007/46*0475*07",
-    "e2*2007/46*0475*08",
-    "e2*2007/46*0475*09",
-    "e2*2007/46*0475*10",
-    "e2*2007/46*0475*11",
-    "e2*2007/46*0475*12"
+    "e2*2007/46*0475*03, e2*2007/46*0475*04, e2*2007/46*0475*05, e2*2007/46*0475*06, e2*2007/46*0475*07, e2*2007/46*0475*08, e2*2007/46*0475*09, e2*2007/46*0475*10, e2*2007/46*0475*11, e2*2007/46*0475*12,"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Automóviles Kadjar HFE producidos en Palencia entre el 29/06/2015 y el 02/03/2018",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "No hay información"
   }
  ],
  "riesgo": {
@@ -71,7 +63,10 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE",
+   "MT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,24 +76,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01610/20",
-   "mm:renault:e2-2007-46-0475-03",
-   "mm:renault:e2-2007-46-0475-04",
-   "mm:renault:e2-2007-46-0475-05",
-   "mm:renault:e2-2007-46-0475-06",
-   "mm:renault:e2-2007-46-0475-07",
-   "mm:renault:e2-2007-46-0475-08",
-   "mm:renault:e2-2007-46-0475-09",
-   "mm:renault:e2-2007-46-0475-10",
-   "mm:renault:e2-2007-46-0475-11",
-   "mm:renault:e2-2007-46-0475-12"
+   "mm:renault:e2-2007-46-0475-03-e2-2007-46-0475-04-e2-2007-46-0475-05-e2-2007-46-0475-06-e2-2007-46-0475-07-e2-2007-46-0475-08-e2-2007-46-0475-09-e2-2007-46-0475-10-e2-2007-46-0475-11-e2-2007-46-0475-12"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9740d937f1a68327"
+  "enriquecido": true,
+  "hashContenido": "d5b8b1960a3d1c54"
  },
  "slug": "turismos-renault-safety-gate-10002086"
 }

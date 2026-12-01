@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -32,10 +32,15 @@
     "e1*2007/46*1627*08 e1*2007/46*1627*09 e1*2007/46*1626*09 e1*2007/46*1627*07 e1*2007/46*1626*10 e1*2007/46*1626*11 e1*2007/46*1627*02 e1*2007/46*1629*01 e1*2007/46*1629*03 e1*2007/46*1629*04",
     "e1*2007/46*1629*05 e1*2007/46*1629*02 e1*2007/46*1629*00 e1*2007/46*1630*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "August 2016 to February 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "August 2016 to February 2020"
+   "fechasTexto": "August 2016 to February 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "IE",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,15 +90,16 @@
    "mm:man:models-syn1e-syn2e-syn2z-sym2z",
    "mm:man:type-approval-numbers-e1-2007-46-1626-01-e1-2007-46-1626-02-e1-2007-46-1626-06-e1-2007-46-1626-07-e1-2007-46-1626-03-e1-2007-46-1626-04-e1-2007-46-1626-08-e1-2007-46-1626-00-e1-2007-46-1626-05",
    "mm:man:e1-2007-46-1627-08-e1-2007-46-1627-09-e1-2007-46-1626-09-e1-2007-46-1627-07-e1-2007-46-1626-10-e1-2007-46-1626-11-e1-2007-46-1627-02-e1-2007-46-1629-01-e1-2007-46-1629-03-e1-2007-46-1629-04",
-   "mm:man:e1-2007-46-1629-05-e1-2007-46-1629-02-e1-2007-46-1629-00-e1-2007-46-1630-02"
+   "mm:man:e1-2007-46-1629-05-e1-2007-46-1629-02-e1-2007-46-1629-00-e1-2007-46-1630-02",
+   "ml:man:august-2016-to-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "856c28773f70006b"
+  "enriquecido": true,
+  "hashContenido": "dd261ebc53195727"
  },
  "slug": "camion-man-safety-gate-10002378"
 }

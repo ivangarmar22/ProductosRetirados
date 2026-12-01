@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-27"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,26 +27,13 @@
     "Sinsay Kids"
    ],
    "modelos": [
-    "XM573-03M",
-    "XM573-50M",
-    "XM576-02M",
-    "XM576-03X",
-    "XM576-09M",
-    "XM581-03X",
-    "XM581-31X",
-    "XM892-06X",
-    "XM892-9MM",
-    "XM895-56X",
-    "XM896-09M",
-    "XM896-57X",
-    "XM897-MLC",
-    "XM899-02M",
-    "XM891-09M"
+    "XM573-03M, XM573-50M, XM576-02M, XM576-03X, XM576-09M, XM581-03X, XM581-31X, XM892-06X, XM892-9MM, XM895-56X, XM896-09M, XM896-57X, XM897-MLC, XM899-02M, XM891-09M"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Sudadera para niños, tallas: 62-86 (hasta 36 meses de edad).",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,7 +66,12 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Bangladés",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "HR",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -94,29 +86,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01512/20",
-   "mm:sinsay-kids:xm573-03m",
-   "mm:sinsay-kids:xm573-50m",
-   "mm:sinsay-kids:xm576-02m",
-   "mm:sinsay-kids:xm576-03x",
-   "mm:sinsay-kids:xm576-09m",
-   "mm:sinsay-kids:xm581-03x",
-   "mm:sinsay-kids:xm581-31x",
-   "mm:sinsay-kids:xm892-06x",
-   "mm:sinsay-kids:xm892-9mm",
-   "mm:sinsay-kids:xm895-56x",
-   "mm:sinsay-kids:xm896-09m",
-   "mm:sinsay-kids:xm896-57x",
-   "mm:sinsay-kids:xm897-mlc",
-   "mm:sinsay-kids:xm899-02m",
-   "mm:sinsay-kids:xm891-09m"
+   "mm:sinsay-kids:xm573-03m-xm573-50m-xm576-02m-xm576-03x-xm576-09m-xm581-03x-xm581-31x-xm892-06x-xm892-9mm-xm895-56x-xm896-09m-xm896-57x-xm897-mlc-xm899-02m-xm891-09m"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dc17caa4a34e98f5"
+  "enriquecido": true,
+  "hashContenido": "f1e6aba789f1f135"
  },
  "slug": "sudadera-para-ninos-sinsay-kids-safety-gate-10002168"
 }

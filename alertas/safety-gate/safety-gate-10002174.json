@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-27"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,43 +27,14 @@
     "Sinsay Kids"
    ],
    "modelos": [
-    "WW640-02M",
-    "WW640-03X",
-    "WW640-90X",
-    "WW641-02M",
-    "WW641-03X",
-    "WW641-90X",
-    "WW673-50M",
-    "WW673-59X",
-    "WW673-9MM",
-    "WW674-50M",
-    "WW674-59X",
-    "WW674-9MM",
-    "XM500-09M",
-    "XM500-09P",
-    "XM500-25X",
-    "XM500-31X",
-    "XM659-03X",
-    "XM659-43X",
-    "XU464-9MM",
-    "XU465-55X",
-    "XU464-55X",
-    "XU465-9MM",
-    "XU466-09M",
-    "YD005-09P",
-    "XU466-MLC",
-    "XU467-09M",
-    "XU467-MLC",
-    "YD005-09M",
-    "YD005-25X",
-    "YD005-31X",
-    "YD006-03X",
-    "YD006-43X"
+    "WW640-02M, WW640-03X, WW640-90X, WW641-02M, WW641-03X, WW641-90X, WW673-50M, WW673-59X, WW673-9MM, WW674-50M, WW674-59X, WW674-9MM, XM500-09M, XM500-09P, XM500-25X, XM500-31X, XM659-03X, XM659-43X",
+    "XU464-9MM, XU465-55X, XU464-55X, XU465-9MM, XU466-09M, YD005-09P, XU466-MLC, XU467-09M, XU467-MLC, YD005-09M, YD005-25X, YD005-31X, YD006-03X, YD006-43X"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Niños, tallas: 56-86, 92-98.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -96,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Bangladés",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "HR",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -111,46 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01522/20",
-   "mm:sinsay-kids:ww640-02m",
-   "mm:sinsay-kids:ww640-03x",
-   "mm:sinsay-kids:ww640-90x",
-   "mm:sinsay-kids:ww641-02m",
-   "mm:sinsay-kids:ww641-03x",
-   "mm:sinsay-kids:ww641-90x",
-   "mm:sinsay-kids:ww673-50m",
-   "mm:sinsay-kids:ww673-59x",
-   "mm:sinsay-kids:ww673-9mm",
-   "mm:sinsay-kids:ww674-50m",
-   "mm:sinsay-kids:ww674-59x",
-   "mm:sinsay-kids:ww674-9mm",
-   "mm:sinsay-kids:xm500-09m",
-   "mm:sinsay-kids:xm500-09p",
-   "mm:sinsay-kids:xm500-25x",
-   "mm:sinsay-kids:xm500-31x",
-   "mm:sinsay-kids:xm659-03x",
-   "mm:sinsay-kids:xm659-43x",
-   "mm:sinsay-kids:xu464-9mm",
-   "mm:sinsay-kids:xu465-55x",
-   "mm:sinsay-kids:xu464-55x",
-   "mm:sinsay-kids:xu465-9mm",
-   "mm:sinsay-kids:xu466-09m",
-   "mm:sinsay-kids:yd005-09p",
-   "mm:sinsay-kids:xu466-mlc",
-   "mm:sinsay-kids:xu467-09m",
-   "mm:sinsay-kids:xu467-mlc",
-   "mm:sinsay-kids:yd005-09m",
-   "mm:sinsay-kids:yd005-25x",
-   "mm:sinsay-kids:yd005-31x",
-   "mm:sinsay-kids:yd006-03x",
-   "mm:sinsay-kids:yd006-43x"
+   "mm:sinsay-kids:ww640-02m-ww640-03x-ww640-90x-ww641-02m-ww641-03x-ww641-90x-ww673-50m-ww673-59x-ww673-9mm-ww674-50m-ww674-59x-ww674-9mm-xm500-09m-xm500-09p-xm500-25x-xm500-31x-xm659-03x-xm659-43x",
+   "mm:sinsay-kids:xu464-9mm-xu465-55x-xu464-55x-xu465-9mm-xu466-09m-yd005-09p-xu466-mlc-xu467-09m-xu467-mlc-yd005-09m-yd005-25x-yd005-31x-yd006-03x-yd006-43x"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "46f31f19ec4f1896"
+  "enriquecido": true,
+  "hashContenido": "f5d756b9ebf95164"
  },
  "slug": "los-de-los-ninos-sinsay-kids-safety-gate-10002174"
 }

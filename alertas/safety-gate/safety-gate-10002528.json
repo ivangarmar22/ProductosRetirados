@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-01"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,13 +27,13 @@
     "YVON FASHION"
    ],
    "modelos": [
-    "FY - 001",
-    "Quality Collection Wear"
+    "FY - 001 / Quality Collection Wear"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Conjunto de sudadera con capucha y parte inferior del chándal, la capucha tiene cordones funcionales para sacarlo, la chaqueta y los fondos de chándal tienen un estampado, chaqueta de cremallera de hueso, dobladillos rosa. TAMAÑO: 6.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -82,16 +82,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01723/20",
-   "mm:yvon-fashion:fy-001",
-   "mm:yvon-fashion:quality-collection-wear"
+   "mm:yvon-fashion:fy-001-quality-collection-wear"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d263a617bcc1e2fb"
+  "enriquecido": true,
+  "hashContenido": "78c8da49f87c7dd6"
  },
  "slug": "chandal-infantil-yvon-fashion-safety-gate-10002528"
 }

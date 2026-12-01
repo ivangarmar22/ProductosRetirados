@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-27"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,33 +27,14 @@
     "Sinsay Kids"
    ],
    "modelos": [
-    "XM740-09M",
-    "XM996-9MM",
-    "XN114-59X",
-    "XQ170-87X",
-    "XM738-02M",
-    "XM738-06X",
-    "XM738-09M",
-    "XM740-25X",
-    "XM989-09M",
-    "XM989-87X",
-    "XM989-95X",
-    "XM995-09M",
-    "XM995-55X",
-    "XM996-87X",
-    "XM996-MLC",
-    "XN073-22X",
-    "XN111-09M",
-    "XN111-95X",
-    "XN114-87X",
-    "XN120-09M",
-    "XN120-55X",
-    "XN121-09M"
+    "XM740-09M, XM996-9MM, XN114-59X, XQ170-87X, XM738-02M, XM738-06X, XM738-09M, XM740-25X, XM989-09M, XM989-87X, XM989-95X, XM995-09M, XM995-55X, XM996-87X, XM996-MLC, XN073-22X, XN111-09M, XN111-95X",
+    "XN114-87X, XN120-09M, XN120-55X, XN121-09M"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Sudadera infantil, tallas: 92-140.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -86,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Bangladés",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "HR",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -101,36 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01559/20",
-   "mm:sinsay-kids:xm740-09m",
-   "mm:sinsay-kids:xm996-9mm",
-   "mm:sinsay-kids:xn114-59x",
-   "mm:sinsay-kids:xq170-87x",
-   "mm:sinsay-kids:xm738-02m",
-   "mm:sinsay-kids:xm738-06x",
-   "mm:sinsay-kids:xm738-09m",
-   "mm:sinsay-kids:xm740-25x",
-   "mm:sinsay-kids:xm989-09m",
-   "mm:sinsay-kids:xm989-87x",
-   "mm:sinsay-kids:xm989-95x",
-   "mm:sinsay-kids:xm995-09m",
-   "mm:sinsay-kids:xm995-55x",
-   "mm:sinsay-kids:xm996-87x",
-   "mm:sinsay-kids:xm996-mlc",
-   "mm:sinsay-kids:xn073-22x",
-   "mm:sinsay-kids:xn111-09m",
-   "mm:sinsay-kids:xn111-95x",
-   "mm:sinsay-kids:xn114-87x",
-   "mm:sinsay-kids:xn120-09m",
-   "mm:sinsay-kids:xn120-55x",
-   "mm:sinsay-kids:xn121-09m"
+   "mm:sinsay-kids:xm740-09m-xm996-9mm-xn114-59x-xq170-87x-xm738-02m-xm738-06x-xm738-09m-xm740-25x-xm989-09m-xm989-87x-xm989-95x-xm995-09m-xm995-55x-xm996-87x-xm996-mlc-xn073-22x-xn111-09m-xn111-95x",
+   "mm:sinsay-kids:xn114-87x-xn120-09m-xn120-55x-xn121-09m"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8d4efb3b70cc4640"
+  "enriquecido": true,
+  "hashContenido": "3593d10c87740c74"
  },
  "slug": "sudadera-para-ninos-sinsay-kids-safety-gate-10002172"
 }

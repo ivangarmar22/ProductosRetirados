@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Mazda"
    ],
    "modelos": [
-    "e13*2007/46*2041*00",
-    "e13*2007/46*2041*01",
-    "e13*2007/46*2041*04"
+    "e13*2007/46*2041*00, e13*2007/46*2041*01, e13*2007/46*2041*04."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 25 April 2019 and 20 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Mazda CX-30 (DM).",
-   "fechasTexto": "The affected vehicles were manufactured between 25 April 2019 and 20 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 25 April 2019 and 20 March 2020.",
+   "envase": "Gama de VIN: JMZ DM****00 100068-1511074."
   }
  ],
  "riesgo": {
@@ -64,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "HR",
+   "IE",
+   "LU",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01536/20",
-   "mm:mazda:e13-2007-46-2041-00",
-   "mm:mazda:e13-2007-46-2041-01",
-   "mm:mazda:e13-2007-46-2041-04"
+   "mm:mazda:e13-2007-46-2041-00-e13-2007-46-2041-01-e13-2007-46-2041-04",
+   "ml:mazda:the-affected-vehicles-were-manufactured-between-25-april-2019-and-20-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "04aae01f9c72e951"
+  "enriquecido": true,
+  "hashContenido": "420343b8dc28dc12"
  },
  "slug": "turismos-mazda-safety-gate-10002442"
 }

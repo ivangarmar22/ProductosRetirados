@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-19"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,15 +27,15 @@
     "Trousselier"
    ],
    "modelos": [
-    "S95063",
-    "Lot 1946-01-17"
+    "S95063; Lot 1946-01-17"
    ],
    "lotes": [],
    "ean": [
     "3457010951957"
    ],
    "descripcion": "Caja de música de madera embalada. El producto se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Paquete de cartón."
   }
  ],
  "riesgo": {
@@ -73,7 +73,9 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LV"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,16 +91,15 @@
   "claves": [
    "ref:A12/01658/20",
    "ean:3457010951957",
-   "mm:trousselier:s95063",
-   "mm:trousselier:lot-1946-01-17"
+   "mm:trousselier:s95063-lot-1946-01-17"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "71ab84e58cc411ad"
+  "enriquecido": true,
+  "hashContenido": "34a81af2d080cf20"
  },
  "slug": "juguete-de-madera-trousselier-safety-gate-10002059"
 }

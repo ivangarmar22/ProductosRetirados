@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-17"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Cargador USB, también se vende en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +63,10 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": "Vietnam",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LV",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,11 +85,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e09928313507dfe1"
+  "enriquecido": true,
+  "hashContenido": "2b2b817b81170665"
  },
  "slug": "cargador-usb-samsung-safety-gate-10002010"
 }

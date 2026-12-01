@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval number: e9*2007/46*6531*00-01",
-    "Type: 4701"
+    "Type-approval number: e9*2007/46*6531*00-01, Type: 4701"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Between 28 September 2015 and 14 March 2018"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "Between 28 September 2015 and 14 March 2018"
+   "fechasTexto": "Between 28 September 2015 and 14 March 2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01317/20",
-   "mm:mercedes-benz:type-approval-number-e9-2007-46-6531-00-01",
-   "mm:mercedes-benz:type-4701"
+   "mm:mercedes-benz:type-approval-number-e9-2007-46-6531-00-01-type-4701",
+   "ml:mercedes-benz:between-28-september-2015-and-14-march-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5c3f38684fb13f57"
+  "enriquecido": true,
+  "hashContenido": "461c86192c4b2a67"
  },
  "slug": "camioneta-de-recogida-mercedes-benz-safety-gate-10001975"
 }

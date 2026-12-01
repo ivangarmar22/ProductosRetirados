@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e13*2007/46*2188*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "13/01/2020 to 24/09/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo eléctrico híbrido enchufable Kuga (PHEV), equipado con una batería de alto voltaje (HV). Producido entre el 13.1.2020 y el 24.9.2020.",
-   "fechasTexto": "13/01/2020 to 24/09/2020"
+   "fechasTexto": "13/01/2020 to 24/09/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01607/20",
-   "mm:ford:e13-2007-46-2188-02"
+   "mm:ford:e13-2007-46-2188-02",
+   "ml:ford:13-01-2020-to-24-09-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e4e5a92ff1d4870d"
+  "enriquecido": true,
+  "hashContenido": "621846a406fa08cd"
  },
  "slug": "turismos-ford-safety-gate-10002423"
 }

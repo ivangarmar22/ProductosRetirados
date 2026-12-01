@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-12-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-03"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -27,13 +27,13 @@
     "Lucca Light"
    ],
    "modelos": [
-    "KN95",
-    "FFP2"
+    "KN95 / FFP2"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Máscara de filtrado de media cara, de un solo uso, para protección contra partículas y aerosoles, etiquetados KN95 y FFP2.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una bolsa de plástico blanco con etiquetas negras, con diez piezas por bolsa."
   }
  ],
  "riesgo": {
@@ -99,16 +99,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01730/20",
-   "mm:lucca-light:kn95",
-   "mm:lucca-light:ffp2"
+   "mm:lucca-light:kn95-ffp2"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a037e82caceb247f"
+  "enriquecido": true,
+  "hashContenido": "4c9f9a5ae1fcb3c7"
  },
  "slug": "mascara-de-filtro-de-particulas-lucca-light-safety-gate-10002594"
 }

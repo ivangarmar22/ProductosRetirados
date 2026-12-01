@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-11-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,18 @@
     "CITROEN"
    ],
    "modelos": [
-    "Type-approval numbers: e4*2007/46*1241*04",
-    "*05",
-    "*07",
-    "e2*2007/46*0440*13 and *15",
-    "e2*2007/46*0356*18",
-    "e2*2007/46*0642*05",
-    "Types: 2",
-    "0",
-    "3",
-    "A"
+    "Type-approval numbers: e4*2007/46*1241*04, *05, *07; e2*2007/46*0440*13 and *15; e2*2007/46*0356*18; e2*2007/46*0642*05",
+    "Types: 2, 0, 3, A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 3 April and 20 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 3 April and 20 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 3 April and 20 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,19 +80,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01463/20",
-   "mm:citroen:type-approval-numbers-e4-2007-46-1241-04",
-   "mm:citroen:e2-2007-46-0440-13-and-15",
-   "mm:citroen:e2-2007-46-0356-18",
-   "mm:citroen:e2-2007-46-0642-05",
-   "mm:citroen:types-2"
+   "mm:citroen:type-approval-numbers-e4-2007-46-1241-04-05-07-e2-2007-46-0440-13-and-15-e2-2007-46-0356-18-e2-2007-46-0642-05",
+   "mm:citroen:types-2-0-3-a",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-3-april-and-20-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "146ef8041c1e1392"
+  "enriquecido": true,
+  "hashContenido": "6c227276cba05745"
  },
  "slug": "turismos-citroen-safety-gate-10002326"
 }
