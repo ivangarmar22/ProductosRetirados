@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Volvo"
    ],
    "modelos": [
-    "Type: 536",
-    "VIN range: from 0286039 to 0336382"
+    "Type: 536, VIN range: from 0286039 to 0336382."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos Volvo XC40, modelo año 2020, equipados con motores híbridos PHEV.",
-   "fechasTexto": "The affected vehicles were manufactured in 2020."
+   "fechasTexto": "The affected vehicles were manufactured in 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "GR",
+   "NL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +82,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01277/20",
-   "mm:volvo:type-536",
-   "mm:volvo:vin-range-from-0286039-to-0336382"
+   "mm:volvo:type-536-vin-range-from-0286039-to-0336382",
+   "ml:volvo:the-affected-vehicles-were-manufactured-in-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "08e5d7d65225c0ca"
+  "enriquecido": true,
+  "hashContenido": "31cce61b26783891"
  },
  "slug": "turismos-volvo-safety-gate-10001970"
 }

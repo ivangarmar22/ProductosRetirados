@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46*1682",
     "Type: FMX"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 4 June and 16 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 4 June and 16 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 4 June and 16 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HU",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,15 +85,16 @@
   "claves": [
    "ref:A12/01343/20",
    "mm:mini:type-approval-number-e1-2007-46-1682",
-   "mm:mini:type-fmx"
+   "mm:mini:type-fmx",
+   "ml:mini:the-affected-vehicles-were-manufactured-between-4-june-and-16-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "36bf1f45cbbeb298"
+  "enriquecido": true,
+  "hashContenido": "1301f67002fde98d"
  },
  "slug": "coche-de-pasajeros-mini-safety-gate-10002150"
 }

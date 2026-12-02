@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-30"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Llavero con un juguete suave en forma de vaca.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Sin embalaje."
   }
  ],
  "riesgo": {
@@ -66,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Eslovaquia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,11 +101,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b15f40faad89799a"
+  "enriquecido": true,
+  "hashContenido": "b074006653ed69b4"
  },
  "slug": "llavero-con-un-juguete-suave-tedi-safety-gate-10002089"
 }

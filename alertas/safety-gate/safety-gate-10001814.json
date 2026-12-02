@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval number: e1*2001/116*0431*47 to *55",
-    "e1*2001/116*0480*26 to *35",
-    "e1*2007/46*1878*00 to *07",
-    "Type: 204",
-    "204 X",
-    "R1EAMG"
+    "Type-approval number: e1*2001/116*0431*47 to *55, e1*2001/116*0480*26 to *35, e1*2007/46*1878*00 to *07",
+    "Type: 204, 204 X, R1EAMG"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 24 April 2018 and 6 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: Mercedes-AMG Clase C (BR 205), GLC (BR 253), AMG GT (BR 290).",
-   "fechasTexto": "The affected vehicles were manufactured between 24 April 2018 and 6 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 24 April 2018 and 6 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,24 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +95,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01178/20",
-   "mm:mercedes-benz:type-approval-number-e1-2001-116-0431-47-to-55",
-   "mm:mercedes-benz:e1-2001-116-0480-26-to-35",
-   "mm:mercedes-benz:e1-2007-46-1878-00-to-07",
-   "mm:mercedes-benz:type-204",
-   "mm:mercedes-benz:204-x",
-   "mm:mercedes-benz:r1eamg"
+   "mm:mercedes-benz:type-approval-number-e1-2001-116-0431-47-to-55-e1-2001-116-0480-26-to-35-e1-2007-46-1878-00-to-07",
+   "mm:mercedes-benz:type-204-204-x-r1eamg",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-24-april-2018-and-6-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c19aeeb4ed50db73"
+  "enriquecido": true,
+  "hashContenido": "ae7dc8c0d70e248d"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001814"
 }

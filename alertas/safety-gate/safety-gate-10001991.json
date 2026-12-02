@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,17 @@
     "Nieper"
    ],
    "modelos": [
-    "Type-approval numbers: E1 55R - 011545",
-    "E1 55R - 011546",
-    "E1 55R - 011644 Types: NA35",
-    "NA35HV",
-    "NA30"
+    "Type-approval numbers: E1 55R - 011545, E1 55R - 011546, E1 55R - 011644 Types: NA35, NA35HV, NA30"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "May 2015 to May 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Cable separador que conecta el mecanismo de liberación de frenos del remolque al vehículo tractor.",
-   "fechasTexto": "May 2015 to May 2020"
+   "fechasTexto": "May 2015 to May 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -81,19 +82,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01333/20",
-   "mm:nieper:type-approval-numbers-e1-55r-011545",
-   "mm:nieper:e1-55r-011546",
-   "mm:nieper:e1-55r-011644-types-na35",
-   "mm:nieper:na35hv",
-   "mm:nieper:na30"
+   "mm:nieper:type-approval-numbers-e1-55r-011545-e1-55r-011546-e1-55r-011644-types-na35-na35hv-na30",
+   "ml:nieper:may-2015-to-may-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "643e80e300195f38"
+  "enriquecido": true,
+  "hashContenido": "d44a4551a3d14663"
  },
  "slug": "parte-del-vehiculo-cable-de-separacion-nieper-safety-gate-10001991"
 }

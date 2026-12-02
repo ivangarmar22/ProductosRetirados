@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Muldy"
    ],
    "modelos": [
-    "Type-approval number: e13*2007/46*1208*02",
-    "Type: MULDY 3500"
+    "Type-approval number: e13*2007/46*1208*02, Type: MULDY 3500"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected trailers were manufactured between March 2015 and April 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Tráiler",
-   "fechasTexto": "The affected trailers were manufactured between March 2015 and April 2020."
+   "fechasTexto": "The affected trailers were manufactured between March 2015 and April 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01311/20",
-   "mm:muldy:type-approval-number-e13-2007-46-1208-02",
-   "mm:muldy:type-muldy-3500"
+   "mm:muldy:type-approval-number-e13-2007-46-1208-02-type-muldy-3500",
+   "ml:muldy:the-affected-trailers-were-manufactured-between-march-2015-and-april-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a1ee7d2cae1ab068"
+  "enriquecido": true,
+  "hashContenido": "3679279fb73dbb16"
  },
  "slug": "trailer-muldy-safety-gate-10001998"
 }

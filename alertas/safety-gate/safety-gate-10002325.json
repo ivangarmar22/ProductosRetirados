@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-18"
  },
  "categoria": {
   "literal": "Maquinaria",
@@ -28,7 +28,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Accesorio de corte tipo flail para cortador de cepillo. El producto se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -59,7 +60,9 @@
   "ccaa": [],
   "paisNotificante": "Dinamarca",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,11 +80,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "58e02d494c8b1e09"
+  "enriquecido": true,
+  "hashContenido": "5be4ab84262f21f6"
  },
  "slug": "accesorio-de-corte-tipo-flail-para-cortador-de-cepillo-universal-trimm-safety-gate-10002325"
 }

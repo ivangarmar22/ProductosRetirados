@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-01-16"
  },
  "categoria": {
   "literal": "Equipos de alumbrado",
@@ -31,9 +31,12 @@
     "LH-8818"
    ],
    "lotes": [],
-   "ean": [],
+   "ean": [
+    "2018100293022"
+   ],
    "descripcion": "Linterna recargable de batería gris y naranja. El producto se suministra con un cable de carga.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón de colores."
   }
  ],
  "riesgo": {
@@ -70,7 +73,9 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "RO"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -101,16 +106,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01164/20",
+   "ean:2018100293022",
    "mm:lei-hu:40382",
    "mm:lei-hu:lh-8818"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "90a18d850c614d12"
+  "enriquecido": true,
+  "hashContenido": "11a84b85add21686"
  },
  "slug": "lampara-torcha-led-portatil-lei-hu-safety-gate-10001798"
 }

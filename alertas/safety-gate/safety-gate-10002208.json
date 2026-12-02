@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Nissan"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0037*",
-    "e2*98/14*0271*",
-    "Types: 4",
-    "J4"
+    "Type-approval number: e2*2007/46*0037*, e2*98/14*0271*",
+    "Types: 4, J4"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 January and 13 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 29 January and 13 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 29 January and 13 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +84,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01385/20",
-   "mm:nissan:type-approval-number-e2-2007-46-0037",
-   "mm:nissan:e2-98-14-0271",
-   "mm:nissan:types-4"
+   "mm:nissan:type-approval-number-e2-2007-46-0037-e2-98-14-0271",
+   "mm:nissan:types-4-j4",
+   "ml:nissan:the-affected-vehicles-were-manufactured-between-29-january-and-13-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ddcbd0604cc78e65"
+  "enriquecido": true,
+  "hashContenido": "fd470835107dd008"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-nissan-safety-gate-10002208"
 }

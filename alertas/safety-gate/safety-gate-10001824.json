@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e4*168/2013*00126*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1st June 2020 and 16th July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Año modelo: 2020; Rango de VIN: CBR1000STL (de JH2SC82AXLK000057 a JH2SC82A1LK000626); CBR1000SPL (de JH2SC82B2LK000062 a JH2SC82B1LK001722).",
-   "fechasTexto": "The affected vehicles were manufactured between 1st June 2020 and 16th July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1st June 2020 and 16th July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,14 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "HU",
+   "LU",
+   "PL",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01179/20",
-   "mm:honda:e4-168-2013-00126-00"
+   "mm:honda:e4-168-2013-00126-00",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-1st-june-2020-and-16th-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "31b5d2367a1d1a23"
+  "enriquecido": true,
+  "hashContenido": "ad3ca9be6b9d5865"
  },
  "slug": "moto-honda-safety-gate-10001824"
 }

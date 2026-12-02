@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-26"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,29 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1824",
-    "e1*2007/46*1675",
-    "e1*2007/46*1676",
-    "e1*2007/46*1797",
-    "e1*2007/46*1918",
-    "e1*2007/46*0276",
-    "e1*2007/46*1947",
-    "e1*2007/46*2017",
-    "e1*2007/46*1688",
-    "Types: F2X",
-    "F2AT",
-    "F1X",
-    "G3X",
-    "G5X",
-    "7L",
-    "G3L",
-    "G3K",
-    "G5L"
+    "Type-approval numbers: e1*2007/46*1824, e1*2007/46*1675, e1*2007/46*1676, e1*2007/46*1797, e1*2007/46*1918, e1*2007/46*0276, e1*2007/46*1947, e1*2007/46*2017, e1*2007/46*1688",
+    "Types: F2X, F2AT, F1X, G3X, G5X, 7L, G3L, G3K, G5L"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 March and 6 August 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 19 March and 6 August 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 19 March and 6 August 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -80,7 +69,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IS",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,31 +92,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01342/20",
-   "mm:bmw:type-approval-numbers-e1-2007-46-1824",
-   "mm:bmw:e1-2007-46-1675",
-   "mm:bmw:e1-2007-46-1676",
-   "mm:bmw:e1-2007-46-1797",
-   "mm:bmw:e1-2007-46-1918",
-   "mm:bmw:e1-2007-46-0276",
-   "mm:bmw:e1-2007-46-1947",
-   "mm:bmw:e1-2007-46-2017",
-   "mm:bmw:e1-2007-46-1688",
-   "mm:bmw:types-f2x",
-   "mm:bmw:f2at",
-   "mm:bmw:f1x",
-   "mm:bmw:g3x",
-   "mm:bmw:g5x",
-   "mm:bmw:g3l",
-   "mm:bmw:g3k",
-   "mm:bmw:g5l"
+   "mm:bmw:type-approval-numbers-e1-2007-46-1824-e1-2007-46-1675-e1-2007-46-1676-e1-2007-46-1797-e1-2007-46-1918-e1-2007-46-0276-e1-2007-46-1947-e1-2007-46-2017-e1-2007-46-1688",
+   "mm:bmw:types-f2x-f2at-f1x-g3x-g5x-7l-g3l-g3k-g5l",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-19-march-and-6-august-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5a147b02001e3975"
+  "enriquecido": true,
+  "hashContenido": "614471e2bf4e3ad8"
  },
  "slug": "turismos-bmw-safety-gate-10002149"
 }

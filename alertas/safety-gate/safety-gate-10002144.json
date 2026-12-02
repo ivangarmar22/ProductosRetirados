@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Renault"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0016*35-38",
-    "e2*2007/46*0022*27",
-    "e2*2007/46*0047*31",
-    "Type: MA",
-    "ML",
-    "VA"
+    "Type-approval number: e2*2007/46*0016*35-38, e2*2007/46*0022*27, e2*2007/46*0047*31",
+    "Type: MA, ML, VA"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 27 February and 7 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 27 February and 7 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 27 February and 7 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +70,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "HR",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,18 +88,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01341/20",
-   "mm:renault:type-approval-number-e2-2007-46-0016-35-38",
-   "mm:renault:e2-2007-46-0022-27",
-   "mm:renault:e2-2007-46-0047-31",
-   "mm:renault:type-ma"
+   "mm:renault:type-approval-number-e2-2007-46-0016-35-38-e2-2007-46-0022-27-e2-2007-46-0047-31",
+   "mm:renault:type-ma-ml-va",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-27-february-and-7-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ca15d8133ff39eaf"
+  "enriquecido": true,
+  "hashContenido": "111d5babc0ecd8cb"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-renault-safety-gate-10002144"
 }

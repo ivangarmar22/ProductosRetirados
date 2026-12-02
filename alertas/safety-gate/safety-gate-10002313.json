@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Opel/Vauxhall"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0639*07",
-    "e4*2007/46*1194*07 to *10",
-    "Types: U",
-    "P7 Monocab C"
+    "Type-approval numbers: e2*2007/46*0639*07, e4*2007/46*1194*07 to *10",
+    "Types: U, P7 Monocab C"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 18 March 2019 and 14 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 18 March 2019 and 14 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 18 March 2019 and 14 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +80,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01451/20",
-   "mm:opel-vauxhall:type-approval-numbers-e2-2007-46-0639-07",
-   "mm:opel-vauxhall:e4-2007-46-1194-07-to-10",
-   "mm:opel-vauxhall:types-u",
-   "mm:opel-vauxhall:p7-monocab-c"
+   "mm:opel-vauxhall:type-approval-numbers-e2-2007-46-0639-07-e4-2007-46-1194-07-to-10",
+   "mm:opel-vauxhall:types-u-p7-monocab-c",
+   "ml:opel-vauxhall:the-affected-vehicles-were-manufactured-between-18-march-2019-and-14-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "cdfcb2be0fed503e"
+  "enriquecido": true,
+  "hashContenido": "b305b012b47222d7"
  },
  "slug": "turismos-opel-vauxhall-safety-gate-10002313"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,17 @@
     "Thule"
    ],
    "modelos": [
-    "Model numbers: 3049",
-    "3073",
-    "3123",
-    "3130",
-    "3136",
-    "3144"
+    "Model numbers: 3049, 3073, 3123, 3130, 3136, 3144"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Sales period: from 16 December 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Portaequipajes para fijar cargas al techo de un vehículo.",
-   "fechasTexto": "Sales period: from 16 December 2019"
+   "fechasTexto": "Sales period: from 16 December 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -82,20 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01200/20",
-   "mm:thule:model-numbers-3049",
-   "mm:thule:3073",
-   "mm:thule:3123",
-   "mm:thule:3130",
-   "mm:thule:3136",
-   "mm:thule:3144"
+   "mm:thule:model-numbers-3049-3073-3123-3130-3136-3144",
+   "ml:thule:sales-period-from-16-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a27b2346b63aa91e"
+  "enriquecido": true,
+  "hashContenido": "1418252dd021cc20"
  },
  "slug": "portaequipajes-de-techo-thule-safety-gate-10001779"
 }

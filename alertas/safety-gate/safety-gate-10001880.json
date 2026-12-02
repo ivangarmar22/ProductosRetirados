@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-31"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,17 @@
     "Evobus"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0087",
-    "e1*2007/46*0090",
-    "e1*NKS*0050",
-    "e1*2007/46*0036",
-    "e1*2007/46*0037",
-    "Models: 628 02",
-    "628 03",
-    "628 09",
-    "628B01",
-    "628B02"
+    "Type-approval numbers: e1*2007/46*0087, e1*2007/46*0090, e1*NKS*0050, e1*2007/46*0036, e1*2007/46*0037 , Models: 628 02, 628 03, 628 09, 628B01, 628B02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "June 2019 to July 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "June 2019 to July 2020"
+   "fechasTexto": "June 2019 to July 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,24 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01242/20",
-   "mm:evobus:type-approval-numbers-e1-2007-46-0087",
-   "mm:evobus:e1-2007-46-0090",
-   "mm:evobus:e1-nks-0050",
-   "mm:evobus:e1-2007-46-0036",
-   "mm:evobus:e1-2007-46-0037",
-   "mm:evobus:models-628-02",
-   "mm:evobus:628-03",
-   "mm:evobus:628-09",
-   "mm:evobus:628b01",
-   "mm:evobus:628b02"
+   "mm:evobus:type-approval-numbers-e1-2007-46-0087-e1-2007-46-0090-e1-nks-0050-e1-2007-46-0036-e1-2007-46-0037-models-628-02-628-03-628-09-628b01-628b02",
+   "ml:evobus:june-2019-to-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fa82ec5bd7946020"
+  "enriquecido": true,
+  "hashContenido": "eedd21d06ae90693"
  },
  "slug": "autobus-evobus-safety-gate-10001880"
 }

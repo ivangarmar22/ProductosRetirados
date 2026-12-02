@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-02"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -28,7 +28,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "El juguete tiene un diseño sencillo. El cuerpo, las piernas y los brazos están hechos de un material textil que está relleno de fibras sintéticas. El juguete está cubierto con un impermeable de cuero artificial con botones de plástico. Dentro del cuerpo del juguete hay una caja de plástico rectangular que emite sonido.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El juguete está embalado en una película de plástico."
   }
  ],
  "riesgo": {
@@ -59,7 +60,9 @@
   "ccaa": [],
   "paisNotificante": "Lituania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,11 +88,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "71cec0891460c075"
+  "enriquecido": true,
+  "hashContenido": "a3171e0b290a94ac"
  },
  "slug": "muneca-safety-gate-10001948"
 }

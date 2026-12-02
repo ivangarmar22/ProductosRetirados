@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-23"
  },
  "categoria": {
   "literal": "Accesorios de cocina",
@@ -36,7 +36,8 @@
     "5999056762107"
    ],
    "descripcion": "Olla a presión, marca Berlinger Haus -Turbo olla a presión",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón negro. El producto también se vende en línea, incluso en CDiscount."
   }
  ],
  "riesgo": {
@@ -68,7 +69,10 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -102,11 +106,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4fa733837e853450"
+  "enriquecido": true,
+  "hashContenido": "c0066e7b8d391b83"
  },
  "slug": "olla-de-presion-berlinger-haus-safety-gate-10000937"
 }

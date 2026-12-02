@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*1216*",
-    "Model: UGE-453"
+    "Type-approval number: e1*2007/46*1216*, Model: UGE-453"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "11.03.2014 to 13.03.2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "11.03.2014 to 13.03.2020"
+   "fechasTexto": "11.03.2014 to 13.03.2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HU"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01265/20",
-   "mm:mercedes-benz:type-approval-number-e1-2007-46-1216",
-   "mm:mercedes-benz:model-uge-453"
+   "mm:mercedes-benz:type-approval-number-e1-2007-46-1216-model-uge-453",
+   "ml:mercedes-benz:11-03-2014-to-13-03-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ca3ce0ab161b9f0c"
+  "enriquecido": true,
+  "hashContenido": "18bca7bc9470145a"
  },
  "slug": "camion-mercedes-benz-safety-gate-10001879"
 }

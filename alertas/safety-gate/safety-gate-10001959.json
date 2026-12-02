@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Model: 410 01",
     "Type-approval number: e1*2007/46*0013"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "May 2017 to May 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "May 2017 to May 2020"
+   "fechasTexto": "May 2017 to May 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "HR",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +84,16 @@
   "claves": [
    "ref:A12/01289/20",
    "mm:setra:model-410-01",
-   "mm:setra:type-approval-number-e1-2007-46-0013"
+   "mm:setra:type-approval-number-e1-2007-46-0013",
+   "ml:setra:may-2017-to-may-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b45e2b0d42badadc"
+  "enriquecido": true,
+  "hashContenido": "fe4451e643a79ad3"
  },
  "slug": "autobus-setra-safety-gate-10001959"
 }

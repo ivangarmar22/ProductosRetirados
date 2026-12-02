@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,22 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0431*42",
-    "54-56",
-    "e1*2001/116*0501*42-43",
-    "e1*2007/46*1666*14-15",
-    "e1*2001/116*0480*33-38",
-    "e1*2007/46*1818*07",
-    "Types: 204",
-    "212",
-    "R1EC",
-    "204 X",
-    "R1ECLS"
+    "Type-approval numbers: e1*2001/116*0431*42, 54-56; e1*2001/116*0501*42-43; e1*2007/46*1666*14-15; e1*2001/116*0480*33-38; e1*2007/46*1818*07",
+    "Types: 204, 212, R1EC, 204 X, R1ECLS"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 5 March 2018 and 18 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos con motor de gasolina de 4 cilindros; Serie de modelos: BR 205, 213, 238, 222, 253, 257",
-   "fechasTexto": "The affected vehicles were manufactured between 5 March 2018 and 18 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 5 March 2018 and 18 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,7 +70,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,25 +93,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01336/20",
-   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0431-42",
-   "mm:mercedes-benz:54-56",
-   "mm:mercedes-benz:e1-2001-116-0501-42-43",
-   "mm:mercedes-benz:e1-2007-46-1666-14-15",
-   "mm:mercedes-benz:e1-2001-116-0480-33-38",
-   "mm:mercedes-benz:e1-2007-46-1818-07",
-   "mm:mercedes-benz:types-204",
-   "mm:mercedes-benz:212",
-   "mm:mercedes-benz:r1ec",
-   "mm:mercedes-benz:204-x",
-   "mm:mercedes-benz:r1ecls"
+   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0431-42-54-56-e1-2001-116-0501-42-43-e1-2007-46-1666-14-15-e1-2001-116-0480-33-38-e1-2007-46-1818-07",
+   "mm:mercedes-benz:types-204-212-r1ec-204-x-r1ecls",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-5-march-2018-and-18-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b2099614a4e72ea7"
+  "enriquecido": true,
+  "hashContenido": "b2db143587ce1a5b"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10002106"
 }

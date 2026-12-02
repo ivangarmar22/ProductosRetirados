@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,18 @@
     "Man"
    ],
    "modelos": [
-    "Models: B.2007.46.017",
-    "B.2007.46.010",
-    "B.2007.46.011",
-    "B.2007.46.012",
-    "Type-approval numbers: e1*2007/46*1955*03*",
-    "e4*2007/46*0202*35* bis *40*",
-    "e4*2007/46*0203*35* bis *38*",
-    "e4*2007/46*0250*35*",
-    "*36*",
-    "*38* bis *41*"
+    "Models: B.2007.46.017, B.2007.46.010, B.2007.46.011, B.2007.46.012",
+    "Type-approval numbers: e1*2007/46*1955*03*, e4*2007/46*0202*35* bis *40*, e4*2007/46*0203*35* bis *38*, e4*2007/46*0250*35*, *36*, *38* bis *41*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "1/2019 to 6/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "1/2019 to 6/2020"
+   "fechasTexto": "1/2019 to 6/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "HR",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,23 +83,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01266/20",
-   "mm:man:models-b-2007-46-017",
-   "mm:man:b-2007-46-010",
-   "mm:man:b-2007-46-011",
-   "mm:man:b-2007-46-012",
-   "mm:man:type-approval-numbers-e1-2007-46-1955-03",
-   "mm:man:e4-2007-46-0202-35-bis-40",
-   "mm:man:e4-2007-46-0203-35-bis-38",
-   "mm:man:e4-2007-46-0250-35",
-   "mm:man:38-bis-41"
+   "mm:man:models-b-2007-46-017-b-2007-46-010-b-2007-46-011-b-2007-46-012",
+   "mm:man:type-approval-numbers-e1-2007-46-1955-03-e4-2007-46-0202-35-bis-40-e4-2007-46-0203-35-bis-38-e4-2007-46-0250-35-36-38-bis-41",
+   "ml:man:1-2019-to-6-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d86df7bb2af7326b"
+  "enriquecido": true,
+  "hashContenido": "f2525a6e63fd04bd"
  },
  "slug": "autobus-man-safety-gate-10001913"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-31"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,16 +28,17 @@
    ],
    "modelos": [
     "Type-approval number: Individual approval",
-    "Types: Pulsar (C13)",
-    "Navara NP300 (D23)",
-    "Note (E12)",
-    "Juke (F15)",
-    "Qashqai (J11)"
+    "Types: Pulsar (C13), Navara NP300 (D23), Note (E12), Juke (F15), Qashqai (J11)"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 28 September 2015 and 14 March 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos con accionamiento a la derecha.",
-   "fechasTexto": "The affected vehicles were manufactured between 28 September 2015 and 14 March 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 28 September 2015 and 14 March 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "IE",
+   "LU"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,19 +83,16 @@
   "claves": [
    "ref:A12/01207/20",
    "mm:nissan:type-approval-number-individual-approval",
-   "mm:nissan:types-pulsar-c13",
-   "mm:nissan:navara-np300-d23",
-   "mm:nissan:note-e12",
-   "mm:nissan:juke-f15",
-   "mm:nissan:qashqai-j11"
+   "mm:nissan:types-pulsar-c13-navara-np300-d23-note-e12-juke-f15-qashqai-j11",
+   "ml:nissan:the-affected-vehicles-were-manufactured-between-28-september-2015-and-14-march-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5ac676a40e23b103"
+  "enriquecido": true,
+  "hashContenido": "4a17120bf3803402"
  },
  "slug": "coche-de-pasajeros-nissan-safety-gate-10001854"
 }

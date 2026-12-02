@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*0356*",
-    "Type: 2H"
+    "Type-approval number: e1*2007/46*0356*, Type: 2H"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 August 2016 and 1 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 1 August 2016 and 1 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1 August 2016 and 1 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "FR",
+   "HU",
+   "PL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01334/20",
-   "mm:vw:type-approval-number-e1-2007-46-0356",
-   "mm:vw:type-2h"
+   "mm:vw:type-approval-number-e1-2007-46-0356-type-2h",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-1-august-2016-and-1-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "64e32652c9248b94"
+  "enriquecido": true,
+  "hashContenido": "85c6c498d715f437"
  },
  "slug": "camioneta-de-recogida-vw-safety-gate-10002094"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,18 @@
    "modelos": [
     "e6*2007/46*0338*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 5 and 21 January 2020 (K53BX)"
+    },
+    {
+     "numero": "The affected vehicles were manufactured between 7 and 8 January 2020 (K54BX)"
+    }
+   ],
    "ean": [],
    "descripcion": "C-HR HV TMMT — código marco MAXH10, WMI: NMT, Rango por número de fotograma: VDS — K53BX#; VIS — 0R018635-0R022116; C-HR HV TMMT — código marco MAXH10, WMI: NMT, Rango por número de fotograma: VDS — K54BX#; VIS — 0R018864-0R0191128;",
-   "fechasTexto": "The affected vehicles were manufactured between 5 and 21 January 2020 (K53BX)The affected vehicles were manufactured between 7 and 8 January 2020 (K54BX)"
+   "fechasTexto": "The affected vehicles were manufactured between 5 and 21 January 2020 (K53BX)The affected vehicles were manufactured between 7 and 8 January 2020 (K54BX)",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +70,9 @@
   "ccaa": [],
   "paisNotificante": "Bulgaria",
   "paisOrigen": "Turquía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01416/20",
-   "mm:toyota:e6-2007-46-0338-02"
+   "mm:toyota:e6-2007-46-0338-02",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-5-and-21-january-2020-k53bx",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-7-and-8-january-2020-k54bx"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f77f621778525705"
+  "enriquecido": true,
+  "hashContenido": "d1d68886d78f1928"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10002250"
 }

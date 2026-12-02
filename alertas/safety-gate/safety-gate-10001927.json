@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-18"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,9 +27,7 @@
     "Roeckl"
    ],
    "modelos": [
-    "Frankfurt",
-    "Art.-Nr. 13011-018",
-    "Farbe 780 Coffee"
+    "Frankfurt, Art.-Nr. 13011-018, Farbe 780 Coffee"
    ],
    "lotes": [
     {
@@ -38,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Guantes de cuero marrón oscuro, forro textil negro, blanco entre los dedos, botón de metal plateado.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,7 +71,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -87,18 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01269/20",
-   "mm:roeckl:frankfurt",
-   "mm:roeckl:art-nr-13011-018",
-   "mm:roeckl:farbe-780-coffee",
+   "mm:roeckl:frankfurt-art-nr-13011-018-farbe-780-coffee",
    "ml:roeckl:po00020461"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3f75c60e6839e59d"
+  "enriquecido": true,
+  "hashContenido": "cb7208977b644642"
  },
  "slug": "guantes-de-cuero-roeckl-safety-gate-10001927"
 }

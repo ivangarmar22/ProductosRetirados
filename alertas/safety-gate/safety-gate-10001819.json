@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,13 +28,17 @@
    ],
    "modelos": [
     "Type-approval number: NATO vehicle",
-    "Type: RW1",
-    "RW2"
+    "Type: RW1, RW2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 November 2018 and 12 September 2019"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 20 November 2018 and 12 September 2019"
+   "fechasTexto": "The affected vehicles were manufactured between 20 November 2018 and 12 September 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,16 +79,16 @@
   "claves": [
    "ref:A12/01194/20",
    "mm:honda:type-approval-number-nato-vehicle",
-   "mm:honda:type-rw1",
-   "mm:honda:rw2"
+   "mm:honda:type-rw1-rw2",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-20-november-2018-and-12-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4545e4b1e0892a49"
+  "enriquecido": true,
+  "hashContenido": "101924ef2acd8510"
  },
  "slug": "coche-de-pasajeros-honda-safety-gate-10001819"
 }

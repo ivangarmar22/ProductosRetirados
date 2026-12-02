@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-02"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Mono sin mangas para chicas jóvenes con correas para atar en la zona del hombro.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +63,9 @@
   "ccaa": [],
   "paisNotificante": "Chipre",
   "paisOrigen": "Grecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "GR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,11 +84,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "35568664b2bc1973"
+  "enriquecido": true,
+  "hashContenido": "65d0290a4dff03c0"
  },
  "slug": "mono-de-los-ninos-two-in-a-castle-safety-gate-10001852"
 }

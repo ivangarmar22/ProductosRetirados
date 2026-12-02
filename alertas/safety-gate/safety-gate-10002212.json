@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,30 +27,18 @@
     "CLAAS"
    ],
    "modelos": [
-    "Models: A44",
-    "A42",
-    "A60",
-    "A74",
-    "A52",
-    "A23",
-    "A32",
-    "A34",
-    "A36",
-    "A40",
-    "Type-approval numbers: e1*167/2013*00096",
-    "e1*167/2013*00147",
-    "e2*167/2013*00001",
-    "e13*167/2013*00070",
-    "e13*167/2013*00137",
-    "e2*2003/37*0013",
-    "e13*2003/37*0337",
-    "e2*2003/37*0015",
-    "e2*2003/37*0014 + *0016"
+    "Models: A44, A42, A60, A74, A52, A23, A32, A34, A36, A40",
+    "Type-approval numbers: e1*167/2013*00096, e1*167/2013*00147, e2*167/2013*00001, e13*167/2013*00070, e13*167/2013*00137, e2*2003/37*0013, e13*2003/37*0337, e2*2003/37*0015, e2*2003/37*0014 + *0016"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "12/2012 to 9/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Tractor agrícola",
-   "fechasTexto": "12/2012 to 9/2020"
+   "fechasTexto": "12/2012 to 9/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -80,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "NL",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,33 +87,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01389/20",
-   "mm:claas:models-a44",
-   "mm:claas:a42",
-   "mm:claas:a60",
-   "mm:claas:a74",
-   "mm:claas:a52",
-   "mm:claas:a23",
-   "mm:claas:a32",
-   "mm:claas:a34",
-   "mm:claas:a36",
-   "mm:claas:a40",
-   "mm:claas:type-approval-numbers-e1-167-2013-00096",
-   "mm:claas:e1-167-2013-00147",
-   "mm:claas:e2-167-2013-00001",
-   "mm:claas:e13-167-2013-00070",
-   "mm:claas:e13-167-2013-00137",
-   "mm:claas:e2-2003-37-0013",
-   "mm:claas:e13-2003-37-0337",
-   "mm:claas:e2-2003-37-0015",
-   "mm:claas:e2-2003-37-0014-0016"
+   "mm:claas:models-a44-a42-a60-a74-a52-a23-a32-a34-a36-a40",
+   "mm:claas:type-approval-numbers-e1-167-2013-00096-e1-167-2013-00147-e2-167-2013-00001-e13-167-2013-00070-e13-167-2013-00137-e2-2003-37-0013-e13-2003-37-0337-e2-2003-37-0015-e2-2003-37-0014-0016",
+   "ml:claas:12-2012-to-9-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a4822ca01aea336c"
+  "enriquecido": true,
+  "hashContenido": "504ea41ddde1ea62"
  },
  "slug": "tractor-agricola-claas-safety-gate-10002212"
 }

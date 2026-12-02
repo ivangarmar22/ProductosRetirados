@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1918",
-    "e1*2007/46*2020",
-    "Types: G5X",
-    "G6X"
+    "Type-approval numbers: e1*2007/46*1918, e1*2007/46*2020",
+    "Types: G5X, G6X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 July and 6 August 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 29 July and 6 August 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 29 July and 6 August 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +81,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01235/20",
-   "mm:bmw:type-approval-numbers-e1-2007-46-1918",
-   "mm:bmw:e1-2007-46-2020",
-   "mm:bmw:types-g5x",
-   "mm:bmw:g6x"
+   "mm:bmw:type-approval-numbers-e1-2007-46-1918-e1-2007-46-2020",
+   "mm:bmw:types-g5x-g6x",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-29-july-and-6-august-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "41a2d9700d40baab"
+  "enriquecido": true,
+  "hashContenido": "b4ea8179896b448e"
  },
  "slug": "turismos-bmw-safety-gate-10001897"
 }

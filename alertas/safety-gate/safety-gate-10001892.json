@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-18"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -29,14 +29,18 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "Article N0: 020.20008491051 43278Batch: 881"
+     "numero": "Article N0: 020.20008491051 43278"
+    },
+    {
+     "numero": "Batch: 881"
     }
    ],
    "ean": [
     "200084910510"
    ],
    "descripcion": "Mini vestido de cuero negro, con cremallera en la parte delantera y cordones en la parte posterior.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Etiqueta en envases plásticos: 35441 Biebertal."
   }
  ],
  "riesgo": {
@@ -98,15 +102,16 @@
   "claves": [
    "ref:A12/01233/20",
    "ean:200084910510",
-   "ml:zado:article-n0-020-20008491051-43278batch-881"
+   "ml:zado:article-n0-020-20008491051-43278",
+   "ml:zado:batch-881"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "db75d000c1051837"
+  "enriquecido": true,
+  "hashContenido": "2837bb3ef3ab14f2"
  },
  "slug": "vestido-de-mujer-zado-safety-gate-10001892"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e1*2007/46*1100*16"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 4 October 2019 and 29 July 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 4 October 2019 and 29 July 2020"
+   "fechasTexto": "The affected vehicles were manufactured between 4 October 2019 and 29 July 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Turquía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "NL",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01205/20",
-   "mm:ford:e1-2007-46-1100-16"
+   "mm:ford:e1-2007-46-1100-16",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-4-october-2019-and-29-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "cf2c7cff204510dd"
+  "enriquecido": true,
+  "hashContenido": "5dee6f52bcc50d87"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-ford-safety-gate-10001837"
 }

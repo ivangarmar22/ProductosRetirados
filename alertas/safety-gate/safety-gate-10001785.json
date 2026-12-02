@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Renault"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0574*",
-    "e2*2007/46*0546*",
-    "e2*2007/46*0653*",
-    "Type: RFA",
-    "RFB",
-    "RFD"
+    "Type-approval number: e2*2007/46*0574*, e2*2007/46*0546*, e2*2007/46*0653*",
+    "Type: RFA, RFB, RFD"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 September 2018 and 20 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 20 September 2018 and 20 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 20 September 2018 and 20 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +70,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FR",
+   "HR",
+   "IE",
+   "NL",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,20 +92,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01170/20",
-   "mm:renault:type-approval-number-e2-2007-46-0574",
-   "mm:renault:e2-2007-46-0546",
-   "mm:renault:e2-2007-46-0653",
-   "mm:renault:type-rfa",
-   "mm:renault:rfb",
-   "mm:renault:rfd"
+   "mm:renault:type-approval-number-e2-2007-46-0574-e2-2007-46-0546-e2-2007-46-0653",
+   "mm:renault:type-rfa-rfb-rfd",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-20-september-2018-and-20-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "50024e975fd15167"
+  "enriquecido": true,
+  "hashContenido": "267558045430470d"
  },
  "slug": "turismos-renault-safety-gate-10001785"
 }

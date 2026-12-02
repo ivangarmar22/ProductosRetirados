@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-26"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Models: UGE-452",
-    "UGE-232",
-    "UGE-453",
-    "UHE-452",
-    "UHE-53",
-    "Type-approval numbers: e1*2007/46*1214 bis *1216",
-    "e1*2007/46*1383",
-    "e1*2007/46*1327"
+    "Models: UGE-452, UGE-232, UGE-453, UHE-452, UHE-53",
+    "Type-approval numbers: e1*2007/46*1214 bis *1216, e1*2007/46*1383, e1*2007/46*1327"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 4 September 2019 to 22 June 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "From 4 September 2019 to 22 June 2020"
+   "fechasTexto": "From 4 September 2019 to 22 June 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "HR",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +86,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01316/20",
-   "mm:mercedes-benz:models-uge-452",
-   "mm:mercedes-benz:uge-232",
-   "mm:mercedes-benz:uge-453",
-   "mm:mercedes-benz:uhe-452",
-   "mm:mercedes-benz:uhe-53",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1214-bis-1216",
-   "mm:mercedes-benz:e1-2007-46-1383",
-   "mm:mercedes-benz:e1-2007-46-1327"
+   "mm:mercedes-benz:models-uge-452-uge-232-uge-453-uhe-452-uhe-53",
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1214-bis-1216-e1-2007-46-1383-e1-2007-46-1327",
+   "ml:mercedes-benz:from-4-september-2019-to-22-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "99956eabe1c0f8e3"
+  "enriquecido": true,
+  "hashContenido": "8959ce5be96fb753"
  },
  "slug": "camion-mercedes-benz-safety-gate-10002026"
 }

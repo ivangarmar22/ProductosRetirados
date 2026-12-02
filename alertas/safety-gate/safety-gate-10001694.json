@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-21"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -38,10 +38,15 @@
     "XC70: e9*2001/116*0065*24 – e9*2001/116*0065*28",
     "S80: e9*2001/116*0057*26 – e9*2001/116*0057*31"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2014 and 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 2014 and 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 2014 and 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +76,26 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "MT",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,15 +114,16 @@
    "mm:volvo:v70-e9-2001-116-0065-24-e9-2001-116-0065-28",
    "mm:volvo:xc60-e9-2001-116-0068-16-e9-2001-116-0068-24",
    "mm:volvo:xc70-e9-2001-116-0065-24-e9-2001-116-0065-28",
-   "mm:volvo:s80-e9-2001-116-0057-26-e9-2001-116-0057-31"
+   "mm:volvo:s80-e9-2001-116-0057-26-e9-2001-116-0057-31",
+   "ml:volvo:the-affected-vehicles-were-manufactured-between-2014-and-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "638605bdefa67f9b"
+  "enriquecido": true,
+  "hashContenido": "ab46f731fa8c1d3b"
  },
  "slug": "coche-de-pasajeros-volvo-safety-gate-10001694"
 }

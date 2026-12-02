@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-06"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Polestar"
    ],
    "modelos": [
-    "e9*2007/46*6834*00",
-    "e9*2007/46*6834*01"
+    "e9*2007/46*6834*00, e9*2007/46*6834*01"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured in 2020."
+   "fechasTexto": "The affected vehicles were manufactured in 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01431/20",
-   "mm:polestar:e9-2007-46-6834-00",
-   "mm:polestar:e9-2007-46-6834-01"
+   "mm:polestar:e9-2007-46-6834-00-e9-2007-46-6834-01",
+   "ml:polestar:the-affected-vehicles-were-manufactured-in-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1cb1c37fa261f00d"
+  "enriquecido": true,
+  "hashContenido": "e78532b6053c5e62"
  },
  "slug": "coche-de-pasajeros-polestar-safety-gate-10002236"
 }

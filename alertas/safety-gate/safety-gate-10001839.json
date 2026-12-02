@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e9*2007/46*3165*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 November 2019 and 13 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 12 November 2019 and 13 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 12 November 2019 and 13 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,17 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Rumanía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "PL",
+   "RO",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01195/20",
-   "mm:ford:e9-2007-46-3165-00"
+   "mm:ford:e9-2007-46-3165-00",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-12-november-2019-and-13-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "967230e57a511293"
+  "enriquecido": true,
+  "hashContenido": "e0393cf591e87fbd"
  },
  "slug": "turismos-ford-safety-gate-10001839"
 }

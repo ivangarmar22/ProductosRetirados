@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Luano Camp"
    ],
    "modelos": [
-    "Type-approval numbers: e49*2007/46*0033*00",
-    "e49*2007/46*0046*00",
-    "e50*2007/46*0094*05",
-    "e50*2007/46*0118*10",
-    "Types: 9AA",
-    "GA0AG",
-    "ACR",
-    "ADR"
+    "Type-approval numbers: e49*2007/46*0033*00, e49*2007/46*0046*00, e50*2007/46*0094*05, e50*2007/46*0118*10",
+    "Types: 9AA, GA0AG, ACR, ADR"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2016 and 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Autocaravanas",
-   "fechasTexto": "The affected vehicles were manufactured between 2016 and 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 2016 and 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +81,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01386/20",
-   "mm:luano-camp:type-approval-numbers-e49-2007-46-0033-00",
-   "mm:luano-camp:e49-2007-46-0046-00",
-   "mm:luano-camp:e50-2007-46-0094-05",
-   "mm:luano-camp:e50-2007-46-0118-10",
-   "mm:luano-camp:types-9aa",
-   "mm:luano-camp:ga0ag",
-   "mm:luano-camp:acr",
-   "mm:luano-camp:adr"
+   "mm:luano-camp:type-approval-numbers-e49-2007-46-0033-00-e49-2007-46-0046-00-e50-2007-46-0094-05-e50-2007-46-0118-10",
+   "mm:luano-camp:types-9aa-ga0ag-acr-adr",
+   "ml:luano-camp:the-affected-vehicles-were-manufactured-between-2016-and-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "38e5b324e7a945e3"
+  "enriquecido": true,
+  "hashContenido": "52185cdcc7798921"
  },
  "slug": "autocaravanas-luano-camp-safety-gate-10002213"
 }

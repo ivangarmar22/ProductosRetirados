@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,18 @@
     "ACPS"
    ],
    "modelos": [
-    "Type-approval numbers: E1 55R – 011512",
-    "e1*94/20*1512",
-    "e1*94/20*0019",
-    "Types: D140",
-    "D 125/1"
+    "Type-approval numbers: E1 55R – 011512, e1*94/20*1512, e1*94/20*0019",
+    "Types: D140, D 125/1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected units were manufactured between 29 and 30 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Parte del vehículo/bola de acoplamiento",
-   "fechasTexto": "The affected units were manufactured between 29 and 30 October 2019."
+   "fechasTexto": "The affected units were manufactured between 29 and 30 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,19 +80,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01204/20",
-   "mm:acps:type-approval-numbers-e1-55r-011512",
-   "mm:acps:e1-94-20-1512",
-   "mm:acps:e1-94-20-0019",
-   "mm:acps:types-d140",
-   "mm:acps:d-125-1"
+   "mm:acps:type-approval-numbers-e1-55r-011512-e1-94-20-1512-e1-94-20-0019",
+   "mm:acps:types-d140-d-125-1",
+   "ml:acps:the-affected-units-were-manufactured-between-29-and-30-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8fdcbeb76b0580da"
+  "enriquecido": true,
+  "hashContenido": "24956d3cd56486de"
  },
  "slug": "parte-del-vehiculo-bola-de-acoplamiento-acps-safety-gate-10001817"
 }

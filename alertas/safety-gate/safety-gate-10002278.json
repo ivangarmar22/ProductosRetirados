@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,18 @@
    "modelos": [
     "e11*2007/46*1339"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Between 18 July and 9 September 2019"
+    },
+    {
+     "numero": "Between 19 July and 22 September 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "vehículo e-NV200 (ME0) fabricado en España; Vehículo Hoja (ZE1) fabricado en el Reino Unido.",
-   "fechasTexto": "Between 18 July and 9 September 2019Between 19 July and 22 September 2019"
+   "fechasTexto": "Between 18 July and 9 September 2019Between 19 July and 22 September 2019",
+   "envase": "VIN del rango afectado: VSKTAAME0U (0613579-0613633)//VSKYAAME0U (0613080-0613977) y SJNFAAZE1U (0074047-0082975)."
   }
  ],
  "riesgo": {
@@ -62,7 +70,20 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IS",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +93,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01429/20",
-   "mm:nissan:e11-2007-46-1339"
+   "mm:nissan:e11-2007-46-1339",
+   "ml:nissan:between-18-july-and-9-september-2019",
+   "ml:nissan:between-19-july-and-22-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ce56f0f0cfe2ae96"
+  "enriquecido": true,
+  "hashContenido": "9f913cf06a233955"
  },
  "slug": "coche-de-pasajeros-nissan-safety-gate-10002278"
 }

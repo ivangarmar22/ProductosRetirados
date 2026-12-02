@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Same Deutz-Fahr"
    ],
    "modelos": [
-    "Type-approval number: e13*2003/37*0183",
-    "e13*167/2013*00121",
-    "Model: 10N"
+    "Type-approval number: e13*2003/37*0183, e13*167/2013*00121, Model: 10N"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "January 2017 - April 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Tractor agrícola",
-   "fechasTexto": "January 2017 - April 2019"
+   "fechasTexto": "January 2017 - April 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01307/20",
-   "mm:same-deutz-fahr:type-approval-number-e13-2003-37-0183",
-   "mm:same-deutz-fahr:e13-167-2013-00121",
-   "mm:same-deutz-fahr:model-10n"
+   "mm:same-deutz-fahr:type-approval-number-e13-2003-37-0183-e13-167-2013-00121-model-10n",
+   "ml:same-deutz-fahr:january-2017-april-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "df054d4856cc3e3e"
+  "enriquecido": true,
+  "hashContenido": "09e01a5b97fc7d3c"
  },
  "slug": "tractor-agricola-same-deutz-fahr-safety-gate-10001973"
 }

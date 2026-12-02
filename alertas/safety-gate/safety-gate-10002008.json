@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Peugeot"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0628*01-04",
-    "06",
-    "Type: F"
+    "Type-approval number: e2*2007/46*0628*01-04, 06, Type: F"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 November 2018 and 13 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 1 November 2018 and 13 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 1 November 2018 and 13 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "FR",
+   "PL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,16 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01318/20",
-   "mm:peugeot:type-approval-number-e2-2007-46-0628-01-04",
-   "mm:peugeot:type-f"
+   "mm:peugeot:type-approval-number-e2-2007-46-0628-01-04-06-type-f",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-1-november-2018-and-13-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ac88139364a19c0e"
+  "enriquecido": true,
+  "hashContenido": "3eee01afcc5d215a"
  },
  "slug": "coche-de-pasajeros-peugeot-safety-gate-10002008"
 }

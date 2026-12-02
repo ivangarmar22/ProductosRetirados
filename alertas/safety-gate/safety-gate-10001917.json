@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e11*2007/46*0089"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 June 2009 and 23 May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 29 June 2009 and 23 May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 29 June 2009 and 23 May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "PL",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01255/20",
-   "mm:jaguar:e11-2007-46-0089"
+   "mm:jaguar:e11-2007-46-0089",
+   "ml:jaguar:the-affected-vehicles-were-manufactured-between-29-june-2009-and-23-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1a4427286e125707"
+  "enriquecido": true,
+  "hashContenido": "7d31f5579e3a1c0a"
  },
  "slug": "coche-de-pasajeros-jaguar-safety-gate-10001917"
 }

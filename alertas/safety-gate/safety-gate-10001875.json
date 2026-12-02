@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Audi"
    ],
    "modelos": [
-    "Type-approval number: e1 * 2007/46 * 0284 *",
-    "e1*2007/46*0398*",
-    "Type: 4H"
+    "Type-approval number: e1 * 2007/46 * 0284 *, e1*2007/46*0398*, Type: 4H"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between June 2010 and July 2018."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between June 2010 and July 2018."
+   "fechasTexto": "The affected vehicles were manufactured between June 2010 and July 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FI",
+   "FR",
+   "HU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01262/20",
-   "mm:audi:type-approval-number-e1-2007-46-0284",
-   "mm:audi:e1-2007-46-0398",
-   "mm:audi:type-4h"
+   "mm:audi:type-approval-number-e1-2007-46-0284-e1-2007-46-0398-type-4h",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-june-2010-and-july-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2da95ac6500991de"
+  "enriquecido": true,
+  "hashContenido": "b9575601999f83a3"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10001875"
 }

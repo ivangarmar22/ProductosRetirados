@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,18 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1612",
-    "e1*2007/46*1613",
-    "e1*2007/46*1614*",
-    "e1*2007/46*1615",
-    "e1*2007/46*1617*",
-    "Types: SYM2E",
-    "SYN1E",
-    "SYN2E",
-    "SYN1Z",
-    "SYM2Z"
+    "Type-approval numbers: e1*2007/46*1612, e1*2007/46*1613, e1*2007/46*1614*, e1*2007/46*1615, e1*2007/46*1617*",
+    "Types: SYM2E, SYN1E, SYN2E, SYN1Z, SYM2Z"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 January 2017 and 23 September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 19 January 2017 and 23 September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 19 January 2017 and 23 September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,24 +93,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01224/20",
-   "mm:vw:type-approval-numbers-e1-2007-46-1612",
-   "mm:vw:e1-2007-46-1613",
-   "mm:vw:e1-2007-46-1614",
-   "mm:vw:e1-2007-46-1615",
-   "mm:vw:e1-2007-46-1617",
-   "mm:vw:types-sym2e",
-   "mm:vw:syn1e",
-   "mm:vw:syn2e",
-   "mm:vw:syn1z",
-   "mm:vw:sym2z"
+   "mm:vw:type-approval-numbers-e1-2007-46-1612-e1-2007-46-1613-e1-2007-46-1614-e1-2007-46-1615-e1-2007-46-1617",
+   "mm:vw:types-sym2e-syn1e-syn2e-syn1z-sym2z",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-19-january-2017-and-23-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b48cb1ca5fcf26c0"
+  "enriquecido": true,
+  "hashContenido": "2fff22a4d073a4f2"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-vw-safety-gate-10001864"
 }

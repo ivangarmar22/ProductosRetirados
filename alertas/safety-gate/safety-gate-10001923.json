@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-16"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -32,12 +32,16 @@
    ],
    "lotes": [
     {
-     "numero": "16 mg/ml - 30GE5920 mg/ml - 30GE58"
+     "numero": "16 mg/ml - 30GE59"
+    },
+    {
+     "numero": "20 mg/ml - 30GE58"
     }
    ],
    "ean": [],
    "descripcion": "El producto contiene 5 unidades de cartuchos precargados de 1 ml.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un paquete gris y blanco, con texto verde, negro y blanco. En la parte delantera del envase se muestra un pequeño símbolo de bandera británica. El paquete anuncia que contiene un total de 10 ml de producto líquido. Este producto también se vende en línea."
   }
  ],
  "riesgo": {
@@ -109,15 +113,16 @@
    "ref:A12/01321/20",
    "mm:cart-co-usa:16-mg-ml-nicotine-strength",
    "mm:cart-co-usa:20-mg-ml-nicotine-strength",
-   "ml:cart-co-usa:16-mg-ml-30ge5920-mg-ml-30ge58"
+   "ml:cart-co-usa:16-mg-ml-30ge59",
+   "ml:cart-co-usa:20-mg-ml-30ge58"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "740212615cf50018"
+  "enriquecido": true,
+  "hashContenido": "a07c007eb238cb63"
  },
  "slug": "nicotina-que-contiene-cartuchos-liquidos-cart-co-usa-safety-gate-10001923"
 }

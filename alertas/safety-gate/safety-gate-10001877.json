@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,17 @@
     "Evobus"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0090",
-    "e1*2007/46*0037",
-    "e1*NKS*0050 - Models: 628 03",
-    "628B02",
-    "628 09"
+    "Type-approval numbers: e1*2007/46*0090, e1*2007/46*0037, e1*NKS*0050 - Models: 628 03, 628B02, 628 09"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "February 2019 to March 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "February 2019 to March 2020"
+   "fechasTexto": "February 2019 to March 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -76,19 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01230/20",
-   "mm:evobus:type-approval-numbers-e1-2007-46-0090",
-   "mm:evobus:e1-2007-46-0037",
-   "mm:evobus:e1-nks-0050-models-628-03",
-   "mm:evobus:628b02",
-   "mm:evobus:628-09"
+   "mm:evobus:type-approval-numbers-e1-2007-46-0090-e1-2007-46-0037-e1-nks-0050-models-628-03-628b02-628-09",
+   "ml:evobus:february-2019-to-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4505e8856d869b71"
+  "enriquecido": true,
+  "hashContenido": "dc93a4618f67d624"
  },
  "slug": "autobus-evobus-safety-gate-10001877"
 }

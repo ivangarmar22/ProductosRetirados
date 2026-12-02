@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e5*168/2013*00009 e5*168/2013*00010 e5*168/2013*00011 e5*168/2013*00012"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 August 2018 and 23 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta",
-   "fechasTexto": "The affected vehicles were manufactured between 9 August 2018 and 23 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 9 August 2018 and 23 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "DK",
+   "FI",
+   "GR",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01180/20",
-   "mm:triumph:e5-168-2013-00009-e5-168-2013-00010-e5-168-2013-00011-e5-168-2013-00012"
+   "mm:triumph:e5-168-2013-00009-e5-168-2013-00010-e5-168-2013-00011-e5-168-2013-00012",
+   "ml:triumph:the-affected-vehicles-were-manufactured-between-9-august-2018-and-23-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e9be0e3cda4bcfb0"
+  "enriquecido": true,
+  "hashContenido": "d7245a67808b4f7d"
  },
  "slug": "motocicleta-triumph-safety-gate-10001821"
 }

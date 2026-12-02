@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-11"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "Expiration Date: 05/2025Production Date: 05/2020"
+     "numero": "Expiration Date: 05/2025"
+    },
+    {
+     "numero": "Production Date: 05/2020"
     }
    ],
    "ean": [],
    "descripcion": "Máscara protectora de filtración respiratoria de la categoría FFP2 según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una bolsa de plástico blanco, con las instrucciones impresas en negro en la bolsa y una pegatina con las fechas de producción/expiración aplicadas en él."
   }
  ],
  "riesgo": {
@@ -94,15 +98,16 @@
   "claves": [
    "ref:A12/01219/20",
    "mm:kgt:tk-n95-ffp2",
-   "ml:kgt:expiration-date-05-2025production-date-05-2020"
+   "ml:kgt:expiration-date-05-2025",
+   "ml:kgt:production-date-05-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0e65ce2b352c92ee"
+  "enriquecido": true,
+  "hashContenido": "d3891f367ccd3e85"
  },
  "slug": "mascara-de-filtro-de-particulas-kgt-safety-gate-10001835"
 }

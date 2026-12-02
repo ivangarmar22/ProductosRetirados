@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,33 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Edge: from 28 July 2007 to 12 July 2010"
+    },
+    {
+     "numero": "Ford GT: from 30 March 2005 to 30 August 2006"
+    },
+    {
+     "numero": "Fusion: from 3 July 2006 to 29 July 2012"
+    },
+    {
+     "numero": "MKX: from 3 July 2007 to 29 July 2010"
+    },
+    {
+     "numero": "MKZ / Lincoln Town Car: from 3 July 2008 to 29 July 2012"
+    },
+    {
+     "numero": "Mustang: from 14 August 2005 to 21 June 2014"
+    },
+    {
+     "numero": "Ranger: from 8 June 2007 to 16 December 2011"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "Edge: from 28 July 2007 to 12 July 2010 Ford GT: from 30 March 2005 to 30 August 2006Fusion: from 3 July 2006 to 29 July 2012 MKX: from 3 July 2007 to 29 July 2010MKZ / Lincoln Town Car: from 3 July 2008 to 29 July 2012Mustang: from 14 August 2005 to 21 June 2014 Ranger: from 8 June 2007 to 16 December 2011"
+   "fechasTexto": "Edge: from 28 July 2007 to 12 July 2010 Ford GT: from 30 March 2005 to 30 August 2006Fusion: from 3 July 2006 to 29 July 2012 MKX: from 3 July 2007 to 29 July 2010MKZ / Lincoln Town Car: from 3 July 2008 to 29 July 2012Mustang: from 14 August 2005 to 21 June 2014 Ranger: from 8 June 2007 to 16 December 2011",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +86,18 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "IS",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,15 +107,22 @@
  "dedup": {
   "claves": [
    "ref:A12/01239/20",
-   "mm:ford:type-approval-number-individual-approval"
+   "mm:ford:type-approval-number-individual-approval",
+   "ml:ford:edge-from-28-july-2007-to-12-july-2010",
+   "ml:ford:ford-gt-from-30-march-2005-to-30-august-2006",
+   "ml:ford:fusion-from-3-july-2006-to-29-july-2012",
+   "ml:ford:mkx-from-3-july-2007-to-29-july-2010",
+   "ml:ford:mkz-lincoln-town-car-from-3-july-2008-to-29-july-2012",
+   "ml:ford:mustang-from-14-august-2005-to-21-june-2014",
+   "ml:ford:ranger-from-8-june-2007-to-16-december-2011"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "273fbe51f3ac5fdf"
+  "enriquecido": true,
+  "hashContenido": "67a1d20b38a91a5b"
  },
  "slug": "turismos-ford-safety-gate-10001873"
 }

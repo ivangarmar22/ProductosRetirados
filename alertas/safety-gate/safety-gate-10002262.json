@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e5*2007/46*1079*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 13 May and 17 July 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Kia Stinger (CK)",
-   "fechasTexto": "The affected vehicles were manufactured between 13 May and 17 July 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 13 May and 17 July 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01419/20",
-   "mm:kia:e5-2007-46-1079-02"
+   "mm:kia:e5-2007-46-1079-02",
+   "ml:kia:the-affected-vehicles-were-manufactured-between-13-may-and-17-july-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "98145a464e540b30"
+  "enriquecido": true,
+  "hashContenido": "3c2f365d9a41322c"
  },
  "slug": "coche-de-pasajeros-kia-safety-gate-10002262"
 }

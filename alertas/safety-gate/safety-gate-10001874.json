@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,23 @@
     "Ford"
    ],
    "modelos": [
-    "Mondeo: e13*2001/116*0249*27",
-    "SMAX: e13*2001/116*0185*27",
-    "Galaxy: e13*2001/116*0185*02"
+    "Mondeo: e13*2001/116*0249*27, SMAX: e13*2001/116*0185*27, Galaxy: e13*2001/116*0185*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "S-MAX: from 4 December 2014 to 28 February 2017"
+    },
+    {
+     "numero": "Galaxy: from 5 January 2006 and 31 July 2009"
+    },
+    {
+     "numero": "Mondeo: from 6 February 2007 and 28 February 2017"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "S-MAX: from 4 December 2014 to 28 February 2017Galaxy: from 5 January 2006 and 31 July 2009 Mondeo: from 6 February 2007 and 28 February 2017"
+   "fechasTexto": "S-MAX: from 4 December 2014 to 28 February 2017Galaxy: from 5 January 2006 and 31 July 2009 Mondeo: from 6 February 2007 and 28 February 2017",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +74,16 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Taiwán",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "IE",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +93,18 @@
  "dedup": {
   "claves": [
    "ref:A12/01240/20",
-   "mm:ford:mondeo-e13-2001-116-0249-27",
-   "mm:ford:smax-e13-2001-116-0185-27",
-   "mm:ford:galaxy-e13-2001-116-0185-02"
+   "mm:ford:mondeo-e13-2001-116-0249-27-smax-e13-2001-116-0185-27-galaxy-e13-2001-116-0185-02",
+   "ml:ford:s-max-from-4-december-2014-to-28-february-2017",
+   "ml:ford:galaxy-from-5-january-2006-and-31-july-2009",
+   "ml:ford:mondeo-from-6-february-2007-and-28-february-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "da4f8bd25d49ca24"
+  "enriquecido": true,
+  "hashContenido": "370823cc0353c469"
  },
  "slug": "turismos-ford-safety-gate-10001874"
 }

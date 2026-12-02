@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-05"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Secador de pelo de plástico negro. Embalaje negro con accesorios coloreados.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +63,9 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HU"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,11 +84,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2d0c75a197adff22"
+  "enriquecido": true,
+  "hashContenido": "2bcbc345f666c7d4"
  },
  "slug": "secador-de-pelo-pluiesoleil-safety-gate-10000418"
 }

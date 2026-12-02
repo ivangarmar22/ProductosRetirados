@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-25"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -25,15 +25,15 @@
    "nombre": "ScooTer 3in1",
    "marcas": [],
    "modelos": [
-    "M:4109",
-    "00003479"
+    "M:4109; 00003479"
    ],
    "lotes": [],
    "ean": [
     "5902367979096"
    ],
    "descripcion": "Scooter plegable de juguete destinado a niños de hasta 20 kg.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón impresa."
   }
  ],
  "riesgo": {
@@ -63,7 +63,9 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "CZ"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -98,11 +100,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a7e1881c7493843b"
+  "enriquecido": true,
+  "hashContenido": "6719cc1b252440a1"
  },
  "slug": "scooter-de-juguete-scooter-3in1-safety-gate-10001882"
 }

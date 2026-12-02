@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,18 @@
    "modelos": [
     "9*2007/46*61602015-16"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "BL: from 14 December 2005 to 17 December 2008"
+    },
+    {
+     "numero": "VQ: from 10 June 2005 to 14 December 2009"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "BL: from 14 December 2005 to 17 December 2008 VQ: from 10 June 2005 to 14 December 2009"
+   "fechasTexto": "BL: from 14 December 2005 to 17 December 2008 VQ: from 10 June 2005 to 14 December 2009",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +70,19 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FR",
+   "IS",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +92,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01225/20",
-   "mm:kia:9-2007-46-61602015-16"
+   "mm:kia:9-2007-46-61602015-16",
+   "ml:kia:bl-from-14-december-2005-to-17-december-2008",
+   "ml:kia:vq-from-10-june-2005-to-14-december-2009"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4ee1e734700e0895"
+  "enriquecido": true,
+  "hashContenido": "454a86f791d80219"
  },
  "slug": "coche-de-pasajeros-kia-safety-gate-10001838"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e1*2001/116*0406*32"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Model Year: 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Mitsubishi Outlander (GF0W) y Mitsubishi Outlander PHEV (GG3W)",
-   "fechasTexto": "Model Year: 2020"
+   "fechasTexto": "Model Year: 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "HR",
+   "IE",
+   "IS",
+   "LU",
+   "PT",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,15 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01373/20",
-   "mm:mitsubishi:e1-2001-116-0406-32"
+   "mm:mitsubishi:e1-2001-116-0406-32",
+   "ml:mitsubishi:model-year-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9e6e499e0e974969"
+  "enriquecido": true,
+  "hashContenido": "9993e21b87e93eb3"
  },
  "slug": "coche-de-pasajeros-mitsubishi-safety-gate-10001953"
 }

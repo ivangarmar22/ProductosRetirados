@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e2*2007/46*0497*10",
     "Type: FFL"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 January and 18 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 29 January and 18 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 29 January and 18 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "PL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +85,16 @@
   "claves": [
    "ref:A12/01418/20",
    "mm:fiat:type-approval-number-e2-2007-46-0497-10",
-   "mm:fiat:type-ffl"
+   "mm:fiat:type-ffl",
+   "ml:fiat:the-affected-vehicles-were-manufactured-between-29-january-and-18-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "609e5cb4cb198036"
+  "enriquecido": true,
+  "hashContenido": "7ab35a370de968d2"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-fiat-safety-gate-10002243"
 }

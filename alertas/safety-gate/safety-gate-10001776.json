@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-21"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -27,13 +27,13 @@
     "DENTECH"
    ],
    "modelos": [
-    "Item ID: 112230874217",
-    "eBay item number:174236385685"
+    "Item ID: 112230874217; eBay item number:174236385685"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Producto de blanqueamiento dental con kit de aplicación. El producto se vendió en línea, en particular a través de eBay.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto está contenido en una jeringa y viene en una bolsa de plástico duro."
   }
  ],
  "riesgo": {
@@ -78,16 +78,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01153/20",
-   "mm:dentech:item-id-112230874217",
-   "mm:dentech:ebay-item-number-174236385685"
+   "mm:dentech:item-id-112230874217-ebay-item-number-174236385685"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "982146020ecdb20f"
+  "enriquecido": true,
+  "hashContenido": "9b5126573ef774ff"
  },
  "slug": "producto-blanqueador-de-dientes-dentech-safety-gate-10001776"
 }

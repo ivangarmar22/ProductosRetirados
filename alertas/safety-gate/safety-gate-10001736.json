@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-25"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -31,17 +31,15 @@
    ],
    "lotes": [
     {
-     "numero": "MSB001VAZ800BL000967"
-    },
-    {
-     "numero": "MSB001VAZ800BL000784"
+     "numero": "MSB001VAZ800BL000967; MSB001VAZ800BL000784"
     }
    ],
    "ean": [
     "5907377867395"
    ],
    "descripcion": "Auto-equilibrio de dos ruedas aerodinámica para su uso como dispositivo de transporte personal.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón. El producto también se vendió en línea."
   }
  ],
  "riesgo": {
@@ -72,7 +70,9 @@
   "ccaa": [],
   "paisNotificante": "Letonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,16 +97,15 @@
    "ref:A12/01156/20",
    "ean:5907377867395",
    "mm:manta:msb001-viper",
-   "ml:manta:msb001vaz800bl000967",
-   "ml:manta:msb001vaz800bl000784"
+   "ml:manta:msb001vaz800bl000967-msb001vaz800bl000784"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1e0f8d3c548ba71d"
+  "enriquecido": true,
+  "hashContenido": "843392bd0657af8e"
  },
  "slug": "scooter-auto-equilibrio-hoverboard-manta-safety-gate-10001736"
 }

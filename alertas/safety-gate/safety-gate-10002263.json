@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "e5*2007/46*1053 - Range Rover",
     "e5*2007/46*1056 - Range Rover Sport"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 27 August and 29 September 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con motor diésel de 6 cilindros I6 3.0L; año modelo 2021",
-   "fechasTexto": "The affected vehicles were manufactured between 27 August and 29 September 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 27 August and 29 September 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +83,16 @@
   "claves": [
    "ref:A12/01420/20",
    "mm:land-rover:e5-2007-46-1053-range-rover",
-   "mm:land-rover:e5-2007-46-1056-range-rover-sport"
+   "mm:land-rover:e5-2007-46-1056-range-rover-sport",
+   "ml:land-rover:the-affected-vehicles-were-manufactured-between-27-august-and-29-september-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9d1357d0f74cb0fc"
+  "enriquecido": true,
+  "hashContenido": "d04781fc7135445d"
  },
  "slug": "coche-de-pasajeros-land-rover-safety-gate-10002263"
 }

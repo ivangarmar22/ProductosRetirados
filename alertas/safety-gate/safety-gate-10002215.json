@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-10-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Maquinaria",
@@ -34,7 +34,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Vespa eléctrica",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +65,11 @@
   "ccaa": [],
   "paisNotificante": "Malta",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL",
+   "PT",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,11 +95,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "715476277fb06cd4"
+  "enriquecido": true,
+  "hashContenido": "c3d40fdb03f90168"
  },
  "slug": "vespa-electrica-oxelo-safety-gate-10002215"
 }

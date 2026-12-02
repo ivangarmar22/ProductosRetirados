@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-09-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46*1829*01-03",
     "Type: F2A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 September 2017 and 10 February 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: BR 177",
-   "fechasTexto": "The affected vehicles were manufactured between 11 September 2017 and 10 February 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 11 September 2017 and 10 February 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +95,16 @@
   "claves": [
    "ref:A12/01206/20",
    "mm:mercedes-benz:type-approval-number-e1-2007-46-1829-01-03",
-   "mm:mercedes-benz:type-f2a"
+   "mm:mercedes-benz:type-f2a",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-11-september-2017-and-10-february-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e2179b11460c8ac4"
+  "enriquecido": true,
+  "hashContenido": "232b23be570a38d3"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001846"
 }
