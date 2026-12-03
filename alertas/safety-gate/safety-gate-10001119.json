@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e2*2007=46*0342*09"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between October 2018 and June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Ambulancias tipo B, fabricadas para Rumanía, con una serie de 300 vehículos convertidos en 2018 y una serie de 75 vehículos convertidos en 2019.",
-   "fechasTexto": "The affected vehicles were manufactured between October 2018 and June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between October 2018 and June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01054/20",
-   "mm:renault:e2-2007-46-0342-09"
+   "mm:renault:e2-2007-46-0342-09",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-october-2018-and-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e9e0190d37d3905d"
+  "enriquecido": true,
+  "hashContenido": "29aa648f4976c699"
  },
  "slug": "vehiculo-comercial-ligero-renault-safety-gate-10001119"
 }

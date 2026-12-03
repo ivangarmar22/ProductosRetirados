@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-24"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -31,36 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "Affected products are supplied with certain Apple Mac and iOS devices sold primarily in Ireland and UK"
+     "numero": "Affected products are supplied with certain Apple Mac and iOS devices sold primarily in Ireland and UK, including MacBook, MacBook Air, MacBook Pro, iPod, iPhone, and iPad products from 2003 to 2010."
     },
     {
-     "numero": "including MacBook"
-    },
-    {
-     "numero": "MacBook Air"
-    },
-    {
-     "numero": "MacBook Pro"
-    },
-    {
-     "numero": "iPod"
-    },
-    {
-     "numero": "iPhone"
-    },
-    {
-     "numero": "and iPad products from 2003 to 2010.Also sold in combination with Apple power adapters sold separately"
-    },
-    {
-     "numero": "primarily in Ireland and UK during the same period"
-    },
-    {
-     "numero": "and with the World Travel Adapter Kit sold in the EU market from 2003 until 2015"
+     "numero": "Also sold in combination with Apple power adapters sold separately, primarily in Ireland and UK during the same period, and with the World Travel Adapter Kit sold in the EU market from 2003 until 2015"
     }
    ],
    "ean": [],
    "descripcion": "Los adaptadores de enchufe de pared de tres puntas afectados son blancos, sin letras en la ranura interior donde se conecta al adaptador de Apple. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -90,7 +70,9 @@
   "ccaa": [],
   "paisNotificante": "Irlanda",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -115,23 +97,16 @@
   "claves": [
    "ref:A11/00073/20",
    "mm:apple:type-g",
-   "ml:apple:affected-products-are-supplied-with-certain-apple-mac-and-ios-devices-sold-primarily-in-ireland-and-uk",
-   "ml:apple:including-macbook",
-   "ml:apple:macbook-air",
-   "ml:apple:macbook-pro",
-   "ml:apple:ipod",
-   "ml:apple:iphone",
-   "ml:apple:and-ipad-products-from-2003-to-2010-also-sold-in-combination-with-apple-power-adapters-sold-separately",
-   "ml:apple:primarily-in-ireland-and-uk-during-the-same-period",
-   "ml:apple:and-with-the-world-travel-adapter-kit-sold-in-the-eu-market-from-2003-until-2015"
+   "ml:apple:affected-products-are-supplied-with-certain-apple-mac-and-ios-devices-sold-primarily-in-ireland-and-uk-including-macbook-macbook-air-macbook-pro-ipod-iphone-and-ipad-products-from-2003-to-2010",
+   "ml:apple:also-sold-in-combination-with-apple-power-adapters-sold-separately-primarily-in-ireland-and-uk-during-the-same-period-and-with-the-world-travel-adapter-kit-sold-in-the-eu-market-from-2003-until-2015"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9d7340fc4893700f"
+  "enriquecido": true,
+  "hashContenido": "811f6f122f1d2886"
  },
  "slug": "adaptador-de-enchufe-apple-safety-gate-10001697"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -31,10 +31,15 @@
     "Type-approval number: e1*2001/116*0289*##",
     "Type: 7HMA"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The vehicles affected were manufactured between 8 July 2019 and 16 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "T6.1 Autocaravanas de California.",
-   "fechasTexto": "The vehicles affected were manufactured between 8 July 2019 and 16 March 2020."
+   "fechasTexto": "The vehicles affected were manufactured between 8 July 2019 and 16 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "PL",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +85,16 @@
    "ref:A12/01106/20",
    "mm:vw:sales-description-t6-1",
    "mm:vw:type-approval-number-e1-2001-116-0289",
-   "mm:vw:type-7hma"
+   "mm:vw:type-7hma",
+   "ml:vw:the-vehicles-affected-were-manufactured-between-8-july-2019-and-16-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "153069115a88bc6f"
+  "enriquecido": true,
+  "hashContenido": "f2535e69256348a2"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-vw-safety-gate-10001716"
 }

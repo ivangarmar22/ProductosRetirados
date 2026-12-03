@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -31,10 +31,30 @@
     "e8*2007/46*0067*04",
     "e8*2007/46*0313*04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "BNG 10,5, e8*2007/46*0048*06, 2019"
+    },
+    {
+     "numero": "CNG 12, e8*2007/46*0059*09, 05/2019 - 12/2019"
+    },
+    {
+     "numero": "CNG 12, e8*2007/46*0059*10, until 05/2020"
+    },
+    {
+     "numero": "CNG10,5, e8*2007/46*0048*06, 2019"
+    },
+    {
+     "numero": "NBG12, e8*2007/46*0067*04, 2019"
+    },
+    {
+     "numero": "NSG12, e8*2007/46*0313*04, until 07/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "BNG 10,5, e8*2007/46*0048*06, 2019 CNG 12, e8*2007/46*0059*09, 05/2019 - 12/2019 CNG 12, e8*2007/46*0059*10, until 05/2020 CNG10,5, e8*2007/46*0048*06, 2019 NBG12, e8*2007/46*0067*04, 2019 NSG12, e8*2007/46*0313*04, until 07/2020"
+   "fechasTexto": "BNG 10,5, e8*2007/46*0048*06, 2019 CNG 12, e8*2007/46*0059*09, 05/2019 - 12/2019 CNG 12, e8*2007/46*0059*10, until 05/2020 CNG10,5, e8*2007/46*0048*06, 2019 NBG12, e8*2007/46*0067*04, 2019 NSG12, e8*2007/46*0313*04, until 07/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,11 +99,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f16a98fa5333bda1"
+  "enriquecido": true,
+  "hashContenido": "98754b808381e074"
  },
  "slug": "autobus-cng12-cng10-5-nbg12-bng-10-5-nsg12-safety-gate-10001627"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-24"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -27,12 +27,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "20200418Date of Manufacture: 2020/04/08"
+     "numero": "20200418"
+    },
+    {
+     "numero": "Date of Manufacture: 2020/04/08"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de media cara de filtración respiratoria protectora KN95, correspondiente a FFP2 según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve en pares en una bolsa de plástico y se envasa en una caja de cartón blanco y rojo que contiene un total de 20 piezas."
   }
  ],
  "riesgo": {
@@ -92,11 +96,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ccd1e52a39226293"
+  "enriquecido": true,
+  "hashContenido": "e7a51b677decfc90"
  },
  "slug": "mascara-de-filtro-de-particulas-kn95-protective-mask-safety-gate-10001684"
 }

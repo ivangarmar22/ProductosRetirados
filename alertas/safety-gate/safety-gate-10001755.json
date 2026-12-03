@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e13*2007/46*2041*04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 10 December 2019 and 3 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 10 December 2019 and 3 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 10 December 2019 and 3 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Rumanía",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FR",
+   "HR",
+   "LU",
+   "PL",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01140/20",
-   "mm:mazda:e13-2007-46-2041-04"
+   "mm:mazda:e13-2007-46-2041-04",
+   "ml:mazda:the-affected-vehicles-were-manufactured-between-10-december-2019-and-3-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6805431d6c85bdf4"
+  "enriquecido": true,
+  "hashContenido": "19989e2e905b2ff8"
  },
  "slug": "turismos-mazda-safety-gate-10001755"
 }

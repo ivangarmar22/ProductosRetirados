@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,18 @@
     "CITROEN"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0003*58",
-    "*60",
-    "*62",
-    "e2*2007/46*0060*26",
+    "Type-approval number: e2*2007/46*0003*58, *60, *62, e2*2007/46*0060*26",
     "Type: S"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 August 2019 and 18 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 26 August 2019 and 18 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 26 August 2019 and 18 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,17 +93,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01172/20",
-   "mm:citroen:type-approval-number-e2-2007-46-0003-58",
-   "mm:citroen:e2-2007-46-0060-26",
-   "mm:citroen:type-s"
+   "mm:citroen:type-approval-number-e2-2007-46-0003-58-60-62-e2-2007-46-0060-26",
+   "mm:citroen:type-s",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-26-august-2019-and-18-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0eed3924a5c535a9"
+  "enriquecido": true,
+  "hashContenido": "e3975a3a146860bf"
  },
  "slug": "coche-de-pasajeros-citroen-safety-gate-10001800"
 }

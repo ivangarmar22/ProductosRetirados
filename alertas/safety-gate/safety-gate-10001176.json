@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "DS"
    ],
    "modelos": [
-    "e2*2007/46*0601*08",
-    "e2*2007/46*0601*09",
-    "e2*2007/46*0601*10"
+    "e2*2007/46*0601*08, e2*2007/46*0601*09, e2*2007/46*0601*10"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 and 21 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos con respaldo trasero reclinable. Gama de VIN: VR1JJEHZRKY220252 a VR1J45GGUKY221474.",
-   "fechasTexto": "The affected vehicles were manufactured between 9 and 21 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 9 and 21 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HU",
+   "PL",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01050/20",
-   "mm:ds:e2-2007-46-0601-08",
-   "mm:ds:e2-2007-46-0601-09",
-   "mm:ds:e2-2007-46-0601-10"
+   "mm:ds:e2-2007-46-0601-08-e2-2007-46-0601-09-e2-2007-46-0601-10",
+   "ml:ds:the-affected-vehicles-were-manufactured-between-9-and-21-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e87e79120e7f0793"
+  "enriquecido": true,
+  "hashContenido": "7c9d9214e57b358a"
  },
  "slug": "coche-de-pasajeros-ds-safety-gate-10001176"
 }

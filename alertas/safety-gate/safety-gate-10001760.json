@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,20 +27,19 @@
     "Toyota"
    ],
    "modelos": [
-    "Frame code ZVW50",
-    "WMI: JTD",
-    "Range by frame number: VDS - KB3FU#",
-    "VIS – 03088412-03088650",
-    "Frame code ZVW55",
-    "WMI: JTD",
-    "Range by frame number: VDS – L93FU#",
-    "VIS – 03088412-03088650",
+    "Frame code ZVW50, WMI: JTD, Range by frame number: VDS - KB3FU#; VIS – 03088412-03088650;",
+    "Frame code ZVW55, WMI: JTD, Range by frame number: VDS – L93FU#; VIS – 03088412-03088650;",
     "Type-approval number: e6*2007/46*0339*01"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 and 31 July 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 12 and 31 July 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 12 and 31 July 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -80,21 +79,18 @@
  "dedup": {
   "claves": [
    "ref:A12/01125/20",
-   "mm:toyota:frame-code-zvw50",
-   "mm:toyota:wmi-jtd",
-   "mm:toyota:range-by-frame-number-vds-kb3fu",
-   "mm:toyota:vis-03088412-03088650",
-   "mm:toyota:frame-code-zvw55",
-   "mm:toyota:range-by-frame-number-vds-l93fu",
-   "mm:toyota:type-approval-number-e6-2007-46-0339-01"
+   "mm:toyota:frame-code-zvw50-wmi-jtd-range-by-frame-number-vds-kb3fu-vis-03088412-03088650",
+   "mm:toyota:frame-code-zvw55-wmi-jtd-range-by-frame-number-vds-l93fu-vis-03088412-03088650",
+   "mm:toyota:type-approval-number-e6-2007-46-0339-01",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-12-and-31-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "925c2d559b023f93"
+  "enriquecido": true,
+  "hashContenido": "aae6155df44a0567"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10001760"
 }

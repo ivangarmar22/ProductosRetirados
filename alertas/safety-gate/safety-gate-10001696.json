@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-07"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "008-1D20210813Mindestens haltbar bis: 13.08.2021"
+     "numero": "008-1D20210813"
+    },
+    {
+     "numero": "Mindestens haltbar bis: 13.08.2021"
     }
    ],
    "ean": [],
    "descripcion": "30 ml de tinta verde del tatuaje.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico transparente con boquilla dosificadora y tapón de tornillo."
   }
  ],
  "riesgo": {
@@ -86,15 +90,16 @@
   "claves": [
    "ref:A12/01127/20",
    "mm:fusion-ink:fi-069",
-   "ml:fusion-ink:008-1d20210813mindestens-haltbar-bis-13-08-2021"
+   "ml:fusion-ink:008-1d20210813",
+   "ml:fusion-ink:mindestens-haltbar-bis-13-08-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e4ad118b3af0da9a"
+  "enriquecido": true,
+  "hashContenido": "f064d1be1bf4b4bc"
  },
  "slug": "tinta-de-tatuaje-fusion-ink-safety-gate-10001696"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-21"
  },
  "categoria": {
   "literal": "Equipos de alumbrado",
@@ -27,13 +27,13 @@
     "TM"
    ],
    "modelos": [
-    "T-5800H (on the packaging)",
-    "J00855 (on a label)"
+    "T-5800H (on the packaging), J00855 (on a label)"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Lámpara led de camping recargable negro con puerto USB, que se puede operar directamente desde la red eléctrica, baterías o por el módulo solar. También tiene una función reflector una función de imitación de llama. El producto se suministra con un cable de cargador.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalaje: caja de cartón colorida."
   }
  ],
  "riesgo": {
@@ -101,16 +101,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01166/20",
-   "mm:tm:t-5800h-on-the-packaging",
-   "mm:tm:j00855-on-a-label"
+   "mm:tm:t-5800h-on-the-packaging-j00855-on-a-label"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "114791ceca361b78"
+  "enriquecido": true,
+  "hashContenido": "55c9b0536b9a8954"
  },
  "slug": "lampara-led-portatil-tm-safety-gate-10001804"
 }

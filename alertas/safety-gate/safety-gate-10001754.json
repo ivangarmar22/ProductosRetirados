@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e13*2007/46*2041*04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 10 December 2019 and 20 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros equipado con tracción total.",
-   "fechasTexto": "The affected vehicles were manufactured between 10 December 2019 and 20 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 10 December 2019 and 20 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,13 @@
   "ccaa": [],
   "paisNotificante": "Rumanía",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "PL",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01141/20",
-   "mm:mazda:e13-2007-46-2041-04"
+   "mm:mazda:e13-2007-46-2041-04",
+   "ml:mazda:the-affected-vehicles-were-manufactured-between-10-december-2019-and-20-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "27a43e2bad71c3c9"
+  "enriquecido": true,
+  "hashContenido": "7594e31e742cdc2e"
  },
  "slug": "coche-de-pasajeros-mazda-safety-gate-10001754"
 }

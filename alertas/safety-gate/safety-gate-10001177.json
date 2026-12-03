@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -24,22 +24,27 @@
   {
    "nombre": "TPEUGEOT 208II, 2008II, DS3 CROSSBACK",
    "marcas": [
-    "DS, Peugeot"
+    "DS",
+    "Peugeot"
    ],
    "modelos": [
-    "Type-approval: e2*2007/46*0639*01",
-    "e2*2007/46*0639*02",
-    "e2*2007/46*0639*03",
-    "e2*2007/46*0639*04",
-    "e2*2007/46*0639*05",
-    "e2*2007/46*0639*06",
-    "e2*2007/46*0639*07",
-    "e2*2007/46*639*08"
+    "Type-approval: e2*2007/46*0639*01, e2*2007/46*0639*02, e2*2007/46*0639*03, e2*2007/46*0639*04, e2*2007/46*0639*05, e2*2007/46*0639*06, e2*2007/46*0639*07, e2*2007/46*639*08"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "DS3 CROSSBACK: Manufactured between 26/04/2019 and 02/10/2019."
+    },
+    {
+     "numero": "Peugeot 2008 II: Manufactured between 08/11/2019 and 02/12/2019."
+    },
+    {
+     "numero": "Peugeot 208 II: Manufactured between 26/04/2019 and 16/10/2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Peugeot 208 II VIN: VR3UBYHYJKT037089 a VR3UPHMHDKT099265. Peugeot 2008 II VIN: VR3UDYHYJKJ838596 a VR3USHNSKLJ533853. DS3 CROSSBACK VIN: VR1UCYHZRKW031090 a VR1URHNLNLW000981",
-   "fechasTexto": "DS3 CROSSBACK: Manufactured between 26/04/2019 and 02/10/2019.Peugeot 2008 II: Manufactured between 08/11/2019 and 02/12/2019.Peugeot 208 II: Manufactured between 26/04/2019 and 16/10/2019."
+   "fechasTexto": "DS3 CROSSBACK: Manufactured between 26/04/2019 and 02/10/2019.Peugeot 2008 II: Manufactured between 08/11/2019 and 02/12/2019.Peugeot 208 II: Manufactured between 26/04/2019 and 16/10/2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +74,21 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FI",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "NL",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +98,22 @@
  "dedup": {
   "claves": [
    "ref:A12/01036/20",
-   "mm:ds-peugeot:type-approval-e2-2007-46-0639-01",
-   "mm:ds-peugeot:e2-2007-46-0639-02",
-   "mm:ds-peugeot:e2-2007-46-0639-03",
-   "mm:ds-peugeot:e2-2007-46-0639-04",
-   "mm:ds-peugeot:e2-2007-46-0639-05",
-   "mm:ds-peugeot:e2-2007-46-0639-06",
-   "mm:ds-peugeot:e2-2007-46-0639-07",
-   "mm:ds-peugeot:e2-2007-46-639-08"
+   "mm:ds:type-approval-e2-2007-46-0639-01-e2-2007-46-0639-02-e2-2007-46-0639-03-e2-2007-46-0639-04-e2-2007-46-0639-05-e2-2007-46-0639-06-e2-2007-46-0639-07-e2-2007-46-639-08",
+   "ml:ds:ds3-crossback-manufactured-between-26-04-2019-and-02-10-2019",
+   "ml:ds:peugeot-2008-ii-manufactured-between-08-11-2019-and-02-12-2019",
+   "ml:ds:peugeot-208-ii-manufactured-between-26-04-2019-and-16-10-2019",
+   "mm:peugeot:type-approval-e2-2007-46-0639-01-e2-2007-46-0639-02-e2-2007-46-0639-03-e2-2007-46-0639-04-e2-2007-46-0639-05-e2-2007-46-0639-06-e2-2007-46-0639-07-e2-2007-46-639-08",
+   "ml:peugeot:ds3-crossback-manufactured-between-26-04-2019-and-02-10-2019",
+   "ml:peugeot:peugeot-2008-ii-manufactured-between-08-11-2019-and-02-12-2019",
+   "ml:peugeot:peugeot-208-ii-manufactured-between-26-04-2019-and-16-10-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "02cdeb7a25cc8453"
+  "enriquecido": true,
+  "hashContenido": "a5585dd16df504e7"
  },
  "slug": "coche-de-pasajeros-ds-peugeot-safety-gate-10001177"
 }

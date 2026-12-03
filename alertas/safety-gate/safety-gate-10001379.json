@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2026-03-26"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mazda"
    ],
    "modelos": [
-    "Type-approval numbers: e13*95/54*0002*01",
-    "K270*00-*02",
-    "Types: TA",
-    "UN"
+    "Type-approval numbers: e13*95/54*0002*01, K270*00-*02",
+    "Types: TA, UN"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 June 1996 and 15 November 1999."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 20 June 1996 and 15 November 1999."
+   "fechasTexto": "The affected vehicles were manufactured between 20 June 1996 and 15 November 1999.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "LU",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +87,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00853/20",
-   "mm:mazda:type-approval-numbers-e13-95-54-0002-01",
-   "mm:mazda:k270-00-02",
-   "mm:mazda:types-ta"
+   "mm:mazda:type-approval-numbers-e13-95-54-0002-01-k270-00-02",
+   "mm:mazda:types-ta-un",
+   "ml:mazda:the-affected-vehicles-were-manufactured-between-20-june-1996-and-15-november-1999"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4d83228804030bb7"
+  "enriquecido": true,
+  "hashContenido": "cd0d57af08c94b3e"
  },
  "slug": "coche-de-pasajeros-mazda-safety-gate-10001379"
 }

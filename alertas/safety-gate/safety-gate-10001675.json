@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-24"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -29,12 +29,16 @@
    ],
    "lotes": [
     {
-     "numero": "Product Date: 2020-4-16Product batch: Q2004004"
+     "numero": "Product Date: 2020-4-16"
+    },
+    {
+     "numero": "Product batch: Q2004004"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de media cara de filtración respiratoria protectora KN95.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón blanco con 20 piezas."
   }
  ],
  "riesgo": {
@@ -64,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,11 +96,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "04d107d1a57b6757"
+  "enriquecido": true,
+  "hashContenido": "42f9e50b1b9ff951"
  },
  "slug": "mascara-de-filtro-de-particulas-face-mask-earloop-protective-safety-gate-10001675"
 }

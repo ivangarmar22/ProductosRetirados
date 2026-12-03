@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-01-14"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "V-TAC"
    ],
    "modelos": [
-    "VT-1807 SQ",
-    "SKU 4869"
+    "VT-1807 SQ / SKU 4869"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Kit de instalación para una luz de panel led de techo con módulo led, Kattov empotrado, consumiendo 18 W, emitiendo 1500 lúmenes a 3000K.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón impreso."
   }
  ],
  "riesgo": {
@@ -63,7 +63,9 @@
   "ccaa": [],
   "paisNotificante": "Finlandia",
   "paisOrigen": "Bulgaria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,16 +92,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01018/20",
-   "mm:v-tac:vt-1807-sq",
-   "mm:v-tac:sku-4869"
+   "mm:v-tac:vt-1807-sq-sku-4869"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "eaf453d1b675b767"
+  "enriquecido": true,
+  "hashContenido": "93d563771020bb53"
  },
  "slug": "luz-de-techo-led-v-tac-safety-gate-10001455"
 }

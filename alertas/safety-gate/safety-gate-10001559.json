@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-22"
  },
  "categoria": {
   "literal": "Equipos de comunicación e información",
@@ -27,14 +27,13 @@
     "Apple"
    ],
    "modelos": [
-    "Retina",
-    "15-inch",
-    "mid-2015 model"
+    "Retina, 15-inch, mid-2015 model"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Portátil con pantalla de 15,4 pulgadas (diagonal), procesadores de 2,2 a 2,5 GHz, almacenamiento en estado sólido de 256 GB-1 TB, dos puertos Thunderbolt 2, dos puertos USB 3 y un puerto HDMI. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +64,10 @@
   "ccaa": [],
   "paisNotificante": "Irlanda",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -93,17 +95,15 @@
  "dedup": {
   "claves": [
    "ref:A11/00068/20",
-   "mm:apple:retina",
-   "mm:apple:15-inch",
-   "mm:apple:mid-2015-model"
+   "mm:apple:retina-15-inch-mid-2015-model"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "88d6f579eccf8520"
+  "enriquecido": true,
+  "hashContenido": "9cfb9b57f43add51"
  },
  "slug": "computadora-portatil-apple-safety-gate-10001559"
 }

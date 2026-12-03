@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-10"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -24,7 +24,8 @@
   {
    "nombre": "Fade Milk",
    "marcas": [
-    "Bronz Tone, Gandour"
+    "Bronz Tone",
+    "Gandour"
    ],
    "modelos": [
     "Beurre de Cacao & Extraits de Miel",
@@ -37,7 +38,8 @@
    ],
    "ean": [],
    "descripcion": "300 ml de leche corporal clara de color amarillo claro para la piel.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico marrón con una boquilla de bomba de dispensador dorado y negro y se empaqueta en una caja de cartón marrón."
   }
  ],
  "riesgo": {
@@ -67,7 +69,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Costa de Marfil",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -94,17 +98,20 @@
  "dedup": {
   "claves": [
    "ref:A12/00994/20",
-   "mm:bronz-tone-gandour:beurre-de-cacao-extraits-de-miel",
-   "mm:bronz-tone-gandour:maxi-tone",
-   "ml:bronz-tone-gandour:fab-07-18-exp-07-21-1004087-l"
+   "mm:bronz-tone:beurre-de-cacao-extraits-de-miel",
+   "mm:bronz-tone:maxi-tone",
+   "ml:bronz-tone:fab-07-18-exp-07-21-1004087-l",
+   "mm:gandour:beurre-de-cacao-extraits-de-miel",
+   "mm:gandour:maxi-tone",
+   "ml:gandour:fab-07-18-exp-07-21-1004087-l"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6a1221b32887a404"
+  "enriquecido": true,
+  "hashContenido": "6ecc58862a28141f"
  },
  "slug": "producto-aclarador-de-la-piel-bronz-tone-gandour-safety-gate-10001519"
 }

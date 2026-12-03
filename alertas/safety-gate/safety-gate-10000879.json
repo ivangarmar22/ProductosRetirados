@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e2*2007/46*0405*27"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 16 and 23 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Gama de VIN: VF3LBYHYPLS046623 a VF3LBYHZPLS055091.",
-   "fechasTexto": "The affected vehicles were manufactured between 16 and 23 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 16 and 23 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01052/20",
-   "mm:peugeot:e2-2007-46-0405-27"
+   "mm:peugeot:e2-2007-46-0405-27",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-16-and-23-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "55d652362216d3d4"
+  "enriquecido": true,
+  "hashContenido": "58167d1d59966618"
  },
  "slug": "coche-de-pasajeros-peugeot-safety-gate-10000879"
 }

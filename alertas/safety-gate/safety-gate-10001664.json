@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Scania"
    ],
    "modelos": [
-    "Models: i6CD3-SCN-M330",
-    "M323",
-    "Scania Higer A-series",
-    "Type-approval numbers: e9*2007/46*0437*79",
-    "e4*2007/46*0055*42",
-    "e5*2007/46*1200*02"
+    "Models: i6CD3-SCN-M330, M323, Scania Higer A-series",
+    "Type-approval numbers: e9*2007/46*0437*79, e4*2007/46*0055*42, e5*2007/46*1200*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2018 to 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "2018 to 2020"
+   "fechasTexto": "2018 to 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +70,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,20 +89,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01065/20",
-   "mm:scania:models-i6cd3-scn-m330",
-   "mm:scania:m323",
-   "mm:scania:scania-higer-a-series",
-   "mm:scania:type-approval-numbers-e9-2007-46-0437-79",
-   "mm:scania:e4-2007-46-0055-42",
-   "mm:scania:e5-2007-46-1200-02"
+   "mm:scania:models-i6cd3-scn-m330-m323-scania-higer-a-series",
+   "mm:scania:type-approval-numbers-e9-2007-46-0437-79-e4-2007-46-0055-42-e5-2007-46-1200-02",
+   "ml:scania:2018-to-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c643172d4871db8d"
+  "enriquecido": true,
+  "hashContenido": "e780bbc3ba4d65ab"
  },
  "slug": "autobus-scania-safety-gate-10001664"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e8*2007/46*0355*00 to 02",
     "Type: NX"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 21 November 2019 and 11 May 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 21 November 2019 and 11 May 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 21 November 2019 and 11 May 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Chequia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +92,16 @@
   "claves": [
    "ref:A12/01114/20",
    "mm:skoda:type-approval-number-e8-2007-46-0355-00-to-02",
-   "mm:skoda:type-nx"
+   "mm:skoda:type-nx",
+   "ml:skoda:the-affected-vehicles-were-manufactured-between-21-november-2019-and-11-may-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "59eaf4db4ce9ae10"
+  "enriquecido": true,
+  "hashContenido": "7003a211ee4fc85a"
  },
  "slug": "coche-de-pasajeros-skoda-safety-gate-10001723"
 }

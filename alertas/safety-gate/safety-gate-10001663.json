@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Kawasaki"
    ],
    "modelos": [
-    "e4*168/2013*00091",
-    "Type: ZXT02E"
+    "e4*168/2013*00091, Type: ZXT02E"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Produced between 2019 and 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Moto",
-   "fechasTexto": "Produced between 2019 and 2020"
+   "fechasTexto": "Produced between 2019 and 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +69,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "GR",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,16 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01038/20",
-   "mm:kawasaki:e4-168-2013-00091",
-   "mm:kawasaki:type-zxt02e"
+   "mm:kawasaki:e4-168-2013-00091-type-zxt02e",
+   "ml:kawasaki:produced-between-2019-and-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3b61d19f3fde1517"
+  "enriquecido": true,
+  "hashContenido": "6312cf38325cc019"
  },
  "slug": "moto-kawasaki-safety-gate-10001663"
 }

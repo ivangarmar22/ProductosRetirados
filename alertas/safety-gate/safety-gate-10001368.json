@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-14"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -24,7 +24,8 @@
   {
    "nombre": "FFP2 Mask",
    "marcas": [
-    "Adiutor, KYJKKJ"
+    "Adiutor",
+    "KYJKKJ"
    ],
    "modelos": [
     "KY2020"
@@ -36,7 +37,8 @@
    ],
    "ean": [],
    "descripcion": "Máscara media de filtración respiratoria protectora de categoría KN95.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve individualmente en una bolsa de plástico y se vende en una caja de cartón que contiene 10 unidades."
   }
  ],
  "riesgo": {
@@ -66,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Malta",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,16 +89,18 @@
  "dedup": {
   "claves": [
    "ref:INFO/00066/20",
-   "mm:adiutor-kyjkkj:ky2020",
-   "ml:adiutor-kyjkkj:manufacture-date-march-2020"
+   "mm:adiutor:ky2020",
+   "ml:adiutor:manufacture-date-march-2020",
+   "mm:kyjkkj:ky2020",
+   "ml:kyjkkj:manufacture-date-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0016bc29d501651c"
+  "enriquecido": true,
+  "hashContenido": "765f3523d6bd36f3"
  },
  "slug": "mascara-de-filtro-de-particulas-adiutor-kyjkkj-safety-gate-10001368"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e4*2007/46*1410*01",
     "Type: MX"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 28 April 2019 and 3 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 28 April 2019 and 3 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 28 April 2019 and 3 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "HR",
+   "HU",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +89,16 @@
   "claves": [
    "ref:A12/00977/20",
    "mm:jeep:type-approval-number-e4-2007-46-1410-01",
-   "mm:jeep:type-mx"
+   "mm:jeep:type-mx",
+   "ml:jeep:the-affected-vehicles-were-manufactured-between-28-april-2019-and-3-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e930fe8bebcfafff"
+  "enriquecido": true,
+  "hashContenido": "7e07040bfb80b424"
  },
  "slug": "coche-de-pasajeros-jeep-safety-gate-10001533"
 }

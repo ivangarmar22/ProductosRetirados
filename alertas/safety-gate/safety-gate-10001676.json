@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2024-04-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Honda"
    ],
    "modelos": [
-    "Civic (e11*2007/46*3633*)",
-    "CR-V (e6*2007/46*0265*01",
-    "e6*2007/46*0265*02)",
-    "HR-V (e6*2007/46*0158*)"
+    "Civic (e11*2007/46*3633*), CR-V (e6*2007/46*0265*01, e6*2007/46*0265*02), HR-V (e6*2007/46*0158*)."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2018 and 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Códigos de modelo: Civic (FC1, FK6, FK7, FK8), CR-V (RT5, RT6, RW1, RW2), HR-V (RU1). Países de producción: México, Japón, Turquía y Kindom Unido.",
-   "fechasTexto": "The affected vehicles were manufactured between 2018 and 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 2018 and 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "México",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01048/20",
-   "mm:honda:civic-e11-2007-46-3633",
-   "mm:honda:cr-v-e6-2007-46-0265-01",
-   "mm:honda:e6-2007-46-0265-02",
-   "mm:honda:hr-v-e6-2007-46-0158"
+   "mm:honda:civic-e11-2007-46-3633-cr-v-e6-2007-46-0265-01-e6-2007-46-0265-02-hr-v-e6-2007-46-0158",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-2018-and-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "953f93c5f92bbd85"
+  "enriquecido": true,
+  "hashContenido": "77b1c50001a160ec"
  },
  "slug": "coche-de-pasajeros-honda-safety-gate-10001676"
 }

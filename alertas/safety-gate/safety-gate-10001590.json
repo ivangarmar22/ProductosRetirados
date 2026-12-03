@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-05-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,20 @@
     "Kia"
    ],
    "modelos": [
-    "e9*98/14*0045* (Sorento)",
-    "e4*2001/116*0112 (Carnival)"
+    "e9*98/14*0045* (Sorento), e4*2001/116*0112 (Carnival)"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Carnival: between 10 June 2005 and 14 December 2009"
+    },
+    {
+     "numero": "Sorento: between 14 December 2005 and 17 December 2008"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "Carnival: between 10 June 2005 and 14 December 2009Sorento: between 14 December 2005 and 17 December 2008"
+   "fechasTexto": "Carnival: between 10 June 2005 and 14 December 2009Sorento: between 14 December 2005 and 17 December 2008",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +70,23 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,16 +101,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00995/20",
-   "mm:kia:e9-98-14-0045-sorento",
-   "mm:kia:e4-2001-116-0112-carnival"
+   "mm:kia:e9-98-14-0045-sorento-e4-2001-116-0112-carnival",
+   "ml:kia:carnival-between-10-june-2005-and-14-december-2009",
+   "ml:kia:sorento-between-14-december-2005-and-17-december-2008"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "98a3e5cfc4671da6"
+  "enriquecido": true,
+  "hashContenido": "dbebb84af55808b1"
  },
  "slug": "coche-de-pasajeros-kia-safety-gate-10001590"
 }

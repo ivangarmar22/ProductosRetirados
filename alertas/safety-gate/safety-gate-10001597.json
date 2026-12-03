@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Toyota"
    ],
    "modelos": [
-    "Type: XA5",
-    "Type-approval number: e6*2007/46*0289*02"
+    "Type: XA5, Type-approval number: e6*2007/46*0289*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 25 September and 26 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 25 September and 26 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 25 September and 26 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HR",
+   "IE",
+   "PL",
+   "RO",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00996/20",
-   "mm:toyota:type-xa5",
-   "mm:toyota:type-approval-number-e6-2007-46-0289-02"
+   "mm:toyota:type-xa5-type-approval-number-e6-2007-46-0289-02",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-25-september-and-26-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6e1f3856ca4f138d"
+  "enriquecido": true,
+  "hashContenido": "4cb5caf7a32717a6"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10001597"
 }

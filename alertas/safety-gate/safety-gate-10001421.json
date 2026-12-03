@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "CITROEN"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0532*03 to *10",
-    "e2*2007/46*0533*03 to *07",
-    "Type: V"
+    "Type-approval numbers: e2*2007/46*0532*03 to *10, e2*2007/46*0533*03 to *07; Type: V"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 21 December 2017 and 27 July 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero.",
-   "fechasTexto": "The affected vehicles were manufactured between 21 December 2017 and 27 July 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 21 December 2017 and 27 July 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +69,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "PL",
+   "PT",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,17 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01040/20",
-   "mm:citroen:type-approval-numbers-e2-2007-46-0532-03-to-10",
-   "mm:citroen:e2-2007-46-0533-03-to-07",
-   "mm:citroen:type-v"
+   "mm:citroen:type-approval-numbers-e2-2007-46-0532-03-to-10-e2-2007-46-0533-03-to-07-type-v",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-21-december-2017-and-27-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "49f8eda5cb086780"
+  "enriquecido": true,
+  "hashContenido": "0b529cc7f30ab7e2"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-citroen-safety-gate-10001421"
 }

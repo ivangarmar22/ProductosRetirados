@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-17"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,13 +27,13 @@
     "Happy Tree"
    ],
    "modelos": [
-    "HR-9388",
-    "size 3"
+    "HR-9388, size 3"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "El conjunto consta de una sudadera mauve con capucha y pantalón, pensado para niños de hasta tres años, con cordones y palancas de punta libre. La sudadera contiene inscripciones con palabras en inglés (amor, ser música, etc.).",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -84,16 +84,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01034/20",
-   "mm:happy-tree:hr-9388",
-   "mm:happy-tree:size-3"
+   "mm:happy-tree:hr-9388-size-3"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4706d88cfc96969c"
+  "enriquecido": true,
+  "hashContenido": "71373cadd7ec9a8f"
  },
  "slug": "conjunto-de-ropa-para-ninos-happy-tree-safety-gate-10001555"
 }

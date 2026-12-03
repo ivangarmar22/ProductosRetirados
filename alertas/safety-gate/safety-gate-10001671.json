@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-09"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,19 @@
    ],
    "lotes": [
     {
-     "numero": "Production Batch Nº: MK2020041Production date: 2020.04.14Valid until: 2023.04.14"
+     "numero": "Production Batch Nº: MK2020041"
+    },
+    {
+     "numero": "Production date: 2020.04.14"
+    },
+    {
+     "numero": "Valid until: 2023.04.14"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de media cara de filtración respiratoria protectora KN95.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón blanco con 10 piezas."
   }
  ],
  "riesgo": {
@@ -98,15 +105,17 @@
   "claves": [
    "ref:A12/01030/20",
    "mm:xo-simple-is-beauty:xo-01",
-   "ml:xo-simple-is-beauty:production-batch-n-mk2020041production-date-2020-04-14valid-until-2023-04-14"
+   "ml:xo-simple-is-beauty:production-batch-n-mk2020041",
+   "ml:xo-simple-is-beauty:production-date-2020-04-14",
+   "ml:xo-simple-is-beauty:valid-until-2023-04-14"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "54c74a158aa4ed44"
+  "enriquecido": true,
+  "hashContenido": "92ec53e8e7290e91"
  },
  "slug": "mascara-de-filtro-de-particulas-xo-simple-is-beauty-safety-gate-10001671"
 }

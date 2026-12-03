@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1830*00",
-    "e1*2001/116*0501*36 to *37",
-    "e1*2001/116*0335*38 to *39",
-    "e1*2007/46*1878*00",
-    "Types: 463A",
-    "212",
-    "221",
-    "R1EAMG"
+    "Type-approval numbers: e1*2007/46*1830*00, e1*2001/116*0501*36 to *37, e1*2001/116*0335*38 to *39, e1*2007/46*1878*00",
+    "Types: 463A, 212, 221, R1EAMG"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 7 May 2018 and 23 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 7 May 2018 and 23 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 7 May 2018 and 23 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01046/20",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1830-00",
-   "mm:mercedes-benz:e1-2001-116-0501-36-to-37",
-   "mm:mercedes-benz:e1-2001-116-0335-38-to-39",
-   "mm:mercedes-benz:e1-2007-46-1878-00",
-   "mm:mercedes-benz:types-463a",
-   "mm:mercedes-benz:212",
-   "mm:mercedes-benz:221",
-   "mm:mercedes-benz:r1eamg"
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1830-00-e1-2001-116-0501-36-to-37-e1-2001-116-0335-38-to-39-e1-2007-46-1878-00",
+   "mm:mercedes-benz:types-463a-212-221-r1eamg",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-7-may-2018-and-23-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a8f1baaa1bf80c30"
+  "enriquecido": true,
+  "hashContenido": "52f78d2625398a00"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001685"
 }

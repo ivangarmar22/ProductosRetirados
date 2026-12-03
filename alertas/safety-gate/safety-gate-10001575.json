@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Hyundai"
    ],
    "modelos": [
-    "e11*2001/116*0270",
-    "Type CM"
+    "e11*2001/116*0270, Type CM"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2006 and 2008."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros.",
-   "fechasTexto": "The affected vehicles were manufactured between 2006 and 2008."
+   "fechasTexto": "The affected vehicles were manufactured between 2006 and 2008.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,24 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "IS",
+   "LU",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +94,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00976/20",
-   "mm:hyundai:e11-2001-116-0270",
-   "mm:hyundai:type-cm"
+   "mm:hyundai:e11-2001-116-0270-type-cm",
+   "ml:hyundai:the-affected-vehicles-were-manufactured-between-2006-and-2008"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bac58836d2007df4"
+  "enriquecido": true,
+  "hashContenido": "35a67d9f6352ddde"
  },
  "slug": "coche-de-pasajeros-hyundai-safety-gate-10001575"
 }

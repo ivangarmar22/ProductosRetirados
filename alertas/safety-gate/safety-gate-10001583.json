@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*2014*",
-    "Type: CD"
+    "Type-approval number: e1*2007/46*2014*, Type: CD"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 18 November and 11 May 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Golf 8 vehículos.",
-   "fechasTexto": "The affected vehicles were manufactured between 18 November and 11 May 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 18 November and 11 May 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01007/20",
-   "mm:vw:type-approval-number-e1-2007-46-2014",
-   "mm:vw:type-cd"
+   "mm:vw:type-approval-number-e1-2007-46-2014-type-cd",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-18-november-and-11-may-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2cc085698add8bb0"
+  "enriquecido": true,
+  "hashContenido": "85531ff46c7b0aa1"
  },
  "slug": "coche-de-pasajeros-vw-safety-gate-10001583"
 }

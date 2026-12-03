@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,23 @@
     "Toyota"
    ],
    "modelos": [
-    "e11*2007/46*0018*",
-    "e11*2001/116*0264*"
+    "e11*2007/46*0018*, e11*2001/116*0264*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "February 5, 2014 through November 6, 2015 (Prius)"
+    },
+    {
+     "numero": "May 3, 2014 through December 2, 2018 (Auris HV)"
+    },
+    {
+     "numero": "September 12, 2014 through March 24, 2016 (Prius+)"
+    }
+   ],
    "ean": [],
    "descripcion": "Código de modelo: Auris HV (ZWE186), Prius (ZVW30), Prius+ (ZVW41).",
-   "fechasTexto": "February 5, 2014 through November 6, 2015 (Prius)May 3, 2014 through December 2, 2018 (Auris HV)September 12, 2014 through March 24, 2016 (Prius+)"
+   "fechasTexto": "February 5, 2014 through November 6, 2015 (Prius)May 3, 2014 through December 2, 2018 (Auris HV)September 12, 2014 through March 24, 2016 (Prius+)",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +73,21 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HU",
+   "IE",
+   "IS",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +97,18 @@
  "dedup": {
   "claves": [
    "ref:A12/01049/20",
-   "mm:toyota:e11-2007-46-0018",
-   "mm:toyota:e11-2001-116-0264"
+   "mm:toyota:e11-2007-46-0018-e11-2001-116-0264",
+   "ml:toyota:february-5-2014-through-november-6-2015-prius",
+   "ml:toyota:may-3-2014-through-december-2-2018-auris-hv",
+   "ml:toyota:september-12-2014-through-march-24-2016-prius"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f5c526e99a2c129c"
+  "enriquecido": true,
+  "hashContenido": "ca52d84cd7ef349d"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10001662"
 }

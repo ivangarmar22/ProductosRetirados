@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-14"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -32,12 +32,16 @@
    ],
    "lotes": [
     {
-     "numero": "Expiry date: 03/2022MAN 2620785"
+     "numero": "Expiry date: 03/2022"
+    },
+    {
+     "numero": "MAN 2620785"
     }
    ],
    "ean": [],
    "descripcion": "Máscara media de filtración respiratoria protectora de categoría FFP2 según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve individualmente en una bolsa de plástico transparente."
   }
  ],
  "riesgo": {
@@ -67,7 +71,9 @@
   "ccaa": [],
   "paisNotificante": "Croacia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -92,15 +98,16 @@
    "ref:INFO/00060/20",
    "mm:dromex:category-ffp2",
    "mm:dromex:model-number-2020",
-   "ml:dromex:expiry-date-03-2022man-2620785"
+   "ml:dromex:expiry-date-03-2022",
+   "ml:dromex:man-2620785"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f7d5f5e354f71b92"
+  "enriquecido": true,
+  "hashContenido": "4ea33a109b7b3a3d"
  },
  "slug": "mascara-de-filtro-de-particulas-dromex-safety-gate-10001275"
 }

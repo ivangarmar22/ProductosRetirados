@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-21"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e13*2007/46*2188*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 November 2019 and 8 June 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con un calentador de combustible (FOH).",
-   "fechasTexto": "The affected vehicles were manufactured between 1 November 2019 and 8 June 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1 November 2019 and 8 June 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01149/20",
-   "mm:ford:e13-2007-46-2188-02"
+   "mm:ford:e13-2007-46-2188-02",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-1-november-2019-and-8-june-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dc60e1dd7c7de408"
+  "enriquecido": true,
+  "hashContenido": "07a3e78f127a38f6"
  },
  "slug": "turismos-ford-safety-gate-10001721"
 }

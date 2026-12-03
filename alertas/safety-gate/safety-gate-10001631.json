@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-04"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -28,17 +28,20 @@
    ],
    "modelos": [
     "AR M01L",
-    "KN95",
-    "FFP2"
+    "KN95 / FFP2"
    ],
    "lotes": [
     {
-     "numero": "Production Batch Nº: C0414001Production date : 2020-04-14"
+     "numero": "Production Batch Nº: C0414001"
+    },
+    {
+     "numero": "Production date : 2020-04-14"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de media cara de filtración respiratoria protectora KN95, categoría FFP2 según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve individualmente en una bolsa de plástico transparente y se vende en una caja de cartón blanco y azul que contiene 10 piezas."
   }
  ],
  "riesgo": {
@@ -92,17 +95,17 @@
   "claves": [
    "ref:A12/01006/20",
    "mm:airevo:ar-m01l",
-   "mm:airevo:kn95",
-   "mm:airevo:ffp2",
-   "ml:airevo:production-batch-n-c0414001production-date-2020-04-14"
+   "mm:airevo:kn95-ffp2",
+   "ml:airevo:production-batch-n-c0414001",
+   "ml:airevo:production-date-2020-04-14"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e9cbab4abfc043b5"
+  "enriquecido": true,
+  "hashContenido": "7c559757fd169775"
  },
  "slug": "mascara-de-filtro-de-particulas-airevo-safety-gate-10001631"
 }

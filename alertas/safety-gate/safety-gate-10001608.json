@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "e9*2001/116*0057*00 – e9*2001/116*0057*31- e9*2001/116*0065*00 – e9*2001/116*0065*28 - e9*2001/116*0065*00 – e9*2001/116*0065*28 - e9*2001/116*0068*00 – e9*2001/116*0068*26",
     "e9*2007/46*0023*00 – e9*2007/46*0023*27 - e9*2007/46*0023*00 – e9*2007/46*0023*27 - e9*2007/46*0023*21 – e9*2007/46*0023*27 - e9*2007/46*0023*21 – e9*2007/46*0023*27"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Between 2007 and 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros.",
-   "fechasTexto": "Between 2007 and 2020"
+   "fechasTexto": "Between 2007 and 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,21 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +93,16 @@
   "claves": [
    "ref:A12/00990/20",
    "mm:volvo:e9-2001-116-0057-00-e9-2001-116-0057-31-e9-2001-116-0065-00-e9-2001-116-0065-28-e9-2001-116-0065-00-e9-2001-116-0065-28-e9-2001-116-0068-00-e9-2001-116-0068-26",
-   "mm:volvo:e9-2007-46-0023-00-e9-2007-46-0023-27-e9-2007-46-0023-00-e9-2007-46-0023-27-e9-2007-46-0023-21-e9-2007-46-0023-27-e9-2007-46-0023-21-e9-2007-46-0023-27"
+   "mm:volvo:e9-2007-46-0023-00-e9-2007-46-0023-27-e9-2007-46-0023-00-e9-2007-46-0023-27-e9-2007-46-0023-21-e9-2007-46-0023-27-e9-2007-46-0023-21-e9-2007-46-0023-27",
+   "ml:volvo:between-2007-and-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9c3e3805032c551a"
+  "enriquecido": true,
+  "hashContenido": "0428d1c8d9400b39"
  },
  "slug": "coche-de-pasajeros-volvo-safety-gate-10001608"
 }

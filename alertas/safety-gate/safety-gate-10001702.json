@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-24"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -32,12 +32,19 @@
    ],
    "lotes": [
     {
-     "numero": "Expiration Date: 2023-04-15Product Batch: 152020Production Date: 2020/4/16"
+     "numero": "Expiration Date: 2023-04-15"
+    },
+    {
+     "numero": "Product Batch: 152020"
+    },
+    {
+     "numero": "Production Date: 2020/4/16"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de media cara de filtración respiratoria protectora KN95.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto está envuelto en un blíster de plástico transparente que contiene 5 piezas."
   }
  ],
  "riesgo": {
@@ -88,15 +95,17 @@
    "ref:A12/01060/20",
    "mm:allta:9591",
    "mm:allta:kn95",
-   "ml:allta:expiration-date-2023-04-15product-batch-152020production-date-2020-4-16"
+   "ml:allta:expiration-date-2023-04-15",
+   "ml:allta:product-batch-152020",
+   "ml:allta:production-date-2020-4-16"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "31bcaa5664914bc4"
+  "enriquecido": true,
+  "hashContenido": "737ac8db37a2cb22"
  },
  "slug": "mascara-de-filtro-de-particulas-allta-safety-gate-10001702"
 }

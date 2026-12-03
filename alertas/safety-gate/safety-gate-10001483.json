@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-01"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -27,11 +27,8 @@
     "Bunkerbase & Co."
    ],
    "modelos": [
-    "Nicotine contents: 250",
-    "200 and 100 mg/ml",
-    "Volume Size: 1000",
-    "500",
-    "150 and 100 ml"
+    "Nicotine contents: 250, 200 and 100 mg/ml",
+    "Volume Size: 1000, 500, 150 and 100 ml"
    ],
    "lotes": [
     {
@@ -40,7 +37,8 @@
    ],
    "ean": [],
    "descripcion": "Líquido no aromatizado que contiene nicotina para los cigarrillos electrónicos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se empaqueta en una botella de plástico marrón con una tapa de plástico negra resistente a los niños y también se vendió en línea."
   }
  ],
  "riesgo": {
@@ -89,20 +87,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00971/20",
-   "mm:bunkerbase:nicotine-contents-250",
-   "mm:bunkerbase:200-and-100-mg-ml",
-   "mm:bunkerbase:volume-size-1000",
-   "mm:bunkerbase:500",
-   "mm:bunkerbase:150-and-100-ml",
+   "mm:bunkerbase:nicotine-contents-250-200-and-100-mg-ml",
+   "mm:bunkerbase:volume-size-1000-500-150-and-100-ml",
    "ml:bunkerbase:expiry-02-2023"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c522be0a04b17b15"
+  "enriquecido": true,
+  "hashContenido": "31a13f82a426f27f"
  },
  "slug": "liquido-para-cigarrillos-electronicos-bunkerbase-co-safety-gate-10001483"
 }

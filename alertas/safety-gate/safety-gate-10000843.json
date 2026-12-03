@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-30"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -36,7 +36,8 @@
     "5397178758846"
    ],
    "descripcion": "Zapato de mujer negro con tacón.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -70,7 +71,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE",
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,11 +99,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9e2cb17c9f30d507"
+  "enriquecido": true,
+  "hashContenido": "02aafb68aa45a5dc"
  },
  "slug": "zapatos-de-mujer-primark-safety-gate-10000843"
 }

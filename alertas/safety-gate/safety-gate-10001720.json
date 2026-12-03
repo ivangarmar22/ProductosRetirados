@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Renault"
    ],
    "modelos": [
-    "e2*2007/46*0475*17",
-    "e2*2007/46*0475*18",
-    "e2*2007/46*0475*19 e2*2007/46*0546*15",
-    "e2*2007/46*0546*16"
+    "e2*2007/46*0475*17, e2*2007/46*0475*18, e2*2007/46*0475*19 e2*2007/46*0546*15, e2*2007/46*0546*16"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Between 26/06/2019 and 01/07/2019 (first failure) // between 23/10/2019 and 29/10/2019 (second failure)."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos XFB y XFE K9K gen8 (índices 872 y 873) producidos en Palencia entre el 26/06/2019 y el 01/07/2019 para el primer fallo y luego entre el 23/10/2019 y el 29/10/2019 para el segundo.",
-   "fechasTexto": "Between 26/06/2019 and 01/07/2019 (first failure) // between 23/10/2019 and 29/10/2019 (second failure)."
+   "fechasTexto": "Between 26/06/2019 and 01/07/2019 (first failure) // between 23/10/2019 and 29/10/2019 (second failure).",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "HR",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01096/20",
-   "mm:renault:e2-2007-46-0475-17",
-   "mm:renault:e2-2007-46-0475-18",
-   "mm:renault:e2-2007-46-0475-19-e2-2007-46-0546-15",
-   "mm:renault:e2-2007-46-0546-16"
+   "mm:renault:e2-2007-46-0475-17-e2-2007-46-0475-18-e2-2007-46-0475-19-e2-2007-46-0546-15-e2-2007-46-0546-16",
+   "ml:renault:between-26-06-2019-and-01-07-2019-first-failure-between-23-10-2019-and-29-10-2019-second-failure"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "51dbb17e84ac1085"
+  "enriquecido": true,
+  "hashContenido": "57eeaf4d18dc0461"
  },
  "slug": "coche-de-pasajeros-renault-safety-gate-10001720"
 }

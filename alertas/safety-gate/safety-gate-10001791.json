@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-26"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1947",
-    "e1*2007/46*1949",
-    "e1*2007/46*1988",
-    "Types: G3L",
-    "G4Z",
-    "F34XM"
+    "Type-approval numbers: e1*2007/46*1947, e1*2007/46*1949, e1*2007/46*1988",
+    "Types: G3L, G4Z, F34XM"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 27 August 2018 and 1 August 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 27 August 2018 and 1 August 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 27 August 2018 and 1 August 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,24 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +95,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01162/20",
-   "mm:bmw:type-approval-numbers-e1-2007-46-1947",
-   "mm:bmw:e1-2007-46-1949",
-   "mm:bmw:e1-2007-46-1988",
-   "mm:bmw:types-g3l",
-   "mm:bmw:g4z",
-   "mm:bmw:f34xm"
+   "mm:bmw:type-approval-numbers-e1-2007-46-1947-e1-2007-46-1949-e1-2007-46-1988",
+   "mm:bmw:types-g3l-g4z-f34xm",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-27-august-2018-and-1-august-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5babbeca033c0763"
+  "enriquecido": true,
+  "hashContenido": "3ac001d24941b924"
  },
  "slug": "turismos-bmw-safety-gate-10001791"
 }

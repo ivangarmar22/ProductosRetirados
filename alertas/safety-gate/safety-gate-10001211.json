@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -37,10 +37,15 @@
     "TUONO V4 1100 - OA ZD4 92 - e1*168/2013*00125*00",
     "TUONO V4 1100 - OA ZD4 92 EST 02 - e1*168/2013*00125*01"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From July 2016 to February 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Moto",
-   "fechasTexto": "From July 2016 to February 2020"
+   "fechasTexto": "From July 2016 to February 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -70,7 +75,19 @@
   "ccaa": [],
   "paisNotificante": "Italia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "LU",
+   "NL",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -93,15 +110,16 @@
    "mm:aprilia:tuono-v4-1100-oa-zd4-70-est-01-w-e1-168-2013-00189-00",
    "mm:aprilia:tuono-v4-1100-oa-zd4-70-w-e1-168-2013-00189-00",
    "mm:aprilia:tuono-v4-1100-oa-zd4-92-e1-168-2013-00125-00",
-   "mm:aprilia:tuono-v4-1100-oa-zd4-92-est-02-e1-168-2013-00125-01"
+   "mm:aprilia:tuono-v4-1100-oa-zd4-92-est-02-e1-168-2013-00125-01",
+   "ml:aprilia:from-july-2016-to-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9c7bb046417f02d7"
+  "enriquecido": true,
+  "hashContenido": "f0e024fe71111828"
  },
  "slug": "vehiculo-de-motor-aprilia-safety-gate-10001211"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-29"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "Batch Nº 080Ma. Date: 07/2018 Best B.: 06/2021"
+     "numero": "Batch Nº 080"
+    },
+    {
+     "numero": "Ma. Date: 07/2018 Best B.: 06/2021"
     }
    ],
    "ean": [],
    "descripcion": "60 g de tinte de pelo en polvo envasado en una bolsita de plástico y guantes.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón impresa en color."
   }
  ],
  "riesgo": {
@@ -79,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00093/20",
-   "ml:royal:batch-n-080ma-date-07-2018-best-b-06-2021"
+   "ml:royal:batch-n-080",
+   "ml:royal:ma-date-07-2018-best-b-06-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bdb3518921f505fa"
+  "enriquecido": true,
+  "hashContenido": "a49db4cf57b1d436"
  },
  "slug": "tinte-para-el-cabello-royal-safety-gate-10000320"
 }

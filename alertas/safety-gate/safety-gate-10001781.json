@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,17 @@
     "Subaru"
    ],
    "modelos": [
-    "E13*2007/46*1305*04",
-    "E13*2007/46*1305*01",
-    "E13*2007/46*1305*05",
-    "E13*2007/46*1305*06",
-    "E13*2007/46*1305*07"
+    "E13*2007/46*1305*04, E13*2007/46*1305*01, E13*2007/46*1305*05, E13*2007/46*1305*06, E13*2007/46*1305*07"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2015 and 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos",
-   "fechasTexto": "The affected vehicles were manufactured between 2015 and 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 2015 and 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FR",
+   "GR",
+   "IE",
+   "IS",
+   "LU",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,19 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01148/20",
-   "mm:subaru:e13-2007-46-1305-04",
-   "mm:subaru:e13-2007-46-1305-01",
-   "mm:subaru:e13-2007-46-1305-05",
-   "mm:subaru:e13-2007-46-1305-06",
-   "mm:subaru:e13-2007-46-1305-07"
+   "mm:subaru:e13-2007-46-1305-04-e13-2007-46-1305-01-e13-2007-46-1305-05-e13-2007-46-1305-06-e13-2007-46-1305-07",
+   "ml:subaru:the-affected-vehicles-were-manufactured-between-2015-and-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "346055ce365c222e"
+  "enriquecido": true,
+  "hashContenido": "a41ef26d1e909853"
  },
  "slug": "turismos-subaru-safety-gate-10001781"
 }

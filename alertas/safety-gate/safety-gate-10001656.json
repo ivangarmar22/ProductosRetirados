@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-08"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "Production Date: 2020.04.20Production batch number: 2020.07"
+     "numero": "Production Date: 2020.04.20"
+    },
+    {
+     "numero": "Production batch number: 2020.07"
     }
    ],
    "ean": [],
    "descripcion": "Máscara media de filtración respiratoria protectora según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón blanco y azul que contiene 50 piezas."
   }
  ],
  "riesgo": {
@@ -94,15 +98,16 @@
   "claves": [
    "ref:A12/01026/20",
    "mm:isu:isu-001",
-   "ml:isu:production-date-2020-04-20production-batch-number-2020-07"
+   "ml:isu:production-date-2020-04-20",
+   "ml:isu:production-batch-number-2020-07"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0412d4790f539ec6"
+  "enriquecido": true,
+  "hashContenido": "5bc48ea2b2088a7e"
  },
  "slug": "mascara-de-filtro-de-particulas-isu-safety-gate-10001656"
 }

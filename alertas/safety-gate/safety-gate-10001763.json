@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval number: e1*2001/116*0470*25",
-    "e1*2007/46*1829*08",
-    "Type: 245 G",
-    "F2A"
+    "Type-approval number: e1*2001/116*0470*25, e1*2007/46*1829*08, Type: 245 G, F2A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 and 17 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos BR 156,177.",
-   "fechasTexto": "The affected vehicles were manufactured between 9 and 17 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 9 and 17 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "GR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01145/20",
-   "mm:mercedes-benz:type-approval-number-e1-2001-116-0470-25",
-   "mm:mercedes-benz:e1-2007-46-1829-08",
-   "mm:mercedes-benz:type-245-g",
-   "mm:mercedes-benz:f2a"
+   "mm:mercedes-benz:type-approval-number-e1-2001-116-0470-25-e1-2007-46-1829-08-type-245-g-f2a",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-9-and-17-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "16062d689c5f3595"
+  "enriquecido": true,
+  "hashContenido": "cf004ea3fa7cb8ce"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001763"
 }

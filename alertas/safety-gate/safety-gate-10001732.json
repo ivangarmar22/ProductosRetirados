@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-31"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "1667906628891361027MA395A8X6T"
+     "numero": "16679066288"
+    },
+    {
+     "numero": "91361027MA395A8X6T"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de media cara de filtración respiratoria protectora.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón gris que contiene 50 piezas."
   }
  ],
  "riesgo": {
@@ -87,15 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01102/20",
-   "ml:ybw:1667906628891361027ma395a8x6t"
+   "ml:ybw:16679066288",
+   "ml:ybw:91361027ma395a8x6t"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dd247130f912420d"
+  "enriquecido": true,
+  "hashContenido": "d9c6a6c750a8baa4"
  },
  "slug": "mascara-de-filtro-de-particulas-ybw-safety-gate-10001732"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*1827*",
-    "Type: CR"
+    "Type-approval number: e1*2007/46*1827*, Type: CR"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 September and 29 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 19 September and 29 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 19 September and 29 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "IS",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00998/20",
-   "mm:vw:type-approval-number-e1-2007-46-1827",
-   "mm:vw:type-cr"
+   "mm:vw:type-approval-number-e1-2007-46-1827-type-cr",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-19-september-and-29-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7c8f821150fa6629"
+  "enriquecido": true,
+  "hashContenido": "9ef288e593bb5fcc"
  },
  "slug": "coche-de-pasajeros-vw-safety-gate-10001585"
 }

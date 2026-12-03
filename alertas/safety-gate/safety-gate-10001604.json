@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-01"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -29,12 +29,22 @@
    ],
    "lotes": [
     {
-     "numero": "EXP: 032022LOT: 573627MFD: 032020Testing Date: 2020.3.23"
+     "numero": "EXP: 032022"
+    },
+    {
+     "numero": "LOT: 573627"
+    },
+    {
+     "numero": "MFD: 032020"
+    },
+    {
+     "numero": "Testing Date: 2020.3.23"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de media cara de filtración respiratoria protectora KN95, de categoría FFP2 según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una bolsa de plástico con cierre de cremallera que contiene 5 piezas."
   }
  ],
  "riesgo": {
@@ -86,11 +96,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b196cae5fa9ffe31"
+  "enriquecido": true,
+  "hashContenido": "954c055b881e4081"
  },
  "slug": "mascara-de-filtro-de-particulas-disposable-face-mask-safety-gate-10001604"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 23 August 2017 and 20 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 23 August 2017 and 20 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 23 August 2017 and 20 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01044/20",
-   "mm:jeep:type-approval-number-individual-approval"
+   "mm:jeep:type-approval-number-individual-approval",
+   "ml:jeep:the-affected-vehicles-were-manufactured-between-23-august-2017-and-20-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e4adea093814313c"
+  "enriquecido": true,
+  "hashContenido": "a8ad060d4a7b8c90"
  },
  "slug": "coche-de-pasajeros-jeep-safety-gate-10001531"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e9*2007/46*0023*18 - e9*2007/46*0023*27"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2016-2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros.",
-   "fechasTexto": "2016-2018"
+   "fechasTexto": "2016-2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,25 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "NL",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +97,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00949/20",
-   "mm:volvo:e9-2007-46-0023-18-e9-2007-46-0023-27"
+   "mm:volvo:e9-2007-46-0023-18-e9-2007-46-0023-27",
+   "ml:volvo:2016-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a40731f42ea7b369"
+  "enriquecido": true,
+  "hashContenido": "641f99ab195d6dc9"
  },
  "slug": "coche-de-pasajeros-volvo-safety-gate-10001593"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,18 +27,20 @@
     "Peugeot"
    ],
    "modelos": [
-    "e2*2007/46*0628*04",
-    "e2*2007/46*0628*05",
-    "e2*2007/46*0628*06",
-    "e2*2007/46*0628*07",
-    "e2*2007/46*0601*07",
-    "e2*2007/46*0601*09",
-    "e2*2007/46*0601*10"
+    "e2*2007/46*0628*04, e2*2007/46*0628*05, e2*2007/46*0628*06, e2*2007/46*0628*07, e2*2007/46*0601*07, e2*2007/46*0601*09, e2*2007/46*0601*10"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "508 II: Manufactured between 04/11/2019 and 18/01/2020"
+    },
+    {
+     "numero": "DS7 Crossback: Manufactured between 04/11/2019 and 18/01/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "¿QUÉ ES? VR3F35GFTKY194589 a VR3FJEHRLY008206/VIN: VR1J45GGUKY212007 a VR1J4EGZDMY000131",
-   "fechasTexto": "508 II: Manufactured between 04/11/2019 and 18/01/2020 DS7 Crossback: Manufactured between 04/11/2019 and 18/01/2020"
+   "fechasTexto": "508 II: Manufactured between 04/11/2019 and 18/01/2020 DS7 Crossback: Manufactured between 04/11/2019 and 18/01/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -68,7 +70,22 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FI",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,21 +95,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01037/20",
-   "mm:peugeot:e2-2007-46-0628-04",
-   "mm:peugeot:e2-2007-46-0628-05",
-   "mm:peugeot:e2-2007-46-0628-06",
-   "mm:peugeot:e2-2007-46-0628-07",
-   "mm:peugeot:e2-2007-46-0601-07",
-   "mm:peugeot:e2-2007-46-0601-09",
-   "mm:peugeot:e2-2007-46-0601-10"
+   "mm:peugeot:e2-2007-46-0628-04-e2-2007-46-0628-05-e2-2007-46-0628-06-e2-2007-46-0628-07-e2-2007-46-0601-07-e2-2007-46-0601-09-e2-2007-46-0601-10",
+   "ml:peugeot:508-ii-manufactured-between-04-11-2019-and-18-01-2020",
+   "ml:peugeot:ds7-crossback-manufactured-between-04-11-2019-and-18-01-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fc6d088c61a11563"
+  "enriquecido": true,
+  "hashContenido": "a4a6e7e64d7dd436"
  },
  "slug": "coche-de-pasajeros-peugeot-safety-gate-10000884"
 }

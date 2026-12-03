@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Model: CHK1",
     "Type-approval number: e9*2007/46*0089*15-*16"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "10 August 2018 to 29 August 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "10 August 2018 to 29 August 2019"
+   "fechasTexto": "10 August 2018 to 29 August 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Turquía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +81,16 @@
   "claves": [
    "ref:A12/01143/20",
    "mm:ford-trucks:model-chk1",
-   "mm:ford-trucks:type-approval-number-e9-2007-46-0089-15-16"
+   "mm:ford-trucks:type-approval-number-e9-2007-46-0089-15-16",
+   "ml:ford-trucks:10-august-2018-to-29-august-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ff0e0764c4024625"
+  "enriquecido": true,
+  "hashContenido": "c50a11db89f47356"
  },
  "slug": "camion-ford-trucks-safety-gate-10001778"
 }

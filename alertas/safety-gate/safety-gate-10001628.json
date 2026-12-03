@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-06"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -28,13 +28,13 @@
    ],
    "modelos": [
     "Ear belt type",
-    "FFP2",
-    "BFE 95%"
+    "FFP2 / BFE 95%"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Máscara de media cara de filtración respiratoria protectora KN95, categoría FFP2 según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve individualmente en una bolsa de plástico azul."
   }
  ],
  "riesgo": {
@@ -92,16 +92,15 @@
   "claves": [
    "ref:A12/01000/20",
    "mm:manmao:ear-belt-type",
-   "mm:manmao:ffp2",
-   "mm:manmao:bfe-95"
+   "mm:manmao:ffp2-bfe-95"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "50020080212084fb"
+  "enriquecido": true,
+  "hashContenido": "e07b4fbfc9e596e1"
  },
  "slug": "mascara-de-filtro-de-particulas-manmao-safety-gate-10001628"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,29 +27,25 @@
     "Toyota"
    ],
    "modelos": [
-    "Hiace – frame code GDH306",
-    "WMI: JTF",
-    "Range by frame number: VDS – VB3AP#",
-    "VIS – 080010020",
-    "Land Cruiser Prado - frame code GDJ150",
-    "WMI: JTE",
-    "Range by frame number: VDS – BR8FJ#",
-    "VIS – 0K133486-0K137484",
-    "Land Cruiser Prado - frame code GDJ155",
-    "WMI: JTE",
-    "Range by frame number: VDS – CR3FJ#",
-    "VIS – 05009583-05009949",
-    "Land Cruiser Prado – frame code GDJ150",
-    "WMI: JTE",
-    "Range by frame number: VDS – BR3FJ#",
-    "VIS – 05013668-0K140000",
+    "Hiace – frame code GDH306, WMI: JTF, Range by frame number: VDS – VB3AP#; VIS – 080010020",
+    "Land Cruiser Prado - frame code GDJ150, WMI: JTE, Range by frame number: VDS – BR8FJ#; VIS – 0K133486-0K137484",
+    "Land Cruiser Prado - frame code GDJ155, WMI: JTE, Range by frame number: VDS – CR3FJ#; VIS – 05009583-05009949",
+    "Land Cruiser Prado – frame code GDJ150, WMI: JTE, Range by frame number: VDS – BR3FJ#; VIS – 05013668-0K140000",
     "Type-approval number: Individual approval - Hiace",
     "Type-approval number: e6*2007/46*0001*09 - Land Cruiser"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Hiace - production period 05.05.2019"
+    },
+    {
+     "numero": "Land Cruiser Prado - Production period from 11.03.2019 to 14.05.2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con motores diesel.",
-   "fechasTexto": "Hiace - production period 05.05.2019Land Cruiser Prado - Production period from 11.03.2019 to 14.05.2019"
+   "fechasTexto": "Hiace - production period 05.05.2019Land Cruiser Prado - Production period from 11.03.2019 to 14.05.2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,7 +75,16 @@
   "ccaa": [],
   "paisNotificante": "Bulgaria",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "HU",
+   "IE",
+   "IS",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,29 +94,22 @@
  "dedup": {
   "claves": [
    "ref:A12/01122/20",
-   "mm:toyota:hiace-frame-code-gdh306",
-   "mm:toyota:wmi-jtf",
-   "mm:toyota:range-by-frame-number-vds-vb3ap",
-   "mm:toyota:vis-080010020",
-   "mm:toyota:land-cruiser-prado-frame-code-gdj150",
-   "mm:toyota:wmi-jte",
-   "mm:toyota:range-by-frame-number-vds-br8fj",
-   "mm:toyota:vis-0k133486-0k137484",
-   "mm:toyota:land-cruiser-prado-frame-code-gdj155",
-   "mm:toyota:range-by-frame-number-vds-cr3fj",
-   "mm:toyota:vis-05009583-05009949",
-   "mm:toyota:range-by-frame-number-vds-br3fj",
-   "mm:toyota:vis-05013668-0k140000",
+   "mm:toyota:hiace-frame-code-gdh306-wmi-jtf-range-by-frame-number-vds-vb3ap-vis-080010020",
+   "mm:toyota:land-cruiser-prado-frame-code-gdj150-wmi-jte-range-by-frame-number-vds-br8fj-vis-0k133486-0k137484",
+   "mm:toyota:land-cruiser-prado-frame-code-gdj155-wmi-jte-range-by-frame-number-vds-cr3fj-vis-05009583-05009949",
+   "mm:toyota:land-cruiser-prado-frame-code-gdj150-wmi-jte-range-by-frame-number-vds-br3fj-vis-05013668-0k140000",
    "mm:toyota:type-approval-number-individual-approval-hiace",
-   "mm:toyota:type-approval-number-e6-2007-46-0001-09-land-cruiser"
+   "mm:toyota:type-approval-number-e6-2007-46-0001-09-land-cruiser",
+   "ml:toyota:hiace-production-period-05-05-2019",
+   "ml:toyota:land-cruiser-prado-production-period-from-11-03-2019-to-14-05-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "39c013a81e19bfa9"
+  "enriquecido": true,
+  "hashContenido": "8d5da243b1edfccd"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10001761"
 }

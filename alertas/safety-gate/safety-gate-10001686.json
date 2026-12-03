@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Renault"
    ],
    "modelos": [
-    "Type-approval number: e2*2001/116*0327*90",
-    "Type: R"
+    "Type-approval number: e2*2001/116*0327*90, Type: R"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 21 August and 2 September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 21 August and 2 September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 21 August and 2 September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "HR",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01067/20",
-   "mm:renault:type-approval-number-e2-2001-116-0327-90",
-   "mm:renault:type-r"
+   "mm:renault:type-approval-number-e2-2001-116-0327-90-type-r",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-21-august-and-2-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5ace00a2428cf100"
+  "enriquecido": true,
+  "hashContenido": "dddb2995180660ab"
  },
  "slug": "coche-de-pasajeros-renault-safety-gate-10001686"
 }

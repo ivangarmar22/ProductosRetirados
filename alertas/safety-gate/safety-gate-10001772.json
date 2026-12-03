@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e13*2007/46*0992",
     "Type: 992"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between from 11 December 2018 and 8 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between from 11 December 2018 and 8 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between from 11 December 2018 and 8 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +85,16 @@
   "claves": [
    "ref:A12/01157/20",
    "mm:porsche:type-approval-number-e13-2007-46-0992",
-   "mm:porsche:type-992"
+   "mm:porsche:type-992",
+   "ml:porsche:the-affected-vehicles-were-manufactured-between-from-11-december-2018-and-8-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bc1f00be283d8ea0"
+  "enriquecido": true,
+  "hashContenido": "d294350e53d7aaf0"
  },
  "slug": "coche-de-pasajeros-porsche-safety-gate-10001772"
 }

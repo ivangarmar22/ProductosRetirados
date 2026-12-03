@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-19"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -27,17 +27,15 @@
     "vsf fahrradmanufaktur"
    ],
    "modelos": [
-    "vsf fm T-50C Disc 26\" Trapez",
-    "Rahmenhöhe 45cm Artikelnummer: 102020415",
-    "vsf fm T-50C Disc 26\" Trapez",
-    "Rahmenhöhe 50cm Artikelnummer: 102020416",
-    "vsf fm T-50C Disc 26\" Trapez",
-    "Rahmenhöhe 55cm Artikelnummer: 102020417"
+    "vsf fm T-50C Disc 26\" Trapez, Rahmenhöhe 45cm Artikelnummer: 102020415",
+    "vsf fm T-50C Disc 26\" Trapez, Rahmenhöhe 50cm Artikelnummer: 102020416",
+    "vsf fm T-50C Disc 26\" Trapez, Rahmenhöhe 55cm Artikelnummer: 102020417"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Bicicleta urbana, 26 pulgadas; armazón de trapecio con portaequipaje delantero.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +65,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -91,18 +92,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00988/20",
-   "mm:vsf-fahrradmanufaktur:vsf-fm-t-50c-disc-26-trapez",
-   "mm:vsf-fahrradmanufaktur:rahmenhohe-45cm-artikelnummer-102020415",
-   "mm:vsf-fahrradmanufaktur:rahmenhohe-50cm-artikelnummer-102020416",
-   "mm:vsf-fahrradmanufaktur:rahmenhohe-55cm-artikelnummer-102020417"
+   "mm:vsf-fahrradmanufaktur:vsf-fm-t-50c-disc-26-trapez-rahmenhohe-45cm-artikelnummer-102020415",
+   "mm:vsf-fahrradmanufaktur:vsf-fm-t-50c-disc-26-trapez-rahmenhohe-50cm-artikelnummer-102020416",
+   "mm:vsf-fahrradmanufaktur:vsf-fm-t-50c-disc-26-trapez-rahmenhohe-55cm-artikelnummer-102020417"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "40080e1f5f0a8f62"
+  "enriquecido": true,
+  "hashContenido": "e0056e0a0f7dd90c"
  },
  "slug": "bicicleta-vsf-fahrradmanufaktur-safety-gate-10001568"
 }

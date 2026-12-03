@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-03"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,13 +27,13 @@
     "Happy Tree"
    ],
    "modelos": [
-    "HR-9557",
-    "size 4"
+    "HR-9557, size 4"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "El conjunto consta de una sudadera roja con capucha y pantalón, con cordones con extremos y palancas libres, pensado para niños de hasta cuatro años de edad.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -84,16 +84,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00955/20",
-   "mm:happy-tree:hr-9557",
-   "mm:happy-tree:size-4"
+   "mm:happy-tree:hr-9557-size-4"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "78523ecc5d372486"
+  "enriquecido": true,
+  "hashContenido": "d35e2ef7edfa430f"
  },
  "slug": "conjunto-de-deportes-para-ninos-happy-tree-safety-gate-10001549"
 }

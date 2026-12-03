@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46*1909*00",
     "Type: F2B"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 3 September and 7 November 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos BR 247.",
-   "fechasTexto": "The affected vehicles were manufactured between 3 September and 7 November 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 3 September and 7 November 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +81,16 @@
   "claves": [
    "ref:A12/01146/20",
    "mm:mercedes-benz:type-approval-number-e1-2007-46-1909-00",
-   "mm:mercedes-benz:type-f2b"
+   "mm:mercedes-benz:type-f2b",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-3-september-and-7-november-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "24d3194e524b1511"
+  "enriquecido": true,
+  "hashContenido": "3e8bf27425bc27a5"
  },
  "slug": "turismos-mercedes-benz-safety-gate-10001777"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-24"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,17 +27,13 @@
     "BLUEPOINT"
    ],
    "modelos": [
-    "Codes: 911600",
-    "911615",
-    "911624",
-    "911617",
-    "8111621",
-    "811606"
+    "Codes: 911600, 911615, 911624, 911617, 8111621, 811606"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Pantalón corto de baño para niños en varios colores y patrones con cordones largos con extremos libres para atar en la parte delantera de la zona de la cintura.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -102,20 +98,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00931/20",
-   "mm:bluepoint:codes-911600",
-   "mm:bluepoint:911615",
-   "mm:bluepoint:911624",
-   "mm:bluepoint:911617",
-   "mm:bluepoint:8111621",
-   "mm:bluepoint:811606"
+   "mm:bluepoint:codes-911600-911615-911624-911617-8111621-811606"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f0bf22e47f557566"
+  "enriquecido": true,
+  "hashContenido": "1aa3cfc249896cdd"
  },
  "slug": "pantalones-cortos-para-ninos-bluepoint-safety-gate-10001510"
 }

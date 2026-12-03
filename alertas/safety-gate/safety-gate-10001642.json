@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,18 @@
     "Mini"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*0371",
-    "e1*2007/46*1678",
-    "e1*2007/46*1680",
-    "e1*2007/46*1683",
-    "e1*2007/46*2063",
-    "Type: UKL-L",
-    "FML2",
-    "FML4",
-    "FMK",
-    "FML2E"
+    "Type-approval number: e1*2007/46*0371, e1*2007/46*1678, e1*2007/46*1680, e1*2007/46*1683, e1*2007/46*2063",
+    "Type: UKL-L, FML2, FML4, FMK, FML2E"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12/03/2020 and 20/03/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 12/03/2020 and 20/03/2020"
+   "fechasTexto": "The affected vehicles were manufactured between 12/03/2020 and 20/03/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "HR",
+   "IE",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,24 +83,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01058/20",
-   "mm:mini:type-approval-number-e1-2007-46-0371",
-   "mm:mini:e1-2007-46-1678",
-   "mm:mini:e1-2007-46-1680",
-   "mm:mini:e1-2007-46-1683",
-   "mm:mini:e1-2007-46-2063",
-   "mm:mini:type-ukl-l",
-   "mm:mini:fml2",
-   "mm:mini:fml4",
-   "mm:mini:fmk",
-   "mm:mini:fml2e"
+   "mm:mini:type-approval-number-e1-2007-46-0371-e1-2007-46-1678-e1-2007-46-1680-e1-2007-46-1683-e1-2007-46-2063",
+   "mm:mini:type-ukl-l-fml2-fml4-fmk-fml2e",
+   "ml:mini:the-affected-vehicles-were-manufactured-between-12-03-2020-and-20-03-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "28e37a396f9c530b"
+  "enriquecido": true,
+  "hashContenido": "f5e2aff8f3d70bc3"
  },
  "slug": "coche-de-pasajeros-mini-safety-gate-10001642"
 }

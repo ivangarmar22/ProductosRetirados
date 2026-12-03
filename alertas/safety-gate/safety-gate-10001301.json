@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2026-02-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Suzuki"
    ],
    "modelos": [
-    "Type-approval number: e6*98/14*0053*",
-    "Typе FT"
+    "Type-approval number: e6*98/14*0053*, Typе FT"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1998 and 1999."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 1998 and 1999."
+   "fechasTexto": "The affected vehicles were manufactured between 1998 and 1999.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FR",
+   "GR",
+   "IE",
+   "IS",
+   "NL",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00839/20",
-   "mm:suzuki:type-approval-number-e6-98-14-0053",
-   "mm:suzuki:typ-ft"
+   "mm:suzuki:type-approval-number-e6-98-14-0053-typ-ft",
+   "ml:suzuki:the-affected-vehicles-were-manufactured-between-1998-and-1999"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4611de7dba24dbd6"
+  "enriquecido": true,
+  "hashContenido": "638ae0c94efe0e42"
  },
  "slug": "coche-de-pasajeros-suzuki-safety-gate-10001301"
 }

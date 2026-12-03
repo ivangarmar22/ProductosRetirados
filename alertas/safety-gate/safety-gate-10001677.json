@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Honda"
    ],
    "modelos": [
-    "e6*2007/46*0158*",
-    "e6*2007/46*0162*05"
+    "e6*2007/46*0158*, e6*2007/46*0162*05."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Código de modelo: HR-V (RU1), Jazz (GK3).",
-   "fechasTexto": "The affected vehicles were manufactured in 2020."
+   "fechasTexto": "The affected vehicles were manufactured in 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HU",
+   "LU",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01047/20",
-   "mm:honda:e6-2007-46-0158",
-   "mm:honda:e6-2007-46-0162-05"
+   "mm:honda:e6-2007-46-0158-e6-2007-46-0162-05",
+   "ml:honda:the-affected-vehicles-were-manufactured-in-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2b2aa72b47771bd6"
+  "enriquecido": true,
+  "hashContenido": "22a59f2cee18dbf0"
  },
  "slug": "coche-de-pasajeros-honda-safety-gate-10001677"
 }

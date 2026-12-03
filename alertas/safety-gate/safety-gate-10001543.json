@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1912*00",
-    "e1*2007/46*1829*04 -05",
-    "Types: F2CLA",
-    "F2A"
+    "Type-approval numbers: e1*2007/46*1912*00, e1*2007/46*1829*04 -05",
+    "Types: F2CLA, F2A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 6 and 14 May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros.",
-   "fechasTexto": "The affected vehicles were manufactured between 6 and 14 May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 6 and 14 May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +89,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00975/20",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1912-00",
-   "mm:mercedes-benz:e1-2007-46-1829-04-05",
-   "mm:mercedes-benz:types-f2cla",
-   "mm:mercedes-benz:f2a"
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1912-00-e1-2007-46-1829-04-05",
+   "mm:mercedes-benz:types-f2cla-f2a",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-6-and-14-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d42d3113fd762be0"
+  "enriquecido": true,
+  "hashContenido": "3d403ac4712969cf"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001543"
 }

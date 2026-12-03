@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-10"
  },
  "categoria": {
   "literal": "Artículos varios",
@@ -25,13 +25,13 @@
    "nombre": "Electric shock chewing gum",
    "marcas": [],
    "modelos": [
-    "01198 - green",
-    "JB–50528 - yellow"
+    "01198 - green , JB–50528 - yellow"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Juguete eléctrico de choque hecho de plástico en forma de chicle, alimentado por 3 baterías. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalaje individual con una etiqueta de cartón con las siguientes inscripciones: CHICLE DE MASCAR, SHOCK"
   }
  ],
  "riesgo": {
@@ -62,7 +62,9 @@
   "ccaa": [],
   "paisNotificante": "Bulgaria",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "RO"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -88,11 +90,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1b61beb788ff129c"
+  "enriquecido": true,
+  "hashContenido": "f1f9e4d67af57773"
  },
  "slug": "goma-de-juguete-electric-shock-chewing-gum-safety-gate-10001740"
 }

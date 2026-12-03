@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-27"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -27,18 +27,8 @@
     "MUTT"
    ],
    "modelos": [
-    "AL",
-    "sizes: S",
-    "M",
-    "L",
-    "XL",
-    "colour: Army Green/Black",
-    "ST",
-    "sizes: S",
-    "M",
-    "L",
-    "XL",
-    "colour: Turquoise/Black"
+    "AL, sizes: S, M, L, XL, colour: Army Green/Black",
+    "ST, sizes: S, M, L, XL, colour: Turquoise/Black"
    ],
    "lotes": [
     {
@@ -56,7 +46,8 @@
     "2022000000659"
    ],
    "descripcion": "Bicicleta para adultos",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -86,7 +77,9 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -109,18 +102,17 @@
    "ean:2022000000635",
    "ean:2022000000642",
    "ean:2022000000659",
-   "mm:mutt:sizes-s",
-   "mm:mutt:colour-army-green-black",
-   "mm:mutt:colour-turquoise-black",
+   "mm:mutt:al-sizes-s-m-l-xl-colour-army-green-black",
+   "mm:mutt:st-sizes-s-m-l-xl-colour-turquoise-black",
    "ml:mutt:manufactured-on-03-02-2020-and-18-05-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0ee356363aae48d4"
+  "enriquecido": true,
+  "hashContenido": "bd41342bedf498cf"
  },
  "slug": "bicicleta-mutt-safety-gate-10001646"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-07"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -29,18 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "PD: April"
+     "numero": "PD: April / 22 / 2020"
     },
     {
-     "numero": "22"
-    },
-    {
-     "numero": "2020Production Batch: 2020/04/22"
+     "numero": "Production Batch: 2020/04/22"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de media cara de filtración respiratoria protectora KN95.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve individualmente en una bolsa de plástico transparente y se vende en una caja de cartón blanca que contiene 20 piezas."
   }
  ],
  "riesgo": {
@@ -93,16 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01009/20",
-   "ml:govek:pd-april",
-   "ml:govek:2020production-batch-2020-04-22"
+   "ml:govek:pd-april-22-2020",
+   "ml:govek:production-batch-2020-04-22"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c8631153d0fd9f7f"
+  "enriquecido": true,
+  "hashContenido": "dba0544ce9cbf70d"
  },
  "slug": "mascara-de-filtro-de-particulas-govek-safety-gate-10001643"
 }

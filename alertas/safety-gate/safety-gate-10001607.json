@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-01"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -29,12 +29,19 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "EXP 20220315L/N 20200301MFD 20200316"
+     "numero": "EXP 20220315"
+    },
+    {
+     "numero": "L/N 20200301"
+    },
+    {
+     "numero": "MFD 20200316"
     }
    ],
    "ean": [],
    "descripcion": "Máscara media de filtración respiratoria protectora KN95 de categoría FFP2 según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón con 50 piezas."
   }
  ],
  "riesgo": {
@@ -87,15 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00983/20",
-   "ml:nine-nurse:exp-20220315l-n-20200301mfd-20200316"
+   "ml:nine-nurse:exp-20220315",
+   "ml:nine-nurse:l-n-20200301",
+   "ml:nine-nurse:mfd-20200316"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7a3b6a5d903248da"
+  "enriquecido": true,
+  "hashContenido": "97cb362ef6e33fa1"
  },
  "slug": "mascara-de-filtro-de-particulas-nine-nurse-safety-gate-10001607"
 }

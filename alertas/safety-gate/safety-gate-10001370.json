@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-14"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -24,7 +24,8 @@
   {
    "nombre": "hair serum crocodylinae",
    "marcas": [
-    "4 MEGA, INOVEL"
+    "4 MEGA",
+    "INOVEL"
    ],
    "modelos": [
     "ZG 400"
@@ -36,7 +37,8 @@
    ],
    "ean": [],
    "descripcion": "30 ml de líquido para el tratamiento del cabello y el cuero cabelludo a base de aceite de cocodrilo.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de vidrio ámbar con una tapa de plástico negro, se envasa en una caja de cartón negro y también se vende en línea."
   }
  ],
  "riesgo": {
@@ -85,16 +87,18 @@
  "dedup": {
   "claves": [
    "ref:A12/01045/20",
-   "mm:4-mega-inovel:zg-400",
-   "ml:4-mega-inovel:140319-001"
+   "mm:4-mega:zg-400",
+   "ml:4-mega:140319-001",
+   "mm:inovel:zg-400",
+   "ml:inovel:140319-001"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "560a6677afa5df77"
+  "enriquecido": true,
+  "hashContenido": "abd53c1c2a6e7c6b"
  },
  "slug": "suero-de-crecimiento-del-cabello-4-mega-inovel-safety-gate-10001370"
 }

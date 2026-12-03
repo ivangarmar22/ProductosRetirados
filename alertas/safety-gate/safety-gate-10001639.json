@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-24"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "Production Date: 2020-04-23Production number: 200423"
+     "numero": "Production Date: 2020-04-23"
+    },
+    {
+     "numero": "Production number: 200423"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de mitad cara de filtración respiratoria.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón blanco y azul que contiene 50 piezas."
   }
  ],
  "riesgo": {
@@ -98,15 +102,16 @@
   "claves": [
    "ref:A12/01074/20",
    "mm:3-ply:bfe-90",
-   "ml:3-ply:production-date-2020-04-23production-number-200423"
+   "ml:3-ply:production-date-2020-04-23",
+   "ml:3-ply:production-number-200423"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fcb946cac61a4451"
+  "enriquecido": true,
+  "hashContenido": "915dd3370d540cb3"
  },
  "slug": "mascara-de-filtro-de-particulas-3-ply-safety-gate-10001639"
 }

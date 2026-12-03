@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-24"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "L/N: 20200419Production date: Apr.19.2020"
+     "numero": "L/N: 20200419"
+    },
+    {
+     "numero": "Production date: Apr.19.2020"
     }
    ],
    "ean": [],
    "descripcion": "Máscara de mitad cara de filtración respiratoria.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón blanco, amarillo y azul que contiene 50 piezas."
   }
  ],
  "riesgo": {
@@ -98,15 +102,16 @@
   "claves": [
    "ref:A12/01075/20",
    "mm:non-woven-com:model-n0-d22-1",
-   "ml:non-woven-com:l-n-20200419production-date-apr-19-2020"
+   "ml:non-woven-com:l-n-20200419",
+   "ml:non-woven-com:production-date-apr-19-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7bd85e82f06dc302"
+  "enriquecido": true,
+  "hashContenido": "e1f3b583e37e5076"
  },
  "slug": "mascara-de-filtro-de-particulas-non-woven-com-safety-gate-10001640"
 }

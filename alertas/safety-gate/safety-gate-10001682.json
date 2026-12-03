@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-07"
  },
  "categoria": {
   "literal": "Artículos de puericultura y equipamiento infantil",
@@ -29,12 +29,22 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "K10271-23665K10271-24028K10271-24400K10271-68320"
+     "numero": "K10271-23665"
+    },
+    {
+     "numero": "K10271-24028"
+    },
+    {
+     "numero": "K10271-24400"
+    },
+    {
+     "numero": "K10271-68320"
     }
    ],
    "ean": [],
    "descripcion": "Botella de bebida para niños con una pizca, con 4 diseños diferentes de dinosaurio, robots y dos diseños de unicornio.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "No hay embalaje ya que el producto se vende en la tienda."
   }
  ],
  "riesgo": {
@@ -64,7 +74,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "IE",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,15 +98,18 @@
  "dedup": {
   "claves": [
    "ref:A11/00066/20",
-   "ml:tri-coastal-design:k10271-23665k10271-24028k10271-24400k10271-68320"
+   "ml:tri-coastal-design:k10271-23665",
+   "ml:tri-coastal-design:k10271-24028",
+   "ml:tri-coastal-design:k10271-24400",
+   "ml:tri-coastal-design:k10271-68320"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "79589a30b0b44136"
+  "enriquecido": true,
+  "hashContenido": "5d1c35a027b30ee4"
  },
  "slug": "botella-de-bebida-para-ninos-tri-coastal-design-safety-gate-10001682"
 }

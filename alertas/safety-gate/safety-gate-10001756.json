@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,13 +28,17 @@
    ],
    "modelos": [
     "Type: V",
-    "e2*2007/46*0530*00 to *10",
-    "e2*2007/46*0531*00 to *07"
+    "e2*2007/46*0530*00 to *10, e2*2007/46*0531*00 to *07"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 5 January 2016 and 5 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "The affected vehicles were manufactured between 5 January 2016 and 5 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 5 January 2016 and 5 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,16 +93,16 @@
   "claves": [
    "ref:A12/01138/20",
    "mm:citroen:type-v",
-   "mm:citroen:e2-2007-46-0530-00-to-10",
-   "mm:citroen:e2-2007-46-0531-00-to-07"
+   "mm:citroen:e2-2007-46-0530-00-to-10-e2-2007-46-0531-00-to-07",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-5-january-2016-and-5-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ec0bfe1d0d5c5458"
+  "enriquecido": true,
+  "hashContenido": "22b739ff82089958"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-citroen-safety-gate-10001756"
 }

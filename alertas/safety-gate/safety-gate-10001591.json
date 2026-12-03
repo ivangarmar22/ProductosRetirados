@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Streetscooter"
    ],
    "modelos": [
-    "Models: B16C",
-    "B16",
-    "D16A",
-    "Type-approval numbers: e1*2007/46*1866*01",
-    "e1*2007/46*1866*02",
-    "e1*KS07/46*0056*00",
-    "e1*KS07/46*0056*01",
-    "e1*KS07/46*0070*00"
+    "Models: B16C, B16, D16A",
+    "Type-approval numbers: e1*2007/46*1866*01; e1*2007/46*1866*02; e1*KS07/46*0056*00; e1*KS07/46*0056*01, e1*KS07/46*0070*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "1/1/2014 to 12/7/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "1/1/2014 to 12/7/2019"
+   "fechasTexto": "1/1/2014 to 12/7/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,22 +78,17 @@
  "dedup": {
   "claves": [
    "ref:A12/01025/20",
-   "mm:streetscooter:models-b16c",
-   "mm:streetscooter:b16",
-   "mm:streetscooter:d16a",
-   "mm:streetscooter:type-approval-numbers-e1-2007-46-1866-01",
-   "mm:streetscooter:e1-2007-46-1866-02",
-   "mm:streetscooter:e1-ks07-46-0056-00",
-   "mm:streetscooter:e1-ks07-46-0056-01",
-   "mm:streetscooter:e1-ks07-46-0070-00"
+   "mm:streetscooter:models-b16c-b16-d16a",
+   "mm:streetscooter:type-approval-numbers-e1-2007-46-1866-01-e1-2007-46-1866-02-e1-ks07-46-0056-00-e1-ks07-46-0056-01-e1-ks07-46-0070-00",
+   "ml:streetscooter:1-1-2014-to-12-7-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9aa8131bd811cbee"
+  "enriquecido": true,
+  "hashContenido": "38c00c42c45cce15"
  },
  "slug": "camion-streetscooter-safety-gate-10001591"
 }

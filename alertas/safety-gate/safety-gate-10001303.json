@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e1*2007/46*0272*04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between the 17 July 2014 to 01 October 2016"
+    }
+   ],
    "ean": [],
    "descripcion": "Pasajero",
-   "fechasTexto": "The affected vehicles were manufactured between the 17 July 2014 to 01 October 2016"
+   "fechasTexto": "The affected vehicles were manufactured between the 17 July 2014 to 01 October 2016",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00834/20",
-   "mm:ford:e1-2007-46-0272-04"
+   "mm:ford:e1-2007-46-0272-04",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-the-17-july-2014-to-01-october-2016"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ae2b0a1ece4a2a29"
+  "enriquecido": true,
+  "hashContenido": "63b0d008856adfd7"
  },
  "slug": "coche-de-pasajeros-ford-safety-gate-10001303"
 }

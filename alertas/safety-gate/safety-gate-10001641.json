@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,17 @@
     "Bmw"
    ],
    "modelos": [
-    "e1*2007/46*1213",
-    "e1*2007/46*1676",
-    "e1*2007/46*0371",
-    "e1*2007/46*1824",
-    "Types: BMWi-1",
-    "F1X",
-    "UKL-L",
-    "F2X"
+    "e1*2007/46*1213, e1*2007/46*1676, e1*2007/46*0371,e1*2007/46*1824; Types: BMWi-1, F1X, UKL-L, F2X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "12/3/2020 to 20/3/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "12/3/2020 to 20/3/2020"
+   "fechasTexto": "12/3/2020 to 20/3/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "HU",
+   "MT",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01039/20",
-   "mm:bmw:e1-2007-46-1213",
-   "mm:bmw:e1-2007-46-1676",
-   "mm:bmw:e1-2007-46-0371",
-   "mm:bmw:e1-2007-46-1824",
-   "mm:bmw:types-bmwi-1",
-   "mm:bmw:f1x",
-   "mm:bmw:ukl-l",
-   "mm:bmw:f2x"
+   "mm:bmw:e1-2007-46-1213-e1-2007-46-1676-e1-2007-46-0371-e1-2007-46-1824-types-bmwi-1-f1x-ukl-l-f2x",
+   "ml:bmw:12-3-2020-to-20-3-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d6821d8b76ad0ee8"
+  "enriquecido": true,
+  "hashContenido": "53e027c8ab4b6b77"
  },
  "slug": "coche-de-pasajeros-bmw-safety-gate-10001641"
 }

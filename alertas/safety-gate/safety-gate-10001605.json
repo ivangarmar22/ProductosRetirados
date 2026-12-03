@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Peugeot"
    ],
    "modelos": [
-    "e2*2007/46*0639*03-*07",
-    "Type: U"
+    "e2*2007/46*0639*03-*07, Type: U"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "21.5.2019 to 30.11.2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "21.5.2019 to 30.11.2019"
+   "fechasTexto": "21.5.2019 to 30.11.2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HU",
+   "IE",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +92,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01021/20",
-   "mm:peugeot:e2-2007-46-0639-03-07",
-   "mm:peugeot:type-u"
+   "mm:peugeot:e2-2007-46-0639-03-07-type-u",
+   "ml:peugeot:21-5-2019-to-30-11-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "120b258b3129c8a7"
+  "enriquecido": true,
+  "hashContenido": "ae422b19b4c9c470"
  },
  "slug": "coche-de-pasajeros-peugeot-safety-gate-10001605"
 }

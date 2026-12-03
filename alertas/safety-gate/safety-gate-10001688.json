@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Polaris"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 14 January 2015 and 18 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo todo terreno equipado con arneses de cinturón de seguridad de 4 y 6 puntos fabricados por IMMI.",
-   "fechasTexto": "The affected vehicles were manufactured between 14 January 2015 and 18 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 14 January 2015 and 18 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -60,7 +65,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -69,15 +78,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/01107/20"
+   "ref:A12/01107/20",
+   "ml:polaris:the-affected-vehicles-were-manufactured-between-14-january-2015-and-18-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f0745386e8aca349"
+  "enriquecido": true,
+  "hashContenido": "396b3594c8b56dc6"
  },
  "slug": "vehiculo-de-todo-terreno-polaris-safety-gate-10001688"
 }

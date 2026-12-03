@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "9YA",
     "e13*2007/46*0900*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 November 2017 and 5 December 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche",
-   "fechasTexto": "The affected vehicles were manufactured between 29 November 2017 and 5 December 2019"
+   "fechasTexto": "The affected vehicles were manufactured between 29 November 2017 and 5 December 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +92,16 @@
   "claves": [
    "ref:A12/01095/20",
    "mm:porsche:9ya",
-   "mm:porsche:e13-2007-46-0900"
+   "mm:porsche:e13-2007-46-0900",
+   "ml:porsche:the-affected-vehicles-were-manufactured-between-29-november-2017-and-5-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d28a493bff490b70"
+  "enriquecido": true,
+  "hashContenido": "f83dd47249eaabe9"
  },
  "slug": "turismos-porsche-safety-gate-10001710"
 }

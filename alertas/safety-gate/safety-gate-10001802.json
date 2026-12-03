@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2025-06-18"
  },
  "categoria": {
   "literal": "Equipos de alumbrado",
@@ -27,13 +27,13 @@
     "XINGFENGDENGJU"
    ],
    "modelos": [
-    "XF-5801",
-    "J00856 (on a label)"
+    "XF-5801, J00856 (on a label)"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Lámpara led de camping portátil recargable y recargable de metal azul con puerto USB, que se puede operar directamente desde la red eléctrica o las baterías. La lámpara tiene una función de iluminación de humor colorido. El producto se suministra con un cargador.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalaje: caja de cartón colorida."
   }
  ],
  "riesgo": {
@@ -70,7 +70,9 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,16 +99,15 @@
  "dedup": {
   "claves": [
    "ref:A12/01154/20",
-   "mm:xingfengdengju:xf-5801",
-   "mm:xingfengdengju:j00856-on-a-label"
+   "mm:xingfengdengju:xf-5801-j00856-on-a-label"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3f9a44a8a15be97e"
+  "enriquecido": true,
+  "hashContenido": "c9b8c6d8278e1f8c"
  },
  "slug": "lampara-led-portatil-xingfengdengju-safety-gate-10001802"
 }

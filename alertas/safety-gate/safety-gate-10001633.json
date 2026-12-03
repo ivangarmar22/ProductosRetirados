@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-08"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -28,15 +28,14 @@
    ],
    "modelos": [
     "95",
-    "CE",
-    "FFP2",
-    "KN95 Certified",
+    "CE, FFP2, KN95 Certified",
     "Owner/operator number: 10062763"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Máscara media de filtración respiratoria protectora KN95 de categoría FFP2, según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve individualmente en una bolsa de plástico transparente y se vende en una caja de cartón blanco y azul que contiene 10 piezas."
   }
  ],
  "riesgo": {
@@ -89,17 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01005/20",
-   "mm:moway:ffp2",
-   "mm:moway:kn95-certified",
+   "mm:moway:ce-ffp2-kn95-certified",
    "mm:moway:owner-operator-number-10062763"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3968cd352dfab019"
+  "enriquecido": true,
+  "hashContenido": "a4805aef0e39279b"
  },
  "slug": "mascara-de-filtro-de-particulas-moway-safety-gate-10001633"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-01",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-28"
  },
  "categoria": {
   "literal": "Otros - Termómetro de piscina",
@@ -27,15 +27,15 @@
     "Leroy Merlin"
    ],
    "modelos": [
-    "model MARINE ANIMALS",
-    "ref. code 11442396"
+    "model MARINE ANIMALS; ref. code 11442396;"
    ],
    "lotes": [],
    "ean": [
     "3276000245896"
    ],
    "descripcion": "Termómetro de piscina, 22 cm. El termómetro ha unido a la parte superior una figura de goma suave en forma de varios pequeños animales marinos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +65,9 @@
   "ccaa": [],
   "paisNotificante": "Rumanía",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -86,16 +88,15 @@
   "claves": [
    "ref:A12/00946/20",
    "ean:3276000245896",
-   "mm:leroy-merlin:model-marine-animals",
-   "mm:leroy-merlin:ref-code-11442396"
+   "mm:leroy-merlin:model-marine-animals-ref-code-11442396"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bfcf90a55cb73fa6"
+  "enriquecido": true,
+  "hashContenido": "0a0fca4699564abe"
  },
  "slug": "termometro-de-piscina-leroy-merlin-safety-gate-10001536"
 }

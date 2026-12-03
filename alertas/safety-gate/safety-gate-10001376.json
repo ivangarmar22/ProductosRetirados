@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-26"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*98/14*0097",
-    "e1*98/14*0144",
-    "e1*2001/116*0144",
-    "e1*98/14*0167",
-    "e1*2001/116*0167",
-    "e1*98/14*0112",
-    "e1*2001/116*0112",
-    "e1*98/14*0146",
-    "e1*2001/116*0146",
-    "Types: 346L",
-    "346X",
-    "346K",
-    "346C",
-    "346R"
+    "Type-approval numbers: e1*98/14*0097, e1*98/14*0144, e1*2001/116*0144, e1*98/14*0167, e1*2001/116*0167, e1*98/14*0112, e1*2001/116*0112, e1*98/14*0146, e1*2001/116*0146",
+    "Types: 346L, 346X, 346K, 346C, 346R"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 3 June 1997 and 30 June 2000"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 3 June 1997 and 30 June 2000"
+   "fechasTexto": "The affected vehicles were manufactured between 3 June 1997 and 30 June 2000",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,28 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00852/20",
-   "mm:bmw:type-approval-numbers-e1-98-14-0097",
-   "mm:bmw:e1-98-14-0144",
-   "mm:bmw:e1-2001-116-0144",
-   "mm:bmw:e1-98-14-0167",
-   "mm:bmw:e1-2001-116-0167",
-   "mm:bmw:e1-98-14-0112",
-   "mm:bmw:e1-2001-116-0112",
-   "mm:bmw:e1-98-14-0146",
-   "mm:bmw:e1-2001-116-0146",
-   "mm:bmw:types-346l",
-   "mm:bmw:346x",
-   "mm:bmw:346k",
-   "mm:bmw:346c",
-   "mm:bmw:346r"
+   "mm:bmw:type-approval-numbers-e1-98-14-0097-e1-98-14-0144-e1-2001-116-0144-e1-98-14-0167-e1-2001-116-0167-e1-98-14-0112-e1-2001-116-0112-e1-98-14-0146-e1-2001-116-0146",
+   "mm:bmw:types-346l-346x-346k-346c-346r",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-3-june-1997-and-30-june-2000"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b587847445863877"
+  "enriquecido": true,
+  "hashContenido": "e0fea48417ae1537"
  },
  "slug": "coche-de-pasajeros-bmw-safety-gate-10001376"
 }

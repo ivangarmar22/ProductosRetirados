@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-05"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Chaqueta de cuero amarillo Mustard con cierre de cremallera metálica, hebilla y ojales de color plateado, forro multicolor. La chaqueta de cuero está hecha de piel de oveja.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "India",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "GR",
+   "NL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,11 +90,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "880eef5b38c31f49"
+  "enriquecido": true,
+  "hashContenido": "108ab82afc0af7c0"
  },
  "slug": "chaqueta-de-cuero-gerry-weber-safety-gate-10001584"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-08-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Infiniti"
    ],
    "modelos": [
-    "Type-approval number: e1*2001/116*0477",
-    "Type: J50"
+    "Type-approval number: e1*2001/116*0477 , Type: J50"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 29 June 2007 and 25 April 2008."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 29 June 2007 and 25 April 2008."
+   "fechasTexto": "The affected vehicles were manufactured between 29 June 2007 and 25 April 2008.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,16 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/01147/20",
-   "mm:infiniti:type-approval-number-e1-2001-116-0477",
-   "mm:infiniti:type-j50"
+   "mm:infiniti:type-approval-number-e1-2001-116-0477-type-j50",
+   "ml:infiniti:the-affected-vehicles-were-manufactured-between-29-june-2007-and-25-april-2008"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "63d44eb3d42a9895"
+  "enriquecido": true,
+  "hashContenido": "9aeceb256add72e2"
  },
  "slug": "coche-de-pasajeros-infiniti-safety-gate-10001780"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-07-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Audi"
    ],
    "modelos": [
-    "Type-approval numbers: e1 * 2001/116 * 0350 * .",
-    "e1 * 2007/46 * 1751 * .",
-    "Types: 4L",
-    "F8"
+    "Type-approval numbers: e1 * 2001/116 * 0350 * .. , e1 * 2007/46 * 1751 * ..",
+    "Types: 4L, F8"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between September and December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between September and December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between September and December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "NL",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +93,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00997/20",
-   "mm:audi:type-approval-numbers-e1-2001-116-0350",
-   "mm:audi:e1-2007-46-1751",
-   "mm:audi:types-4l"
+   "mm:audi:type-approval-numbers-e1-2001-116-0350-e1-2007-46-1751",
+   "mm:audi:types-4l-f8",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-september-and-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "cfdda4a88650519c"
+  "enriquecido": true,
+  "hashContenido": "654849c75fa625ce"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10001587"
 }
