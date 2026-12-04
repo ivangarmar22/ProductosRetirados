@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-15"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "100 ml de pegamento sintético de secado rápido.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un tubo y se envasa en caja de cartón."
   }
  ],
  "riesgo": {
@@ -62,7 +63,9 @@
   "ccaa": [],
   "paisNotificante": "Italia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "MT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,11 +84,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4e8967e1b09a410c"
+  "enriquecido": true,
+  "hashContenido": "45add9828bb78214"
  },
  "slug": "pegamento-cam-international-safety-gate-10001217"
 }

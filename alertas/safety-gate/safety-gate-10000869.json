@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "EC-type approval number: e1*2007/46* 2020",
     "Type: G6X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "21.11.2019 to 24.1.2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "21.11.2019 to 24.1.2020"
+   "fechasTexto": "21.11.2019 to 24.1.2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +92,16 @@
   "claves": [
    "ref:A12/00447/20",
    "mm:bmw:ec-type-approval-number-e1-2007-46-2020",
-   "mm:bmw:type-g6x"
+   "mm:bmw:type-g6x",
+   "ml:bmw:21-11-2019-to-24-1-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5c59af7e31818dcf"
+  "enriquecido": true,
+  "hashContenido": "2479da4d1d065cc4"
  },
  "slug": "coche-de-pasajeros-bmw-safety-gate-10000869"
 }

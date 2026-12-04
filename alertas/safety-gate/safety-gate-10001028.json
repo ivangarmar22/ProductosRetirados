@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2024-12-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "E11*2007*/46*3609*",
     "E5*2007*/46*1125*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "09/09/2016 to 20/12/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "09/09/2016 to 20/12/2019"
+   "fechasTexto": "09/09/2016 to 20/12/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +83,16 @@
   "claves": [
    "ref:A12/00577/20",
    "mm:bentley:e11-2007-46-3609",
-   "mm:bentley:e5-2007-46-1125"
+   "mm:bentley:e5-2007-46-1125",
+   "ml:bentley:09-09-2016-to-20-12-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a884468fd4512f32"
+  "enriquecido": true,
+  "hashContenido": "b8f1751274ec5394"
  },
  "slug": "coche-de-pasajeros-bentley-safety-gate-10001028"
 }

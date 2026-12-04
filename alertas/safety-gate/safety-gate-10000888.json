@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Skoda"
    ],
    "modelos": [
-    "Type-approval number: e8*2007/46*0349*00-01",
-    "Type: NW"
+    "Type-approval number: e8*2007/46*0349*00-01, Type: NW"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between February and September 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Skoda: 74D7.",
-   "fechasTexto": "The affected vehicles were manufactured between February and September 2019"
+   "fechasTexto": "The affected vehicles were manufactured between February and September 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Chequia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "FI",
+   "FR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00482/20",
-   "mm:skoda:type-approval-number-e8-2007-46-0349-00-01",
-   "mm:skoda:type-nw"
+   "mm:skoda:type-approval-number-e8-2007-46-0349-00-01-type-nw",
+   "ml:skoda:the-affected-vehicles-were-manufactured-between-february-and-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0eb58d00cbce25ba"
+  "enriquecido": true,
+  "hashContenido": "d2529ceeffeeb970"
  },
  "slug": "coche-de-pasajeros-skoda-safety-gate-10000888"
 }

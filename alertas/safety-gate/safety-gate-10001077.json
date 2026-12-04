@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-19"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "BLOW"
    ],
    "modelos": [
-    "1052#",
-    "PT-4701"
+    "1052#; PT-4701"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Adaptador de enchufe de viaje plano blanco UE — EE.UU.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Blíster de plástico transparente con respaldo de papel."
   }
  ],
  "riesgo": {
@@ -67,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LV",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -94,16 +97,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00604/20",
-   "mm:blow:1052",
-   "mm:blow:pt-4701"
+   "mm:blow:1052-pt-4701"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "faeb0edf5549428a"
+  "enriquecido": true,
+  "hashContenido": "fef80aa937ebd10b"
  },
  "slug": "adaptador-de-viaje-blow-safety-gate-10001077"
 }

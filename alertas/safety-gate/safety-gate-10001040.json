@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-19"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -24,7 +24,8 @@
   {
    "nombre": "12 crayons - Theater Make-up",
    "marcas": [
-    "2008 l, Fantasy MAKE UP"
+    "2008 l",
+    "Fantasy MAKE UP"
    ],
    "modelos": [
     "33005",
@@ -35,7 +36,8 @@
     "4003755025232"
    ],
    "descripcion": "12 lápices de maquillaje para niños de varios colores.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalado en caja de plástico blanco opaco con una cubierta transparente."
   }
  ],
  "riesgo": {
@@ -65,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,16 +89,18 @@
   "claves": [
    "ref:A12/00700/20",
    "ean:4003755025232",
-   "mm:2008-l-fantasy-make-up:33005",
-   "mm:2008-l-fantasy-make-up:art-1-2345-00"
+   "mm:2008-l:33005",
+   "mm:2008-l:art-1-2345-00",
+   "mm:fantasy-make-up:33005",
+   "mm:fantasy-make-up:art-1-2345-00"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "013846d7f4115348"
+  "enriquecido": true,
+  "hashContenido": "8939575d4677a849"
  },
  "slug": "crayones-de-pintura-facial-2008-l-fantasy-make-up-safety-gate-10001040"
 }

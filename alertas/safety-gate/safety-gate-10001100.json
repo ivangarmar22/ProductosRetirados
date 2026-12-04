@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,18 +27,20 @@
     "Seat"
    ],
    "modelos": [
-    "- Model year: 2019 ~ 2020",
+    "- Model year: 2019 ~ 2020.",
     "- Model: KJ1*",
-    "VIN's: from VSSZZZKJZKR213645 to 214086",
-    "from VSSZZZKJZLR013878 to 137063",
-    "e9*2007/46*3134*21",
-    "e9*2007/46*3134*22",
-    "e9*2007/46*3134*23"
+    "VIN's: from VSSZZZKJZKR213645 to 214086; from VSSZZZKJZLR013878 to 137063.",
+    "e9*2007/46*3134*21, e9*2007/46*3134*22, e9*2007/46*3134*23"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 2019 to 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "From 2019 to 2020"
+   "fechasTexto": "From 2019 to 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -68,7 +70,18 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "DK",
+   "FR",
+   "GR",
+   "HR",
+   "NL",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,19 +93,17 @@
    "ref:A12/00625/20",
    "mm:seat:model-year-2019-2020",
    "mm:seat:model-kj1",
-   "mm:seat:vin-s-from-vsszzzkjzkr213645-to-214086",
-   "mm:seat:from-vsszzzkjzlr013878-to-137063",
-   "mm:seat:e9-2007-46-3134-21",
-   "mm:seat:e9-2007-46-3134-22",
-   "mm:seat:e9-2007-46-3134-23"
+   "mm:seat:vin-s-from-vsszzzkjzkr213645-to-214086-from-vsszzzkjzlr013878-to-137063",
+   "mm:seat:e9-2007-46-3134-21-e9-2007-46-3134-22-e9-2007-46-3134-23",
+   "ml:seat:from-2019-to-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "330174c97abb4e81"
+  "enriquecido": true,
+  "hashContenido": "05a5781f6c82a461"
  },
  "slug": "coche-de-pasajeros-seat-safety-gate-10001100"
 }

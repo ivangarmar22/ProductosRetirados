@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-01"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -28,8 +28,7 @@
    ],
    "modelos": [
     "Art. 36-713",
-    "Glossy",
-    "Blank"
+    "Glossy / Blank"
    ],
    "lotes": [
     {
@@ -38,7 +37,8 @@
    ],
    "ean": [],
    "descripcion": "750 ml de laca brillante para superficies.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un contenedor de metal con etiqueta blanca, marrón y negra."
   }
  ],
  "riesgo": {
@@ -84,17 +84,16 @@
   "claves": [
    "ref:A12/00633/20",
    "mm:biltema:art-36-713",
-   "mm:biltema:glossy",
-   "mm:biltema:blank",
+   "mm:biltema:glossy-blank",
    "ml:biltema:201810525-b-18-42"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7ed6780317b28f5c"
+  "enriquecido": true,
+  "hashContenido": "882ffe1f6c50e44b"
  },
  "slug": "laca-biltema-safety-gate-10001044"
 }

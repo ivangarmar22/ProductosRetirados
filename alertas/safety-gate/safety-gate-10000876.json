@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Ahorn Camp"
    ],
    "modelos": [
-    "EC-type approval number: e49*2007/46*0046*00 -*01",
-    "e50*2007/46*0118*09 - *10",
-    "Type: AGR",
-    "ADR"
+    "EC-type approval number: e49*2007/46*0046*00 -*01, e50*2007/46*0118*09 - *10",
+    "Type: AGR, ADR"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "1.9.2016 - 31.8.2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Autocaravana",
-   "fechasTexto": "1.9.2016 - 31.8.2018"
+   "fechasTexto": "1.9.2016 - 31.8.2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00451/20",
-   "mm:ahorn-camp:ec-type-approval-number-e49-2007-46-0046-00-01",
-   "mm:ahorn-camp:e50-2007-46-0118-09-10",
-   "mm:ahorn-camp:type-agr",
-   "mm:ahorn-camp:adr"
+   "mm:ahorn-camp:ec-type-approval-number-e49-2007-46-0046-00-01-e50-2007-46-0118-09-10",
+   "mm:ahorn-camp:type-agr-adr",
+   "ml:ahorn-camp:1-9-2016-31-8-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "52455c65925ca024"
+  "enriquecido": true,
+  "hashContenido": "1ee99cc5cdca82b8"
  },
  "slug": "autocaravana-ahorn-camp-safety-gate-10000876"
 }

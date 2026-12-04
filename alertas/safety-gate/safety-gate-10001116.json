@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-01"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,13 +27,13 @@
     "GREENGATE"
    ],
    "modelos": [
-    "GA01/012S (on the product)",
-    "397 665 (on the label)"
+    "GA01/012S (on the product); 397 665 (on the label)"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Extensión blanca de tres zócalos con un interruptor para un IEC Tipo F y dos enchufes Tipo C.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende sin embalaje."
   }
  ],
  "riesgo": {
@@ -86,16 +86,15 @@
  "dedup": {
   "claves": [
    "ref:A11/00042/20",
-   "mm:greengate:ga01-012s-on-the-product",
-   "mm:greengate:397-665-on-the-label"
+   "mm:greengate:ga01-012s-on-the-product-397-665-on-the-label"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a8693875c99a0eed"
+  "enriquecido": true,
+  "hashContenido": "8d8335cef26f390d"
  },
  "slug": "extension-de-tres-enchufes-con-un-interruptor-greengate-safety-gate-10001116"
 }

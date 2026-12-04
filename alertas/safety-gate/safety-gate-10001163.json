@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46* 2018",
-    "e1*2007/46* 2064",
-    "Types: F1H",
-    "F2GC"
+    "Type-approval numbers: e1*2007/46* 2018, e1*2007/46* 2064",
+    "Types: F1H, F2GC"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 25 January and 12 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 25 January and 12 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 25 January and 12 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00702/20",
-   "mm:bmw:type-approval-numbers-e1-2007-46-2018",
-   "mm:bmw:e1-2007-46-2064",
-   "mm:bmw:types-f1h",
-   "mm:bmw:f2gc"
+   "mm:bmw:type-approval-numbers-e1-2007-46-2018-e1-2007-46-2064",
+   "mm:bmw:types-f1h-f2gc",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-25-january-and-12-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c68c682f3bd39f11"
+  "enriquecido": true,
+  "hashContenido": "d1fb7d4d25d6e3cf"
  },
  "slug": "coche-de-pasajeros-bmw-safety-gate-10001163"
 }

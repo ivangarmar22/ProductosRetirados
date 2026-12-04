@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: e11*2002/24*1511"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 18 June 2012 and 5 October 2016."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta bajo el código de recuperación de Triumph Motorcycles: SRAN574.",
-   "fechasTexto": "The affected vehicles were manufactured between 18 June 2012 and 5 October 2016."
+   "fechasTexto": "The affected vehicles were manufactured between 18 June 2012 and 5 October 2016.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "GR",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00586/20",
-   "mm:triumph-motorcycles:type-approval-number-e11-2002-24-1511"
+   "mm:triumph-motorcycles:type-approval-number-e11-2002-24-1511",
+   "ml:triumph-motorcycles:the-affected-vehicles-were-manufactured-between-18-june-2012-and-5-october-2016"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "87bc7d70c6283719"
+  "enriquecido": true,
+  "hashContenido": "a9d2a047aeff9217"
  },
  "slug": "moto-triumph-motorcycles-safety-gate-10001036"
 }

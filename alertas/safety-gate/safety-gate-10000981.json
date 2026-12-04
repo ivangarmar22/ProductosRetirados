@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46*1827*",
     "Type: CR"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 21 December 2016 and 19 February 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de pasajeros bajo el código de recuperación de VW: 48P1.",
-   "fechasTexto": "The affected vehicles were manufactured between 21 December 2016 and 19 February 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 21 December 2016 and 19 February 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "HU",
+   "IE",
+   "PL",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +87,16 @@
   "claves": [
    "ref:A12/00546/20",
    "mm:vw:type-approval-number-e1-2007-46-1827",
-   "mm:vw:type-cr"
+   "mm:vw:type-cr",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-21-december-2016-and-19-february-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "60a0f076afbf032a"
+  "enriquecido": true,
+  "hashContenido": "64d31c0de2a60fc7"
  },
  "slug": "coche-de-pasajeros-vw-safety-gate-10000981"
 }

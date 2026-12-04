@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-26"
  },
  "categoria": {
   "literal": "Artículos de puericultura y equipamiento infantil",
@@ -31,14 +31,18 @@
    ],
    "lotes": [
     {
-     "numero": "date 11.07.2019 (on the gate)date 15.07.2019 (on the packaging)"
+     "numero": "date 11.07.2019 (on the gate)"
+    },
+    {
+     "numero": "date 15.07.2019 (on the packaging)"
     }
    ],
    "ean": [
     "4751013120037"
    ],
    "descripcion": "Puerta de seguridad de madera embalada en embalaje plástico transparente.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -97,15 +101,16 @@
    "ref:A12/00667/20",
    "ean:4751013120037",
    "mm:troll:saf-sc0299",
-   "ml:troll:date-11-07-2019-on-the-gate-date-15-07-2019-on-the-packaging"
+   "ml:troll:date-11-07-2019-on-the-gate",
+   "ml:troll:date-15-07-2019-on-the-packaging"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "08c3311bf9cfe095"
+  "enriquecido": true,
+  "hashContenido": "a2dda545feeeb43a"
  },
  "slug": "puerta-de-seguridad-para-ninos-troll-safety-gate-10001122"
 }

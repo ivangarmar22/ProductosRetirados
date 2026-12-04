@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-08"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,14 +31,18 @@
    ],
    "lotes": [
     {
-     "numero": "201201Date: 20200324"
+     "numero": "201201"
+    },
+    {
+     "numero": "Date: 20200324"
     }
    ],
    "ean": [
     "6972306630042"
    ],
    "descripcion": "Máscara filtrante protectora respiratoria de la categoría KN95 (EN 149 FFP2), plegada, con pinza nasal y bandas elásticas para asegurarla detrás de las orejas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende solo envuelto en una bolsa de plástico blanco con dibujos y texto en verde."
   }
  ],
  "riesgo": {
@@ -89,15 +93,16 @@
    "ref:A12/00696/20",
    "ean:6972306630042",
    "mm:garry-galaxy:n95",
-   "ml:garry-galaxy:201201date-20200324"
+   "ml:garry-galaxy:201201",
+   "ml:garry-galaxy:date-20200324"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "50e545ace8d815a2"
+  "enriquecido": true,
+  "hashContenido": "db477f46d961256c"
  },
  "slug": "mascara-de-filtro-de-particulas-garry-galaxy-safety-gate-10001204"
 }

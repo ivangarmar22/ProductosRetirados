@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-12"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e2*2007/46*0251*15-16",
     "Type: AG"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "23.9.2019 to 18.12.2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Renault: 0DA5.",
-   "fechasTexto": "23.9.2019 to 18.12.2019"
+   "fechasTexto": "23.9.2019 to 18.12.2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +83,16 @@
   "claves": [
    "ref:A12/00621/20",
    "mm:renault:type-approval-number-e2-2007-46-0251-15-16",
-   "mm:renault:type-ag"
+   "mm:renault:type-ag",
+   "ml:renault:23-9-2019-to-18-12-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b8c15828f15d76c0"
+  "enriquecido": true,
+  "hashContenido": "9dc10db45768f0fa"
  },
  "slug": "coche-de-pasajeros-renault-safety-gate-10001095"
 }

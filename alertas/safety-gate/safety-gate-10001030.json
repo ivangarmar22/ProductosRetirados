@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: e5*2007/46*2019/543*1068*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 16 March and 24 October 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de pasajeros bajo el código LEVC de retirada: CCM n.º 18-2020.",
-   "fechasTexto": "The affected vehicles were manufactured between 16 March and 24 October 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 16 March and 24 October 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00584/20",
-   "mm:levc:type-approval-number-e5-2007-46-2019-543-1068-02"
+   "mm:levc:type-approval-number-e5-2007-46-2019-543-1068-02",
+   "ml:levc:the-affected-vehicles-were-manufactured-between-16-march-and-24-october-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3f74aac42204b4ec"
+  "enriquecido": true,
+  "hashContenido": "d339549ae0eb5d00"
  },
  "slug": "coche-de-pasajeros-levc-safety-gate-10001030"
 }

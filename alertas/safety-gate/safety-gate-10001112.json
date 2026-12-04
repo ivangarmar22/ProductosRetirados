@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-09"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -27,8 +27,7 @@
     "Daddy Baby"
    ],
    "modelos": [
-    "KN95",
-    "FFP2",
+    "KN95 / FFP2",
     "KZ01S50B"
    ],
    "lotes": [],
@@ -36,7 +35,8 @@
     "6938457900045"
    ],
    "descripcion": "Máscara protectora respiratoria de la categoría KN95/FFP2.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón que contiene 50 unidades."
   }
  ],
  "riesgo": {
@@ -66,7 +66,10 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -86,17 +89,16 @@
   "claves": [
    "ref:A12/00617/20",
    "ean:6938457900045",
-   "mm:daddy-baby:kn95",
-   "mm:daddy-baby:ffp2",
+   "mm:daddy-baby:kn95-ffp2",
    "mm:daddy-baby:kz01s50b"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ed2472d0083d5e7b"
+  "enriquecido": true,
+  "hashContenido": "e3d95262ac2ce9c7"
  },
  "slug": "mascara-de-filtro-de-particulas-daddy-baby-safety-gate-10001112"
 }

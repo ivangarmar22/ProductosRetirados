@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e11*2001/116*0244*02",
     "Type: ZB"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 27 May 2004 and 30 August 2006."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de retirada de Dodge: VE4.",
-   "fechasTexto": "The affected vehicles were manufactured between 27 May 2004 and 30 August 2006."
+   "fechasTexto": "The affected vehicles were manufactured between 27 May 2004 and 30 August 2006.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +83,16 @@
   "claves": [
    "ref:A12/00528/20",
    "mm:dodge:type-approval-number-e11-2001-116-0244-02",
-   "mm:dodge:type-zb"
+   "mm:dodge:type-zb",
+   "ml:dodge:the-affected-vehicles-were-manufactured-between-27-may-2004-and-30-august-2006"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ccacd9f887d10b37"
+  "enriquecido": true,
+  "hashContenido": "c7b4fc1b9b431881"
  },
  "slug": "coche-de-pasajeros-dodge-safety-gate-10000916"
 }

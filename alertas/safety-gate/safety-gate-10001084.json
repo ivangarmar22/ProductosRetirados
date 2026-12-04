@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 24 April 2017 and 9 September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Honda: 6HF.",
-   "fechasTexto": "The affected vehicles were manufactured between 24 April 2017 and 9 September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 24 April 2017 and 9 September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00619/20",
-   "mm:honda:type-approval-number-individual-approval"
+   "mm:honda:type-approval-number-individual-approval",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-24-april-2017-and-9-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2e029d644d65d1ae"
+  "enriquecido": true,
+  "hashContenido": "e760a5be3fce5954"
  },
  "slug": "coche-de-pasajeros-honda-safety-gate-10001084"
 }

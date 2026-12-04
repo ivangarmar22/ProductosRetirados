@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e3*2007/46*0044*33",
     "Type: 250"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 24 October and 5 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Fiat: 6274.",
-   "fechasTexto": "The affected vehicles were manufactured between 24 October and 5 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 24 October and 5 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +90,16 @@
   "claves": [
    "ref:A12/00483/20",
    "mm:fiat:type-approval-number-e3-2007-46-0044-33",
-   "mm:fiat:type-250"
+   "mm:fiat:type-250",
+   "ml:fiat:the-affected-vehicles-were-manufactured-between-24-october-and-5-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6ad6e1b0668a9289"
+  "enriquecido": true,
+  "hashContenido": "e9f6f70d0e8b7641"
  },
  "slug": "coche-de-pasajeros-fiat-safety-gate-10000887"
 }

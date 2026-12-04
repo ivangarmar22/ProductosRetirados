@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2001/116*0220*",
     "Type: 7HC"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 July 2019 and 25 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 1 July 2019 and 25 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1 July 2019 and 25 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "IS",
+   "LU",
+   "PL",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +91,16 @@
   "claves": [
    "ref:A12/00749/20",
    "mm:vw:type-approval-number-e1-2001-116-0220",
-   "mm:vw:type-7hc"
+   "mm:vw:type-7hc",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-1-july-2019-and-25-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7b8ecbe5200134bf"
+  "enriquecido": true,
+  "hashContenido": "ecd6767b10d83712"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-vw-safety-gate-10001227"
 }

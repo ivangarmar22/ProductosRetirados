@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,24 +27,18 @@
     "Mercedes- Benz"
    ],
    "modelos": [
-    "Type-approval number: e1 *2007/46*1007*00 to 01",
-    "e1*2007/46*0928*00 to 04",
-    "e1*2007/46*0751*00 to 06",
-    "e1*2007/46*1163*00",
-    "e1*2007/46*0803*00 to 03",
-    "e1*2007/46*0937*00 to 01",
-    "Types: 117",
-    "176",
-    "242",
-    "246",
-    "176 AMG",
-    "231",
-    "231 AMG"
+    "Type-approval number: e1 *2007/46*1007*00 to 01, e1*2007/46*0928*00 to 04, e1*2007/46*0751*00 to 06, e1*2007/46*1163*00, e1*2007/46*0803*00 to 03, e1*2007/46*0937*00 to 01",
+    "Types: 117, 176, 242, 246, 176 AMG, 231, 231 AMG"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between January and June 2013."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros.",
-   "fechasTexto": "The affected vehicles were manufactured between January and June 2013."
+   "fechasTexto": "The affected vehicles were manufactured between January and June 2013.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "NL",
+   "PL",
+   "PT",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -84,27 +93,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00488/20",
-   "mm:mercedes-benz:type-approval-number-e1-2007-46-1007-00-to-01",
-   "mm:mercedes-benz:e1-2007-46-0928-00-to-04",
-   "mm:mercedes-benz:e1-2007-46-0751-00-to-06",
-   "mm:mercedes-benz:e1-2007-46-1163-00",
-   "mm:mercedes-benz:e1-2007-46-0803-00-to-03",
-   "mm:mercedes-benz:e1-2007-46-0937-00-to-01",
-   "mm:mercedes-benz:types-117",
-   "mm:mercedes-benz:176",
-   "mm:mercedes-benz:242",
-   "mm:mercedes-benz:246",
-   "mm:mercedes-benz:176-amg",
-   "mm:mercedes-benz:231",
-   "mm:mercedes-benz:231-amg"
+   "mm:mercedes-benz:type-approval-number-e1-2007-46-1007-00-to-01-e1-2007-46-0928-00-to-04-e1-2007-46-0751-00-to-06-e1-2007-46-1163-00-e1-2007-46-0803-00-to-03-e1-2007-46-0937-00-to-01",
+   "mm:mercedes-benz:types-117-176-242-246-176-amg-231-231-amg",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-january-and-june-2013"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5fb5da8afcb31d50"
+  "enriquecido": true,
+  "hashContenido": "3b61b02492abfcb2"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10000838"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Toyota"
    ],
    "modelos": [
-    "e21*NKS*0101*01",
-    "e2*2007/46*0538*08",
-    "e2*2007/46*0537*10"
+    "e21*NKS*0101*01, e2*2007/46*0538*08, e2*2007/46*0537*10"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "20/08/2019 through 15/10/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Modelo (código de modelo): Proace (Yar).",
-   "fechasTexto": "20/08/2019 through 15/10/2019"
+   "fechasTexto": "20/08/2019 through 15/10/2019",
+   "envase": "Año modelo: 2019."
   }
  ],
  "riesgo": {
@@ -64,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "GR",
+   "HU",
+   "PL",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00448/20",
-   "mm:toyota:e21-nks-0101-01",
-   "mm:toyota:e2-2007-46-0538-08",
-   "mm:toyota:e2-2007-46-0537-10"
+   "mm:toyota:e21-nks-0101-01-e2-2007-46-0538-08-e2-2007-46-0537-10",
+   "ml:toyota:20-08-2019-through-15-10-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "89096fc9cc712c64"
+  "enriquecido": true,
+  "hashContenido": "ea520b8fd41c6c94"
  },
  "slug": "vehiculo-ligero-de-pasajeros-toyota-safety-gate-10000889"
 }

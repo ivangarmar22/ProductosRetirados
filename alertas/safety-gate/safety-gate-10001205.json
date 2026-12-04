@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Solaris"
    ],
    "modelos": [
-    "Models: URBINO 18",
-    "URBINO 12H",
-    "URBINO 12",
-    "URBINO 15",
-    "Type-approval numbers: e8*2007/46*0007*",
-    "e8*2007/46*0023*",
-    "e8*2007/46*0008*",
-    "e8*2007/46*0021*"
+    "Models: URBINO 18, URBINO 12H, URBINO 12, URBINO 15",
+    "Type-approval numbers: e8*2007/46*0007*, e8*2007/46*0023*, e8*2007/46*0008*, e8*2007/46*0021*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "June 2014 to September 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "June 2014 to September 2019"
+   "fechasTexto": "June 2014 to September 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +81,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00712/20",
-   "mm:solaris:models-urbino-18",
-   "mm:solaris:urbino-12h",
-   "mm:solaris:urbino-12",
-   "mm:solaris:urbino-15",
-   "mm:solaris:type-approval-numbers-e8-2007-46-0007",
-   "mm:solaris:e8-2007-46-0023",
-   "mm:solaris:e8-2007-46-0008",
-   "mm:solaris:e8-2007-46-0021"
+   "mm:solaris:models-urbino-18-urbino-12h-urbino-12-urbino-15",
+   "mm:solaris:type-approval-numbers-e8-2007-46-0007-e8-2007-46-0023-e8-2007-46-0008-e8-2007-46-0021",
+   "ml:solaris:june-2014-to-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8437e51957ce9ea8"
+  "enriquecido": true,
+  "hashContenido": "9f8cc9390b8d07a1"
  },
  "slug": "autobus-solaris-safety-gate-10001205"
 }

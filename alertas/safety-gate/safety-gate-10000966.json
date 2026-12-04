@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1 * 2001/116 * 0350 *",
     "Type: 4L"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between January 2015 and February 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Audi: 36A1.",
-   "fechasTexto": "The affected vehicles were manufactured between January 2015 and February 2019."
+   "fechasTexto": "The affected vehicles were manufactured between January 2015 and February 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +94,16 @@
   "claves": [
    "ref:A12/00547/20",
    "mm:audi:type-approval-number-e1-2001-116-0350",
-   "mm:audi:type-4l"
+   "mm:audi:type-4l",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-january-2015-and-february-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e20e9ab0cb2ccc8e"
+  "enriquecido": true,
+  "hashContenido": "c3116558d2f8eee6"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10000966"
 }

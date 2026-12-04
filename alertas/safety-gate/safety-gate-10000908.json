@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,18 @@
     "Honda"
    ],
    "modelos": [
-    "Accord (1998100026310000)",
-    "Civic (1996100011800000",
-    "1996100011830003",
-    "1996100011860006",
-    "1996100011920000)",
-    "CR-V (1997100014740001",
-    "1997100014780005",
-    "1997100014730000",
-    "1997100014770004)",
-    "Integra (1997100042790000)",
-    "Logo (1998100038300000",
-    "1998100038310001)",
-    "Shuttle (1998100007010000",
-    "1998100007020001)"
+    "Accord (1998100026310000), Civic (1996100011800000, 1996100011830003, 1996100011860006, 1996100011920000), CR-V (1997100014740001, 1997100014780005, 1997100014730000, 1997100014770004);",
+    "Integra (1997100042790000), Logo (1998100038300000, 1998100038310001), Shuttle (1998100007010000, 1998100007020001)."
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1996 and 2000."
+    }
+   ],
    "ean": [],
    "descripcion": "Países de producción: Japón (CR-V, Integra, Logo, Shuttle), Reino Unido (Accord), Civic (Estados Unidos). Código de modelo: Accord (CH159), Civic (EJ819, EJ619, EJ617), CR-V (RD174, RD175, RD184, RD185), Integra (DC231), Logo (GA335, GA345), Shuttle (RA382, RA383);",
-   "fechasTexto": "The affected vehicles were manufactured between 1996 and 2000."
+   "fechasTexto": "The affected vehicles were manufactured between 1996 and 2000.",
+   "envase": "Año del modelo: Acuerdo (1998-2000), Civic (1996-2000), CR-V (1997-2000), Integra (2000), Logo (1999), Shuttle (1998-1999)."
   }
  ],
  "riesgo": {
@@ -76,7 +69,20 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -86,28 +92,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00544/20",
-   "mm:honda:accord-1998100026310000",
-   "mm:honda:civic-1996100011800000",
-   "mm:honda:1996100011830003",
-   "mm:honda:1996100011860006",
-   "mm:honda:1996100011920000",
-   "mm:honda:cr-v-1997100014740001",
-   "mm:honda:1997100014780005",
-   "mm:honda:1997100014730000",
-   "mm:honda:1997100014770004",
-   "mm:honda:integra-1997100042790000",
-   "mm:honda:logo-1998100038300000",
-   "mm:honda:1998100038310001",
-   "mm:honda:shuttle-1998100007010000",
-   "mm:honda:1998100007020001"
+   "mm:honda:accord-1998100026310000-civic-1996100011800000-1996100011830003-1996100011860006-1996100011920000-cr-v-1997100014740001-1997100014780005-1997100014730000-1997100014770004",
+   "mm:honda:integra-1997100042790000-logo-1998100038300000-1998100038310001-shuttle-1998100007010000-1998100007020001",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-1996-and-2000"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "03991a6d070aa8c0"
+  "enriquecido": true,
+  "hashContenido": "314652b9519b6f1d"
  },
  "slug": "coche-de-pasajeros-honda-safety-gate-10000908"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,23 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*168/2013*00009*",
-    "e1*168/2013*00071*",
-    "e1*168/2013*00093*",
-    "e1*168/2013*00094*",
-    "e1*168/2013*00010*",
-    "e1*168/2013*00011*",
-    "Types: 1N12",
-    "1G13",
-    "1T13",
-    "1R13",
-    "2T16",
-    "2T16r"
+    "Type-approval numbers: e1*168/2013*00009*, e1*168/2013*00071*, e1*168/2013*00093*, e1*168/2013*00094*, e1*168/2013*00010*, e1*168/2013*00011*",
+    "Types: 1N12, 1G13, 1T13, 1R13, 2T16, 2T16r"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 31 October 2019 and 30 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 31 October 2019 and 30 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 31 October 2019 and 30 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "IE",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,26 +87,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00687/20",
-   "mm:bmw:type-approval-numbers-e1-168-2013-00009",
-   "mm:bmw:e1-168-2013-00071",
-   "mm:bmw:e1-168-2013-00093",
-   "mm:bmw:e1-168-2013-00094",
-   "mm:bmw:e1-168-2013-00010",
-   "mm:bmw:e1-168-2013-00011",
-   "mm:bmw:types-1n12",
-   "mm:bmw:1g13",
-   "mm:bmw:1t13",
-   "mm:bmw:1r13",
-   "mm:bmw:2t16",
-   "mm:bmw:2t16r"
+   "mm:bmw:type-approval-numbers-e1-168-2013-00009-e1-168-2013-00071-e1-168-2013-00093-e1-168-2013-00094-e1-168-2013-00010-e1-168-2013-00011",
+   "mm:bmw:types-1n12-1g13-1t13-1r13-2t16-2t16r",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-31-october-2019-and-30-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a7688a8431619679"
+  "enriquecido": true,
+  "hashContenido": "badab530b310a17d"
  },
  "slug": "moto-bmw-safety-gate-10001171"
 }

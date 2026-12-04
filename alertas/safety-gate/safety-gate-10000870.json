@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e1*2007/46*1005*15"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "20/05/2019 to 10/10/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo comercial ligero",
-   "fechasTexto": "20/05/2019 to 10/10/2019"
+   "fechasTexto": "20/05/2019 to 10/10/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Turquía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "IE",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00508/20",
-   "mm:ford:e1-2007-46-1005-15"
+   "mm:ford:e1-2007-46-1005-15",
+   "ml:ford:20-05-2019-to-10-10-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d65115068a4c08aa"
+  "enriquecido": true,
+  "hashContenido": "65579b4dfd81eb05"
  },
  "slug": "vehiculo-comercial-ligero-ford-safety-gate-10000870"
 }

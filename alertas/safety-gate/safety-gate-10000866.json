@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "Dacia"
    ],
    "modelos": [
-    "Type-approval number: e2*2001/116*0323*48-*51",
-    "e2*2007/46*0013*16-*20",
+    "Type-approval number: e2*2001/116*0323*48-*51, e2*2007/46*0013*16-*20",
     "Type: SR"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 November 2018 and 29 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de pasajeros bajo el código Dacia de recuperación: 0D8D.",
-   "fechasTexto": "The affected vehicles were manufactured between 26 November 2018 and 29 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 26 November 2018 and 29 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Rumanía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "HR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00464/20",
-   "mm:dacia:type-approval-number-e2-2001-116-0323-48-51",
-   "mm:dacia:e2-2007-46-0013-16-20",
-   "mm:dacia:type-sr"
+   "mm:dacia:type-approval-number-e2-2001-116-0323-48-51-e2-2007-46-0013-16-20",
+   "mm:dacia:type-sr",
+   "ml:dacia:the-affected-vehicles-were-manufactured-between-26-november-2018-and-29-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1057e419c403f7f6"
+  "enriquecido": true,
+  "hashContenido": "c32b16d765f88b82"
  },
  "slug": "coche-de-pasajeros-dacia-safety-gate-10000866"
 }

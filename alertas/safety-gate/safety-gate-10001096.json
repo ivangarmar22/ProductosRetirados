@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-01"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,15 +29,13 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "Batch numbers: 3615"
-    },
-    {
-     "numero": "4716 and 2517"
+     "numero": "Batch numbers: 3615, 4716 and 2517"
     }
    ],
    "ean": [],
    "descripcion": "3 ml de solución de manicura francesa.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Bolígrafo de plástico negro con fieltro blanco y gorra negra, embalado en una caja de cartón negro. También se vendió en línea."
   }
  ],
  "riesgo": {
@@ -95,16 +93,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00659/20",
-   "ml:adopt:batch-numbers-3615",
-   "ml:adopt:4716-and-2517"
+   "ml:adopt:batch-numbers-3615-4716-and-2517"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e6dd6cbacb8c5fe1"
+  "enriquecido": true,
+  "hashContenido": "9b194faa94a839c9"
  },
  "slug": "pluma-de-manicura-adopt-safety-gate-10001096"
 }

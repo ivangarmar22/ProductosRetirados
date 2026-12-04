@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,22 +27,19 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Model series: BR 213",
-    "238",
-    "257",
-    "Type-approval numbers: e1*2001/116*0501*24-44",
-    "e1*2007/46*1560*03-17",
-    "e1*2007/46*1666*06-15",
-    "e1*2007/46*1818*00-08",
-    "Types: 212",
-    "R1ES",
-    "R1EC",
-    "R1ECLS"
+    "Model series: BR 213, 238, 257",
+    "Type-approval numbers: e1*2001/116*0501*24-44, e1*2007/46*1560*03-17, e1*2007/46*1666*06-15, e1*2007/46*1818*00-08",
+    "Types: 212, R1ES, R1EC, R1ECLS"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "3/7/2015 to 4/10/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos equipados con motores diésel bajo el código de recuperación Mercedes-Benz: 1590007.",
-   "fechasTexto": "3/7/2015 to 4/10/2019"
+   "fechasTexto": "3/7/2015 to 4/10/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,7 +69,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -82,25 +94,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00618/20",
-   "mm:mercedes-benz:model-series-br-213",
-   "mm:mercedes-benz:238",
-   "mm:mercedes-benz:257",
-   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0501-24-44",
-   "mm:mercedes-benz:e1-2007-46-1560-03-17",
-   "mm:mercedes-benz:e1-2007-46-1666-06-15",
-   "mm:mercedes-benz:e1-2007-46-1818-00-08",
-   "mm:mercedes-benz:types-212",
-   "mm:mercedes-benz:r1es",
-   "mm:mercedes-benz:r1ec",
-   "mm:mercedes-benz:r1ecls"
+   "mm:mercedes-benz:model-series-br-213-238-257",
+   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0501-24-44-e1-2007-46-1560-03-17-e1-2007-46-1666-06-15-e1-2007-46-1818-00-08",
+   "mm:mercedes-benz:types-212-r1es-r1ec-r1ecls",
+   "ml:mercedes-benz:3-7-2015-to-4-10-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f0ce376f7dcc6838"
+  "enriquecido": true,
+  "hashContenido": "17d86a6a3e493da0"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001068"
 }

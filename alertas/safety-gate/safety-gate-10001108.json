@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Indian Motorcycle"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "06/06/2013 to 30/05/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Moto",
-   "fechasTexto": "06/06/2013 to 30/05/2019"
+   "fechasTexto": "06/06/2013 to 30/05/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -60,7 +65,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "GR",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -69,15 +78,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/00622/20"
+   "ref:A12/00622/20",
+   "ml:indian-motorcycle:06-06-2013-to-30-05-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8f5567372573f144"
+  "enriquecido": true,
+  "hashContenido": "54d25510d80f02e3"
  },
  "slug": "moto-indian-motorcycle-safety-gate-10001108"
 }

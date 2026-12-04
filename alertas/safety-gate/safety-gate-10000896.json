@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Carado"
    ],
    "modelos": [
-    "Type approval number: e1*2007/46*1973",
-    "Type: CVF2"
+    "Type approval number: e1*2007/46*1973, Type: CVF2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "May 2019 to November 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Autocaravana",
-   "fechasTexto": "May 2019 to November 2019"
+   "fechasTexto": "May 2019 to November 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00467/20",
-   "mm:carado:type-approval-number-e1-2007-46-1973",
-   "mm:carado:type-cvf2"
+   "mm:carado:type-approval-number-e1-2007-46-1973-type-cvf2",
+   "ml:carado:may-2019-to-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "41a5180cc143ad8b"
+  "enriquecido": true,
+  "hashContenido": "26b3ded0b8d6c4ce"
  },
  "slug": "autocaravana-carado-safety-gate-10000896"
 }

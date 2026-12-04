@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type approval number: e13*2007/46*1985*",
     "Type: C1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Between 20 May 2019 and 21 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "Between 20 May 2019 and 21 June 2019."
+   "fechasTexto": "Between 20 May 2019 and 21 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,24 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +96,16 @@
   "claves": [
    "ref:A12/00626/20",
    "mm:vw:type-approval-number-e13-2007-46-1985",
-   "mm:vw:type-c1"
+   "mm:vw:type-c1",
+   "ml:vw:between-20-may-2019-and-21-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "04d7b3711baed843"
+  "enriquecido": true,
+  "hashContenido": "3b4f619b96035c21"
  },
  "slug": "coche-de-pasajeros-vw-safety-gate-10001103"
 }

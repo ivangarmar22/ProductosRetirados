@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Yamaha"
    ],
    "modelos": [
-    "Type-approval number: e13*168/2013*00047",
-    "Type: SJ14"
+    "Type-approval number: e13*168/2013*00047, Type: SJ14"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2017 and 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta bajo el código de recuperación Yamaha: XP530A.",
-   "fechasTexto": "The affected vehicles were manufactured between 2017 and 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 2017 and 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00673/20",
-   "mm:yamaha:type-approval-number-e13-168-2013-00047",
-   "mm:yamaha:type-sj14"
+   "mm:yamaha:type-approval-number-e13-168-2013-00047-type-sj14",
+   "ml:yamaha:the-affected-vehicles-were-manufactured-between-2017-and-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a0b33e6fc63ecfb1"
+  "enriquecido": true,
+  "hashContenido": "f176d88e004144ec"
  },
  "slug": "moto-yamaha-safety-gate-10001131"
 }

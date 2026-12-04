@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-09"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "General XP 1000: Model Year 2020",
     "Ranger XP 1000 and General 1000: Model Year 2019-2020"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "19/07/2018 to 26/02/2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo todo terreno",
-   "fechasTexto": "19/07/2018 to 26/02/2020"
+   "fechasTexto": "19/07/2018 to 26/02/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "GR",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +84,16 @@
   "claves": [
    "ref:A12/00597/20",
    "mm:polaris:general-xp-1000-model-year-2020",
-   "mm:polaris:ranger-xp-1000-and-general-1000-model-year-2019-2020"
+   "mm:polaris:ranger-xp-1000-and-general-1000-model-year-2019-2020",
+   "ml:polaris:19-07-2018-to-26-02-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1a9634c2a0d976d7"
+  "enriquecido": true,
+  "hashContenido": "e65d45fdca466df4"
  },
  "slug": "vehiculo-todo-terreno-polaris-safety-gate-10001073"
 }

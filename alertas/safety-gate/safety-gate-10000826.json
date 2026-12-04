@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,18 @@
    "modelos": [
     "Model code: BP and DM"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "25 April 2019 - 19 October 2019 for CX-30 (DM)"
+    },
+    {
+     "numero": "6 November 2018 - 19 October 2019 for Mazda 3 (BP)"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "25 April 2019 - 19 October 2019 for CX-30 (DM)6 November 2018 - 19 October 2019 for Mazda 3 (BP)"
+   "fechasTexto": "25 April 2019 - 19 October 2019 for CX-30 (DM)6 November 2018 - 19 October 2019 for Mazda 3 (BP)",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +70,21 @@
   "ccaa": [],
   "paisNotificante": "Rumanía",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE",
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00491/20",
-   "mm:mazda:model-code-bp-and-dm"
+   "mm:mazda:model-code-bp-and-dm",
+   "ml:mazda:25-april-2019-19-october-2019-for-cx-30-dm",
+   "ml:mazda:6-november-2018-19-october-2019-for-mazda-3-bp"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6d1286e9cec1480d"
+  "enriquecido": true,
+  "hashContenido": "50bb1c6f6333d653"
  },
  "slug": "coche-de-pasajeros-mazda-safety-gate-10000826"
 }

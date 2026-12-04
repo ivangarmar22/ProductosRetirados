@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-12-06"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,20 @@
     "Subaru"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0438*03",
-    "e1*2001/116*0438***",
-    "e1*2001/116*0228*10"
+    "Type-approval numbers: e1*2001/116*0438*03, e1*2001/116*0438***, e1*2001/116*0228*10"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2008 and 2010 (Impreza)"
+    },
+    {
+     "numero": "between 2004 and 2009 (Legacy, Outback)"
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Subaru: SRT239.",
-   "fechasTexto": "The affected vehicles were manufactured between 2008 and 2010 (Impreza) between 2004 and 2009 (Legacy, Outback)"
+   "fechasTexto": "The affected vehicles were manufactured between 2008 and 2010 (Impreza) between 2004 and 2009 (Legacy, Outback)",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +70,16 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "GR",
+   "IE",
+   "LU",
+   "NL",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,17 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00601/20",
-   "mm:subaru:type-approval-numbers-e1-2001-116-0438-03",
-   "mm:subaru:e1-2001-116-0438",
-   "mm:subaru:e1-2001-116-0228-10"
+   "mm:subaru:type-approval-numbers-e1-2001-116-0438-03-e1-2001-116-0438-e1-2001-116-0228-10",
+   "ml:subaru:the-affected-vehicles-were-manufactured-between-2008-and-2010-impreza",
+   "ml:subaru:between-2004-and-2009-legacy-outback"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8d55187613c7d003"
+  "enriquecido": true,
+  "hashContenido": "d370dd920aedf3ef"
  },
  "slug": "coche-de-pasajeros-subaru-safety-gate-10001059"
 }

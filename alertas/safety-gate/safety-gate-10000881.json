@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-23"
  },
  "categoria": {
   "literal": "Joyería y bisutería",
@@ -25,10 +25,8 @@
    "nombre": "Armband",
    "marcas": [],
    "modelos": [
-    "1058144-P36703",
-    "season 217",
-    "Art.1058144 WGR 592",
-    "colour: silver"
+    "1058144-P36703, season 217,",
+    "Art.1058144 WGR 592, colour: silver"
    ],
    "lotes": [
     {
@@ -37,7 +35,8 @@
    ],
    "ean": [],
    "descripcion": "Juego de tres pulseras de color plateado. Un brazalete sin parte decorativa, dos con una parte decorativa.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Las pulseras están unidas a un soporte de plástico."
   }
  ],
  "riesgo": {
@@ -67,7 +66,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,11 +91,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1b8f779e73823771"
+  "enriquecido": true,
+  "hashContenido": "df826a0a421615e7"
  },
  "slug": "brazalete-armband-safety-gate-10000881"
 }

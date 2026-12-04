@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-09"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -27,15 +27,15 @@
     "Likelove"
    ],
    "modelos": [
-    "KN95",
-    "FFP2"
+    "KN95 / FFP2"
    ],
    "lotes": [],
    "ean": [
     "6972761491073"
    ],
    "descripcion": "Máscara protectora respiratoria de la categoría KN95/FFP2.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón que contiene 50 unidades."
   }
  ],
  "riesgo": {
@@ -65,7 +65,9 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,16 +91,15 @@
   "claves": [
    "ref:A12/00614/20",
    "ean:6972761491073",
-   "mm:likelove:kn95",
-   "mm:likelove:ffp2"
+   "mm:likelove:kn95-ffp2"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "adfe329a2e269ff5"
+  "enriquecido": true,
+  "hashContenido": "a1dc9bbb941e2914"
  },
  "slug": "mascara-de-filtro-de-particulas-likelove-safety-gate-10001111"
 }

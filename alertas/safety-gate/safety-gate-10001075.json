@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Individual type approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "29/11/2017 to 15/10/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros/camión de recogida.",
-   "fechasTexto": "29/11/2017 to 15/10/2019"
+   "fechasTexto": "29/11/2017 to 15/10/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Sudáfrica",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00593/20",
-   "mm:ford:individual-type-approval"
+   "mm:ford:individual-type-approval",
+   "ml:ford:29-11-2017-to-15-10-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3582f85d8f400ff7"
+  "enriquecido": true,
+  "hashContenido": "6b5050623d0e942e"
  },
  "slug": "coche-de-pasajeros-camion-de-recogida-ford-safety-gate-10001075"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-06-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,18 @@
     "Iveco"
    ],
    "modelos": [
-    "Models: AA3C",
-    "2B3C",
-    "BA3C",
-    "2Y3C",
-    "AB3C",
-    "Type-approval numbers: e3*2007/46*0104*14-*15",
-    "e3*2007/46*0133*11-*12",
-    "e3*2007/46*0135*12-*15",
-    "e3*2007/46*0136*17-*18",
-    "e3*2007/46*0137*13-*14"
+    "Models: AA3C, 2B3C, BA3C, 2Y3C, AB3C",
+    "Type-approval numbers: e3*2007/46*0104*14-*15, e3*2007/46*0133*11-*12, e3*2007/46*0135*12-*15, e3*2007/46*0136*17-*18, e3*2007/46*0137*13-*14"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Produced in 2018 and 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "Produced in 2018 and 2019"
+   "fechasTexto": "Produced in 2018 and 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -81,24 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00612/20",
-   "mm:iveco:models-aa3c",
-   "mm:iveco:2b3c",
-   "mm:iveco:ba3c",
-   "mm:iveco:2y3c",
-   "mm:iveco:ab3c",
-   "mm:iveco:type-approval-numbers-e3-2007-46-0104-14-15",
-   "mm:iveco:e3-2007-46-0133-11-12",
-   "mm:iveco:e3-2007-46-0135-12-15",
-   "mm:iveco:e3-2007-46-0136-17-18",
-   "mm:iveco:e3-2007-46-0137-13-14"
+   "mm:iveco:models-aa3c-2b3c-ba3c-2y3c-ab3c",
+   "mm:iveco:type-approval-numbers-e3-2007-46-0104-14-15-e3-2007-46-0133-11-12-e3-2007-46-0135-12-15-e3-2007-46-0136-17-18-e3-2007-46-0137-13-14",
+   "ml:iveco:produced-in-2018-and-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "eacc4a3b7456e21f"
+  "enriquecido": true,
+  "hashContenido": "f20c11b073aecd63"
  },
  "slug": "camion-iveco-safety-gate-10001071"
 }

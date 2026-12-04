@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46* 0361*",
     "Type: M5/M6"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 August 2012 and 27 September 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de BMW: 0063700100.",
-   "fechasTexto": "The affected vehicles were manufactured between 9 August 2012 and 27 September 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 9 August 2012 and 27 September 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +95,16 @@
   "claves": [
    "ref:A12/00545/20",
    "mm:bmw:type-approval-number-e1-2007-46-0361",
-   "mm:bmw:type-m5-m6"
+   "mm:bmw:type-m5-m6",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-9-august-2012-and-27-september-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4edae0259f348f60"
+  "enriquecido": true,
+  "hashContenido": "9b89880de89bbc72"
  },
  "slug": "coche-de-pasajeros-bmw-safety-gate-10000909"
 }

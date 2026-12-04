@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,10 +27,15 @@
     "Indian Motorcycle"
    ],
    "modelos": [],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 6 June 2013 and 30 June 2014."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta bajo el código de recuperación de Indian Motorcycle: I-19-02-A.",
-   "fechasTexto": "The affected vehicles were manufactured between 6 June 2013 and 30 June 2014."
+   "fechasTexto": "The affected vehicles were manufactured between 6 June 2013 and 30 June 2014.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -60,7 +65,10 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "GR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -69,15 +77,16 @@
  "documentos": [],
  "dedup": {
   "claves": [
-   "ref:A12/00630/20"
+   "ref:A12/00630/20",
+   "ml:indian-motorcycle:the-affected-vehicles-were-manufactured-between-6-june-2013-and-30-june-2014"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "26b08702dd6c8600"
+  "enriquecido": true,
+  "hashContenido": "28399fd547cc468e"
  },
  "slug": "moto-indian-motorcycle-safety-gate-10001032"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0307*",
-    "e1*2007/46*1725*",
-    "Types: 3C",
-    "3H"
+    "Type-approval numbers: e1*2001/116*0307*, e1*2007/46*1725*",
+    "Types: 3C, 3H"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between14 February 2018 and 4 July 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between14 February 2018 and 4 July 2019."
+   "fechasTexto": "The affected vehicles were manufactured between14 February 2018 and 4 July 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +93,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00701/20",
-   "mm:vw:type-approval-numbers-e1-2001-116-0307",
-   "mm:vw:e1-2007-46-1725",
-   "mm:vw:types-3c"
+   "mm:vw:type-approval-numbers-e1-2001-116-0307-e1-2007-46-1725",
+   "mm:vw:types-3c-3h",
+   "ml:vw:the-affected-vehicles-were-manufactured-between14-february-2018-and-4-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "682b4a3d1b0e8045"
+  "enriquecido": true,
+  "hashContenido": "e1fd99505f8688ad"
  },
  "slug": "coche-de-pasajeros-vw-safety-gate-10001159"
 }

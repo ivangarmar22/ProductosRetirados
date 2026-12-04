@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-06"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: E11 75R-004057"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "8.4.2018 to 1.6.2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Neumáticos bajo el código de recuperación Avon: 174.",
-   "fechasTexto": "8.4.2018 to 1.6.2019"
+   "fechasTexto": "8.4.2018 to 1.6.2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00480/20",
-   "mm:avon:type-approval-number-e11-75r-004057"
+   "mm:avon:type-approval-number-e11-75r-004057",
+   "ml:avon:8-4-2018-to-1-6-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6fdd0e07fb428813"
+  "enriquecido": true,
+  "hashContenido": "fd2b4716d41021a0"
  },
  "slug": "neumatico-de-motocicleta-avon-safety-gate-10000829"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval number: e1*2001/116*0431*38",
-    "Type: 204"
+    "Type-approval number: e1*2001/116*0431*38, Type: 204"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 13 November 2015 and 27 January 2016"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos C-Class AMG Coupé/Cabriolet (BR 205) bajo el código de recuperación Mercedes-Benz: 3295024.",
-   "fechasTexto": "The affected vehicles were manufactured between 13 November 2015 and 27 January 2016"
+   "fechasTexto": "The affected vehicles were manufactured between 13 November 2015 and 27 January 2016",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00481/20",
-   "mm:mercedes-benz:type-approval-number-e1-2001-116-0431-38",
-   "mm:mercedes-benz:type-204"
+   "mm:mercedes-benz:type-approval-number-e1-2001-116-0431-38-type-204",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-13-november-2015-and-27-january-2016"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a21ec6af2d9a2a2f"
+  "enriquecido": true,
+  "hashContenido": "28c948b8acdafc87"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10000898"
 }

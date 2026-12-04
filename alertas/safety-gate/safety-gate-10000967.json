@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-18"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,23 +27,20 @@
     "Volvo"
    ],
    "modelos": [
-    "Chassis: 0390005 - 0429243",
-    "0346002 - 0377263",
-    "0285002 - 0347834",
-    "0270003 - 0406012",
-    "0090000 - 0126485",
+    "Chassis: 0390005 - 0429243 , 0346002 - 0377263, 0285002 - 0347834 , 0270003 - 0406012, 0090000 - 0126485",
     "Model year: 2016 - 2017",
-    "Types: 134",
-    "135",
-    "155",
-    "525",
-    "526",
+    "Types: 134, 135, 155, 525, 526",
     "Vehicles equipped with four-cylinder diesel engine D4204T20 (78) and D4204T9 (79)"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2016 and 2017"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "2016 and 2017"
+   "fechasTexto": "2016 and 2017",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +72,25 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "MT",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,26 +100,19 @@
  "dedup": {
   "claves": [
    "ref:A12/00538/20",
-   "mm:volvo:chassis-0390005-0429243",
-   "mm:volvo:0346002-0377263",
-   "mm:volvo:0285002-0347834",
-   "mm:volvo:0270003-0406012",
-   "mm:volvo:0090000-0126485",
+   "mm:volvo:chassis-0390005-0429243-0346002-0377263-0285002-0347834-0270003-0406012-0090000-0126485",
    "mm:volvo:model-year-2016-2017",
-   "mm:volvo:types-134",
-   "mm:volvo:135",
-   "mm:volvo:155",
-   "mm:volvo:525",
-   "mm:volvo:526",
-   "mm:volvo:vehicles-equipped-with-four-cylinder-diesel-engine-d4204t20-78-and-d4204t9-79"
+   "mm:volvo:types-134-135-155-525-526",
+   "mm:volvo:vehicles-equipped-with-four-cylinder-diesel-engine-d4204t20-78-and-d4204t9-79",
+   "ml:volvo:2016-and-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "014e7432fc94ab17"
+  "enriquecido": true,
+  "hashContenido": "d1e5f21a20f04595"
  },
  "slug": "coche-de-pasajeros-volvo-safety-gate-10000967"
 }

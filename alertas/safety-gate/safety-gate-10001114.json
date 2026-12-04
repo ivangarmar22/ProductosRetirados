@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,13 +28,18 @@
    ],
    "modelos": [
     "Sales description: Audi A6 Limousine TFSI e",
-    "Type-approval number: e1 * 2007/46 * 1801 * .",
+    "Type-approval number: e1 * 2007/46 * 1801 * ..",
     "Type: F2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between November 2019 and January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Audi: 72K2.",
-   "fechasTexto": "The affected vehicles were manufactured between November 2019 and January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between November 2019 and January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "IE",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +86,16 @@
    "ref:A12/00640/20",
    "mm:audi:sales-description-audi-a6-limousine-tfsi-e",
    "mm:audi:type-approval-number-e1-2007-46-1801",
-   "mm:audi:type-f2"
+   "mm:audi:type-f2",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-november-2019-and-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7b9c2d2398a3473b"
+  "enriquecido": true,
+  "hashContenido": "782ff715434dd40d"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10001114"
 }

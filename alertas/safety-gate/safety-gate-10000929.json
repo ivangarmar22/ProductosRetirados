@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-03"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -29,12 +29,19 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "Expiration date 10/04/2021Lot 10/04/18Prod. 11/04/2018"
+     "numero": "Expiration date 10/04/2021"
+    },
+    {
+     "numero": "Lot 10/04/18"
+    },
+    {
+     "numero": "Prod. 11/04/2018"
     }
    ],
    "ean": [],
    "descripcion": "30 ml de tinta de tatuaje violeta.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico transparente con boquilla dosificadora y tapón de tornillo."
   }
  ],
  "riesgo": {
@@ -83,15 +90,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00509/20",
-   "ml:eternal-ink:expiration-date-10-04-2021lot-10-04-18prod-11-04-2018"
+   "ml:eternal-ink:expiration-date-10-04-2021",
+   "ml:eternal-ink:lot-10-04-18",
+   "ml:eternal-ink:prod-11-04-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "857a682c161a79aa"
+  "enriquecido": true,
+  "hashContenido": "d75c5f81a04ad1bf"
  },
  "slug": "tinta-de-tatuaje-eternal-ink-safety-gate-10000929"
 }

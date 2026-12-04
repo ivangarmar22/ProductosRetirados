@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-14"
  },
  "categoria": {
   "literal": "Equipos de alumbrado",
@@ -27,57 +27,21 @@
     "Sylvania"
    ],
    "modelos": [
-    "Black: 0005423",
-    "0005425",
-    "0005427",
-    "0005429",
-    "0005431",
-    "0005433",
-    "White: 0005422",
-    "0005424",
-    "0005426",
-    "0005428",
-    "0005430",
-    "0005432"
+    "Black: 0005423, 0005425, 0005427, 0005429, 0005431, 0005433",
+    "White: 0005422, 0005424, 0005426, 0005428, 0005430, 0005432"
    ],
    "lotes": [
     {
-     "numero": "Black: 5410288054230"
+     "numero": "Black: 5410288054230, 5410288054254, 5410288054278, 5410288054292, 5410288054315, 5410288054339"
     },
     {
-     "numero": "5410288054254"
-    },
-    {
-     "numero": "5410288054278"
-    },
-    {
-     "numero": "5410288054292"
-    },
-    {
-     "numero": "5410288054315"
-    },
-    {
-     "numero": "5410288054339White: 5410288054223"
-    },
-    {
-     "numero": "5410288054247"
-    },
-    {
-     "numero": "5410288054261"
-    },
-    {
-     "numero": "5410288054285"
-    },
-    {
-     "numero": "5410288054308"
-    },
-    {
-     "numero": "5410288054322"
+     "numero": "White: 5410288054223, 5410288054247, 5410288054261, 5410288054285, 5410288054308, 5410288054322"
     }
    ],
    "ean": [],
    "descripcion": "Foco direccional led de la clase I de la pared/techo interior para montaje en pista, con hasta 5000 lúmenes y un consumo de energía de hasta 54 vatios. El producto viene en carcasa en blanco o negro y puede emitir luz blanca en 3000 K o 4000 K.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -119,7 +83,9 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "GR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -146,37 +112,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00663/20",
-   "mm:sylvania:black-0005423",
-   "mm:sylvania:0005425",
-   "mm:sylvania:0005427",
-   "mm:sylvania:0005429",
-   "mm:sylvania:0005431",
-   "mm:sylvania:0005433",
-   "mm:sylvania:white-0005422",
-   "mm:sylvania:0005424",
-   "mm:sylvania:0005426",
-   "mm:sylvania:0005428",
-   "mm:sylvania:0005430",
-   "mm:sylvania:0005432",
-   "ml:sylvania:black-5410288054230",
-   "ml:sylvania:5410288054254",
-   "ml:sylvania:5410288054278",
-   "ml:sylvania:5410288054292",
-   "ml:sylvania:5410288054315",
-   "ml:sylvania:5410288054339white-5410288054223",
-   "ml:sylvania:5410288054247",
-   "ml:sylvania:5410288054261",
-   "ml:sylvania:5410288054285",
-   "ml:sylvania:5410288054308",
-   "ml:sylvania:5410288054322"
+   "mm:sylvania:black-0005423-0005425-0005427-0005429-0005431-0005433",
+   "mm:sylvania:white-0005422-0005424-0005426-0005428-0005430-0005432",
+   "ml:sylvania:black-5410288054230-5410288054254-5410288054278-5410288054292-5410288054315-5410288054339",
+   "ml:sylvania:white-5410288054223-5410288054247-5410288054261-5410288054285-5410288054308-5410288054322"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d821345566a960fd"
+  "enriquecido": true,
+  "hashContenido": "efa63a24995b1342"
  },
  "slug": "foco-de-luz-led-sylvania-safety-gate-10001090"
 }

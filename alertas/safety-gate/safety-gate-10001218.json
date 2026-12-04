@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -31,10 +31,15 @@
     "Type-approval number: e1*2007/46*1885*05 - *07",
     "Type: H1GLE"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 21 September and 28 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 21 September and 28 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 21 September and 28 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "FR",
+   "LU",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +86,16 @@
    "ref:A12/00747/20",
    "mm:mercedes-benz:model-series-br-167",
    "mm:mercedes-benz:type-approval-number-e1-2007-46-1885-05-07",
-   "mm:mercedes-benz:type-h1gle"
+   "mm:mercedes-benz:type-h1gle",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-21-september-and-28-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0fef34f80a376683"
+  "enriquecido": true,
+  "hashContenido": "6c65b7fec776a1a5"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001218"
 }

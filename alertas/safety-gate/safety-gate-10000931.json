@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-26"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "- Model: C 400 X (K08)",
-    "C 400 GT (K09)",
+    "- Model: C 400 X (K08), C 400 GT (K09)",
     "e1*168/2013*00062"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Between 08.03.2018 and 18.01.2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Moto",
-   "fechasTexto": "Between 08.03.2018 and 18.01.2020"
+   "fechasTexto": "Between 08.03.2018 and 18.01.2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,21 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +92,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00496/20",
-   "mm:bmw:model-c-400-x-k08",
-   "mm:bmw:c-400-gt-k09",
-   "mm:bmw:e1-168-2013-00062"
+   "mm:bmw:model-c-400-x-k08-c-400-gt-k09",
+   "mm:bmw:e1-168-2013-00062",
+   "ml:bmw:between-08-03-2018-and-18-01-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "572bc76fa0c4dec1"
+  "enriquecido": true,
+  "hashContenido": "a421889bd9efce63"
  },
  "slug": "moto-bmw-safety-gate-10000931"
 }

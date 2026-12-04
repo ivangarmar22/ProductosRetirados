@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,17 @@
     "Subaru"
    ],
    "modelos": [
-    "e1*2007/46*0079***",
-    "e1*2007/46*0079***",
-    "e1*2007/46*0079***",
-    "e1*2007/46*0079*",
-    "e1*2007/46*0079*"
+    "e1*2007/46*0079***, e1*2007/46*0079***, e1*2007/46*0079***, e1*2007/46*0079*, e1*2007/46*0079*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2010-2014"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "2010-2014"
+   "fechasTexto": "2010-2014",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FR",
+   "GR",
+   "IE",
+   "LU",
+   "NL",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00592/20",
-   "mm:subaru:e1-2007-46-0079"
+   "mm:subaru:e1-2007-46-0079-e1-2007-46-0079-e1-2007-46-0079-e1-2007-46-0079-e1-2007-46-0079",
+   "ml:subaru:2010-2014"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "309e6edfbb3907ae"
+  "enriquecido": true,
+  "hashContenido": "dd3305daabc16105"
  },
  "slug": "vehiculos-de-motor-subaru-safety-gate-10001087"
 }

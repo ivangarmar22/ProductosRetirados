@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2001/116*0510*",
     "Type: 6R"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 September 2019 and 06 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de pasajeros bajo el código de recuperación de VW: 47P7.",
-   "fechasTexto": "The affected vehicles were manufactured between 22 September 2019 and 06 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 22 September 2019 and 06 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "MT",
+   "PL",
+   "PT",
+   "RO",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +94,16 @@
   "claves": [
    "ref:A12/00567/20",
    "mm:vw:type-approval-number-e1-2001-116-0510",
-   "mm:vw:type-6r"
+   "mm:vw:type-6r",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-22-september-2019-and-06-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3a0d14f573ff52c6"
+  "enriquecido": true,
+  "hashContenido": "934a7b5e9f42d87a"
  },
  "slug": "coche-de-pasajeros-vw-safety-gate-10000995"
 }

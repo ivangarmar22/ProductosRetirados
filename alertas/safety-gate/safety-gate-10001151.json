@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Opel"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0639*",
-    "Type: U"
+    "Type-approval number: e2*2007/46*0639*, Type: U"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 25 September and 30 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 25 September and 30 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 25 September and 30 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "LU",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00686/20",
-   "mm:opel:type-approval-number-e2-2007-46-0639",
-   "mm:opel:type-u"
+   "mm:opel:type-approval-number-e2-2007-46-0639-type-u",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-25-september-and-30-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "af56c3c5288adf89"
+  "enriquecido": true,
+  "hashContenido": "098e06b3e475d640"
  },
  "slug": "coche-de-pasajeros-opel-safety-gate-10001151"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -31,10 +31,15 @@
     "Type-approval number: e1*2007/46*1830*05",
     "Type: 463A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 4 and 6 February 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Mercedes-Benz: 2890002.",
-   "fechasTexto": "The affected vehicles were manufactured between 4 and 6 February 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 4 and 6 February 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,15 +84,16 @@
    "ref:A12/00620/20",
    "mm:mercedes-benz:model-series-br-463",
    "mm:mercedes-benz:type-approval-number-e1-2007-46-1830-05",
-   "mm:mercedes-benz:type-463a"
+   "mm:mercedes-benz:type-463a",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-4-and-6-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bafdbadb312437a2"
+  "enriquecido": true,
+  "hashContenido": "8378b9b0ec8c50ce"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001094"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-05"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,15 +27,15 @@
     "XUSHENG"
    ],
    "modelos": [
-    "318-10",
-    "E000700"
+    "318-10 / E000700"
    ],
    "lotes": [],
    "ean": [
     "2200000100276"
    ],
    "descripcion": "Guitarra de juguete con batería, que emite luces y sonidos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalado en una bolsa transparente."
   }
  ],
  "riesgo": {
@@ -67,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Chipre",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,16 +85,15 @@
   "claves": [
    "ref:A12/00669/20",
    "ean:2200000100276",
-   "mm:xusheng:318-10",
-   "mm:xusheng:e000700"
+   "mm:xusheng:318-10-e000700"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2bc8aa8ad135700b"
+  "enriquecido": true,
+  "hashContenido": "247c1bb75f40efac"
  },
  "slug": "guitarra-de-juguete-accionada-por-bateria-xusheng-safety-gate-10001098"
 }

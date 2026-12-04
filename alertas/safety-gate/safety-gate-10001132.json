@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-06-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,27 +27,19 @@
     "Iveco"
    ],
    "modelos": [
-    "Models: IS35CC2AA",
-    "IS35CI2AA",
-    "IS35SI2AA",
-    "IS56CC2BA",
-    "IS35SC2AA",
-    "IS52CI2BA",
-    "IS35SC2BA",
-    "IS52CI2AA",
-    "Type-approval numbers: e3*2007/46*0116*07-*13",
-    "e3*2007/46*0117*07-*11",
-    "e3*2007/46*0118*08 -*13",
-    "e3*2007/46*0119*10",
-    "e3*2007/46*0120*08 -*15",
-    "e3*2007/46*0122*10-*12",
-    "e3*2007/46*0138*07+*09",
-    "e3*2007/46*0151*08-*10"
+    "Models: IS35CC2AA, IS35CI2AA, IS35SI2AA, IS56CC2BA, IS35SC2AA, IS52CI2BA, IS35SC2BA, IS52CI2AA",
+    "Type-approval numbers: e3*2007/46*0116*07-*13; e3*2007/46*0117*07-*11; e3*2007/46*0118*08 -*13; e3*2007/46*0119*10; e3*2007/46*0120*08 -*15; e3*2007/46*0122*10-*12;",
+    "e3*2007/46*0138*07+*09; e3*2007/46*0151*08-*10"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2016 to 2019"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "2016 to 2019"
+   "fechasTexto": "2016 to 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -78,7 +70,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "IS",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -88,30 +90,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00674/20",
-   "mm:iveco:models-is35cc2aa",
-   "mm:iveco:is35ci2aa",
-   "mm:iveco:is35si2aa",
-   "mm:iveco:is56cc2ba",
-   "mm:iveco:is35sc2aa",
-   "mm:iveco:is52ci2ba",
-   "mm:iveco:is35sc2ba",
-   "mm:iveco:is52ci2aa",
-   "mm:iveco:type-approval-numbers-e3-2007-46-0116-07-13",
-   "mm:iveco:e3-2007-46-0117-07-11",
-   "mm:iveco:e3-2007-46-0118-08-13",
-   "mm:iveco:e3-2007-46-0119-10",
-   "mm:iveco:e3-2007-46-0120-08-15",
-   "mm:iveco:e3-2007-46-0122-10-12",
-   "mm:iveco:e3-2007-46-0138-07-09",
-   "mm:iveco:e3-2007-46-0151-08-10"
+   "mm:iveco:models-is35cc2aa-is35ci2aa-is35si2aa-is56cc2ba-is35sc2aa-is52ci2ba-is35sc2ba-is52ci2aa",
+   "mm:iveco:type-approval-numbers-e3-2007-46-0116-07-13-e3-2007-46-0117-07-11-e3-2007-46-0118-08-13-e3-2007-46-0119-10-e3-2007-46-0120-08-15-e3-2007-46-0122-10-12",
+   "mm:iveco:e3-2007-46-0138-07-09-e3-2007-46-0151-08-10",
+   "ml:iveco:2016-to-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "68ac74ef8fbf9547"
+  "enriquecido": true,
+  "hashContenido": "9f5025f51fc51361"
  },
  "slug": "vehiculo-comercial-ligero-iveco-safety-gate-10001132"
 }

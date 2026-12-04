@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Bentley"
    ],
    "modelos": [
-    "Type-approval number: e11*2007/46*3609*05",
-    "Type: 4V"
+    "Type-approval number: e11*2007/46*3609*05, Type: 4V"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured in May 2019."
+   "fechasTexto": "The affected vehicles were manufactured in May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,16 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00691/20",
-   "mm:bentley:type-approval-number-e11-2007-46-3609-05",
-   "mm:bentley:type-4v"
+   "mm:bentley:type-approval-number-e11-2007-46-3609-05-type-4v",
+   "ml:bentley:the-affected-vehicles-were-manufactured-in-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bbe882e2e590b104"
+  "enriquecido": true,
+  "hashContenido": "f0945da844c4f49d"
  },
  "slug": "coche-de-pasajeros-bentley-safety-gate-10001182"
 }

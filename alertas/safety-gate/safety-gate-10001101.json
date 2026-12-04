@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: V",
     "e2*2007/46*0532*00 - *10 e2*2007/46*0533*00 - *08"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "5 January 2016 - 9 September 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero",
-   "fechasTexto": "5 January 2016 - 9 September 2019"
+   "fechasTexto": "5 January 2016 - 9 September 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +96,16 @@
   "claves": [
    "ref:A12/00635/20",
    "mm:peugeot:type-v",
-   "mm:peugeot:e2-2007-46-0532-00-10-e2-2007-46-0533-00-08"
+   "mm:peugeot:e2-2007-46-0532-00-10-e2-2007-46-0533-00-08",
+   "ml:peugeot:5-january-2016-9-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ff3781e9072319f9"
+  "enriquecido": true,
+  "hashContenido": "5dc1b643fb029b43"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-peugeot-safety-gate-10001101"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e8*167/2013*00003*06"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "18/11/2019 to 20/02/20"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo todo terreno.",
-   "fechasTexto": "18/11/2019 to 20/02/20"
+   "fechasTexto": "18/11/2019 to 20/02/20",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00679/20",
-   "mm:polaris:e8-167-2013-00003-06"
+   "mm:polaris:e8-167-2013-00003-06",
+   "ml:polaris:18-11-2019-to-20-02-20"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1c05743d8ddf8c8d"
+  "enriquecido": true,
+  "hashContenido": "2f145c4a636eb43c"
  },
  "slug": "vehiculo-todo-terreno-polaris-safety-gate-10001130"
 }

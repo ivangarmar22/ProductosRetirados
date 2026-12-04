@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1 * 2001/116 * 0350 *",
     "Type: 4L"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between July and September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Audi: 72K3.",
-   "fechasTexto": "The affected vehicles were manufactured between July and September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between July and September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "HU",
+   "PL",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +88,16 @@
   "claves": [
    "ref:A12/00465/20",
    "mm:audi:type-approval-number-e1-2001-116-0350",
-   "mm:audi:type-4l"
+   "mm:audi:type-4l",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-july-and-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "27f2cf430bed9549"
+  "enriquecido": true,
+  "hashContenido": "96fd0ea4cb78346d"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10000863"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-08",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2001/116*0220*",
     "Type: 7HC"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between: 27 September and 8 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero con código de retirada de VW: 58D8.",
-   "fechasTexto": "The affected vehicles were manufactured between: 27 September and 8 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between: 27 September and 8 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "PL",
+   "PT",
+   "RO",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +90,16 @@
   "claves": [
    "ref:A12/00582/20",
    "mm:vw:type-approval-number-e1-2001-116-0220",
-   "mm:vw:type-7hc"
+   "mm:vw:type-7hc",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-27-september-and-8-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2c3651ac2c708cbb"
+  "enriquecido": true,
+  "hashContenido": "7c455803b06463a4"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-vw-safety-gate-10001031"
 }

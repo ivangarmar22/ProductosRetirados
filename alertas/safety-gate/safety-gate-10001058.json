@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-03"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e1*2007/46*0597* e13*2007/46*1648* e13*2007/46*1648* e13*2007/46*1648*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "1/1/2017 - 6/8/2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "1/1/2017 - 6/8/2018"
+   "fechasTexto": "1/1/2017 - 6/8/2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "GR",
+   "IE",
+   "LU",
+   "NL",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00594/20",
-   "mm:subaru:e1-2007-46-0597-e13-2007-46-1648-e13-2007-46-1648-e13-2007-46-1648"
+   "mm:subaru:e1-2007-46-0597-e13-2007-46-1648-e13-2007-46-1648-e13-2007-46-1648",
+   "ml:subaru:1-1-2017-6-8-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b29a6359d7dc400c"
+  "enriquecido": true,
+  "hashContenido": "f9442d30149b1746"
  },
  "slug": "coche-de-pasajeros-subaru-safety-gate-10001058"
 }

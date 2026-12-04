@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-03"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -31,14 +31,18 @@
    ],
    "lotes": [
     {
-     "numero": "F 12.18 E: 12.20 (CI)L221"
+     "numero": "F 12.18 E: 12.20 (CI)"
+    },
+    {
+     "numero": "L221"
     }
    ],
    "ean": [
     "6181100380385"
    ],
    "descripcion": "250 ml de loción corporal aclarante de la piel con aceite de zanahoria y ácido frutal.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto está embalado en una botella de plástico blanco y naranja con una tapa de naranja. El producto también se vendió en línea."
   }
  ],
  "riesgo": {
@@ -89,15 +93,16 @@
    "ref:A12/00517/20",
    "ean:6181100380385",
    "mm:biocarrot:with-carrot-oil",
-   "ml:biocarrot:f-12-18-e-12-20-ci-l221"
+   "ml:biocarrot:f-12-18-e-12-20-ci",
+   "ml:biocarrot:l221"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "51a9493c0719af9c"
+  "enriquecido": true,
+  "hashContenido": "3b6ad12da4c4c6de"
  },
  "slug": "producto-aclarador-de-la-piel-biocarrot-safety-gate-10000678"
 }

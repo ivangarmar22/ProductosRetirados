@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46*1751*",
     "Type: F8"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 17 and 25 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Audi: 40P4.",
-   "fechasTexto": "The affected vehicles were manufactured between 17 and 25 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 17 and 25 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +82,16 @@
   "claves": [
    "ref:A12/00676/20",
    "mm:audi:type-approval-number-e1-2007-46-1751",
-   "mm:audi:type-f8"
+   "mm:audi:type-f8",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-17-and-25-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dbcd139beb56ab9f"
+  "enriquecido": true,
+  "hashContenido": "5ec293e8e0030c22"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10001142"
 }

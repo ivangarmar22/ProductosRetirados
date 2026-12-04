@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-31",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-07"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -29,14 +29,18 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "PRODUCTION DATE: OCT. 2016 and DEC.2017PRODUCTION N0.: AP160901-610N/64 and AP170730-12N/17"
+     "numero": "PRODUCTION DATE: OCT. 2016 and DEC.2017"
+    },
+    {
+     "numero": "PRODUCTION N0.: AP160901-610N/64 and AP170730-12N/17"
     }
    ],
    "ean": [
     "8010380372750"
    ],
    "descripcion": "Juego de armas de juguete que consiste en un arco, una escopeta y su munición correspondiente con ventosas (3 flechas largas en un soporte y 3 proyectiles).",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El conjunto está embalado en un blíster con una parte posterior de cartón y una parte frontal de plástico transparente."
   }
  ],
  "riesgo": {
@@ -90,15 +94,16 @@
   "claves": [
    "ref:A12/00537/20",
    "ean:8010380372750",
-   "ml:apel-plastik:production-date-oct-2016-and-dec-2017production-n0-ap160901-610n-64-and-ap170730-12n-17"
+   "ml:apel-plastik:production-date-oct-2016-and-dec-2017",
+   "ml:apel-plastik:production-n0-ap160901-610n-64-and-ap170730-12n-17"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "75aa2433a9660ba4"
+  "enriquecido": true,
+  "hashContenido": "adbe444cb136f96f"
  },
  "slug": "juego-de-armas-de-juguete-apel-plastik-safety-gate-10000980"
 }

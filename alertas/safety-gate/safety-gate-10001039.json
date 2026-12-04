@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-04-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-17"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -24,7 +24,8 @@
   {
    "nombre": "Patati Patata",
    "marcas": [
-    "YLD, Youlianda"
+    "YLD",
+    "Youlianda"
    ],
    "modelos": [
     "1-5039-3889-2",
@@ -35,7 +36,8 @@
     "3342862841221"
    ],
    "descripcion": "Motocicleta accionada por batería que emite luces y sonidos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalado en una caja de cartón."
   }
  ],
  "riesgo": {
@@ -94,16 +96,18 @@
   "claves": [
    "ref:A12/00580/20",
    "ean:3342862841221",
-   "mm:yld-youlianda:1-5039-3889-2",
-   "mm:yld-youlianda:3889-2"
+   "mm:yld:1-5039-3889-2",
+   "mm:yld:3889-2",
+   "mm:youlianda:1-5039-3889-2",
+   "mm:youlianda:3889-2"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "07539bdf7227e1ea"
+  "enriquecido": true,
+  "hashContenido": "f2ef67a7c3dde1fd"
  },
  "slug": "motocicleta-de-juguete-yld-youlianda-safety-gate-10001039"
 }

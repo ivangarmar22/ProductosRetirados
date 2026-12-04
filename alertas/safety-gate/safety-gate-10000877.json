@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-30"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Zapato de mujer marrón («Nude Colour»), «Wide Fit Kitten Heel Court Shoe»",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "No empaquetado"
   }
  ],
  "riesgo": {
@@ -66,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE",
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,11 +94,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b8e8a4d132a03437"
+  "enriquecido": true,
+  "hashContenido": "d8b7fd77f005b170"
  },
  "slug": "zapato-de-mujer-primark-safety-gate-10000877"
 }
