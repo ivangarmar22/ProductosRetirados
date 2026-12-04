@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2026-04-21"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 February and 7 October 1999."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con inflador de airbag Takata NADI. Serie modelo ONU; Gama de VIN: JMZ UN**** 0W 104841-121674.",
-   "fechasTexto": "The affected vehicles were manufactured between 1 February and 7 October 1999."
+   "fechasTexto": "The affected vehicles were manufactured between 1 February and 7 October 1999.",
+   "envase": "Países de producción: Japón y Tailandia."
   }
  ],
  "riesgo": {
@@ -63,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI",
+   "FR",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00824/20",
-   "mm:mazda:type-approval-number-individual-approval"
+   "mm:mazda:type-approval-number-individual-approval",
+   "ml:mazda:the-affected-vehicles-were-manufactured-between-1-february-and-7-october-1999"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5195cb629db6b187"
+  "enriquecido": true,
+  "hashContenido": "d952448359ae64f0"
  },
  "slug": "camioneta-de-recogida-mazda-safety-gate-10001345"
 }

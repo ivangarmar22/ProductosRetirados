@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,24 @@
     "Mazda"
    ],
    "modelos": [
-    "e13*2007/46*1972*1",
-    "*2",
-    "*3",
-    "*5 (Mazda 3)",
-    "e13*2007/46*2041*00",
-    "*01 (Mazda CX-30)"
+    "e13*2007/46*1972*1, *2, *3, *5 (Mazda 3)",
+    "e13*2007/46*2041*00 , *01 (Mazda CX-30)"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 7 May 2019 to 30 August 2019 (Mazda CX-30 with M Hybrid and Manual Transmission)"
+    },
+    {
+     "numero": "From 7 November 2018 to 5 September 2019 (Mazda 3 with M Hybrid and Manual Transmission)"
+    },
+    {
+     "numero": "From 8 November 2018 to 3 July 2019 (Mazda 3 with M Hybrid)"
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos BP (Mazda 3), DM (Mazda CX-30); equipado con el sistema Mazda M Hybrid y automático de reinicio de ralentí (IR).",
-   "fechasTexto": "From 7 May 2019 to 30 August 2019 (Mazda CX-30 with M Hybrid and Manual Transmission)From 7 November 2018 to 5 September 2019 (Mazda 3 with M Hybrid and Manual Transmission)From 8 November 2018 to 3 July 2019 (Mazda 3 with M Hybrid)"
+   "fechasTexto": "From 7 May 2019 to 30 August 2019 (Mazda CX-30 with M Hybrid and Manual Transmission)From 7 November 2018 to 5 September 2019 (Mazda 3 with M Hybrid and Manual Transmission)From 8 November 2018 to 3 July 2019 (Mazda 3 with M Hybrid)",
+   "envase": "Gamas de VIN: JMZ BP**** 01 100082-127853 (Mazda 3 con M híbrido); JMZ BP**** 01 100076-137388 (Mazda 3 con transmisión híbrida y manual M); JMZ DM**** 00 100118-114241 (Mazda CX-30 con M Híbrido y Transmisión Manual."
   }
  ],
  "riesgo": {
@@ -67,7 +74,19 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "IE",
+   "MT",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,18 +96,19 @@
  "dedup": {
   "claves": [
    "ref:A12/00823/20",
-   "mm:mazda:e13-2007-46-1972-1",
-   "mm:mazda:5-mazda-3",
-   "mm:mazda:e13-2007-46-2041-00",
-   "mm:mazda:01-mazda-cx-30"
+   "mm:mazda:e13-2007-46-1972-1-2-3-5-mazda-3",
+   "mm:mazda:e13-2007-46-2041-00-01-mazda-cx-30",
+   "ml:mazda:from-7-may-2019-to-30-august-2019-mazda-cx-30-with-m-hybrid-and-manual-transmission",
+   "ml:mazda:from-7-november-2018-to-5-september-2019-mazda-3-with-m-hybrid-and-manual-transmission",
+   "ml:mazda:from-8-november-2018-to-3-july-2019-mazda-3-with-m-hybrid"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "45f3c2edcee8ffae"
+  "enriquecido": true,
+  "hashContenido": "43f4fcc4c9f01868"
  },
  "slug": "coche-de-pasajeros-mazda-safety-gate-10001315"
 }

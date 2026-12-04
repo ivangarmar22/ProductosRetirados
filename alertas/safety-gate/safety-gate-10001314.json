@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-03"
  },
  "categoria": {
   "literal": "Aparatos y equipos eléctricos",
@@ -27,20 +27,15 @@
     "JONEX"
    ],
    "modelos": [
-    "10m",
-    "IP-44",
-    "2x 1.0 mm2",
-    "H05",
-    "10A",
-    "230V",
-    "2300W",
+    "10m / IP-44 / 2x 1.0 mm2 / H05 / 10A / 230V / 2300W",
     "72455",
     "PS-160H"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Cable de extensión verde de una sola toma de corriente de 10 metros de longitud con enchufe.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende enrollado y envuelto en plástico transparente con una etiqueta de papel."
   }
  ],
  "riesgo": {
@@ -100,23 +95,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00811/20",
-   "mm:jonex:10m",
-   "mm:jonex:ip-44",
-   "mm:jonex:2x-1-0-mm2",
-   "mm:jonex:h05",
-   "mm:jonex:10a",
-   "mm:jonex:230v",
-   "mm:jonex:2300w",
+   "mm:jonex:10m-ip-44-2x-1-0-mm2-h05-10a-230v-2300w",
    "mm:jonex:72455",
    "mm:jonex:ps-160h"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "683496211dab707f"
+  "enriquecido": true,
+  "hashContenido": "b2655dd5df6f1742"
  },
  "slug": "cable-de-extension-jonex-safety-gate-10001314"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-25"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -34,12 +34,19 @@
    ],
    "lotes": [
     {
-     "numero": "Batch number: 48200401Expiration Date: 1 April 2022Production date: 2 April 2020"
+     "numero": "Batch number: 48200401"
+    },
+    {
+     "numero": "Expiration Date: 1 April 2022"
+    },
+    {
+     "numero": "Production date: 2 April 2020"
     }
    ],
    "ean": [],
    "descripcion": "Mascarilla protectora respiratoria de categoría KN95.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve individualmente en una bolsa de plástico y se vende en una bolsa de plástico que contiene 10 unidades."
   }
  ],
  "riesgo": {
@@ -92,15 +99,17 @@
    "mm:yubei:filter-material-grade-kn95",
    "mm:yubei:respiratory-protective-equipment",
    "mm:yubei:specification-arch-form",
-   "ml:yubei:batch-number-48200401expiration-date-1-april-2022production-date-2-april-2020"
+   "ml:yubei:batch-number-48200401",
+   "ml:yubei:expiration-date-1-april-2022",
+   "ml:yubei:production-date-2-april-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "979b9478fa9bf379"
+  "enriquecido": true,
+  "hashContenido": "e26aa85d97d8cd3d"
  },
  "slug": "mascara-de-filtro-de-particulas-yubei-safety-gate-10001324"
 }

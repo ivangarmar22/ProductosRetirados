@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-24"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -27,10 +27,7 @@
     "NUBIAN 15"
    ],
    "modelos": [
-    "Rakytnikový olej",
-    "Betakaroten",
-    "D-Panthenol",
-    "Vitamin E",
+    "Rakytnikový olej, Betakaroten, D-Panthenol; Vitamin E",
     "SPF 15",
     "Water and sand resistant"
    ],
@@ -41,7 +38,8 @@
    ],
    "ean": [],
    "descripcion": "200 ml de loción de protector solar con factor de protección SPF 15 (UVA/UVB).",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico naranja con tapa de plástico marrón oscuro."
   }
  ],
  "riesgo": {
@@ -71,7 +69,9 @@
   "ccaa": [],
   "paisNotificante": "Chequia",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,21 +90,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00867/20",
-   "mm:nubian-15:rakytnikovy-olej",
-   "mm:nubian-15:betakaroten",
-   "mm:nubian-15:d-panthenol",
-   "mm:nubian-15:vitamin-e",
+   "mm:nubian-15:rakytnikovy-olej-betakaroten-d-panthenol-vitamin-e",
    "mm:nubian-15:spf-15",
    "mm:nubian-15:water-and-sand-resistant",
    "ml:nubian-15:0402190208a"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f323a609621f1302"
+  "enriquecido": true,
+  "hashContenido": "3e34876f84f81bfd"
  },
  "slug": "protector-solar-nubian-15-safety-gate-10001424"
 }

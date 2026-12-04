@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e13*2007/46*1911*05"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 31 July 2019 to 4 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros.",
-   "fechasTexto": "The affected vehicles were manufactured between 31 July 2019 to 4 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 31 July 2019 to 4 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,17 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00897/20",
-   "mm:ford:e13-2007-46-1911-05"
+   "mm:ford:e13-2007-46-1911-05",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-31-july-2019-to-4-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e905ef3ad383b709"
+  "enriquecido": true,
+  "hashContenido": "635263a3dffdb0df"
  },
  "slug": "coche-de-pasajeros-ford-safety-gate-10001440"
 }

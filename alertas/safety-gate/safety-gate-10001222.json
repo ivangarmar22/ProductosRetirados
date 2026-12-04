@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-01-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -32,10 +32,15 @@
     "McLaren GT: e5*2007/46*1205*02 to e5*2007/46*1205*04",
     "McLaren Senna: e11*2007/46*3432*08 to e11"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "McLaren 570GT – 01/05/2016 to 15/03/2019 McLaren 720s – 07/10/2016 to 26/02/2020 McLaren Senna – 26/04/2016 to 14/12/2019 McLaren GT – 10/08/2019 to 13/03/2020"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "McLaren 570GT – 01/05/2016 to 15/03/2019 McLaren 720s – 07/10/2016 to 26/02/2020 McLaren Senna – 26/04/2016 to 14/12/2019 McLaren GT – 10/08/2019 to 13/03/2020"
+   "fechasTexto": "McLaren 570GT – 01/05/2016 to 15/03/2019 McLaren 720s – 07/10/2016 to 26/02/2020 McLaren Senna – 26/04/2016 to 14/12/2019 McLaren GT – 10/08/2019 to 13/03/2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,10 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,15 +86,16 @@
    "mm:mclaren:mclaren-570gt-e11-2007-46-3432-01-to-e11-2007-46-3432-12",
    "mm:mclaren:mclaren-720s-e11-2007-46-3432-04-to-e11-2007-46-3432-12-e5-2007-46-1205-00-to-e5-2007-46-1205-04",
    "mm:mclaren:mclaren-gt-e5-2007-46-1205-02-to-e5-2007-46-1205-04",
-   "mm:mclaren:mclaren-senna-e11-2007-46-3432-08-to-e11"
+   "mm:mclaren:mclaren-senna-e11-2007-46-3432-08-to-e11",
+   "ml:mclaren:mclaren-570gt-01-05-2016-to-15-03-2019-mclaren-720s-07-10-2016-to-26-02-2020-mclaren-senna-26-04-2016-to-14-12-2019-mclaren-gt-10-08-2019-to-13-03-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fd39ef0f55ba9117"
+  "enriquecido": true,
+  "hashContenido": "e279e3e537ea4b75"
  },
  "slug": "coche-de-pasajeros-mclaren-safety-gate-10001222"
 }

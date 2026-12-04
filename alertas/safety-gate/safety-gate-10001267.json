@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Model: LT1",
     "Type-approval number: e1*167/2013*00080"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The vehicles concerned were manufactured between 13 July 2017 and 27 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Tractor agrícola",
-   "fechasTexto": "The vehicles concerned were manufactured between 13 July 2017 and 27 March 2020."
+   "fechasTexto": "The vehicles concerned were manufactured between 13 July 2017 and 27 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Austria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +87,16 @@
   "claves": [
    "ref:A12/00760/20",
    "mm:claas:model-lt1",
-   "mm:claas:type-approval-number-e1-167-2013-00080"
+   "mm:claas:type-approval-number-e1-167-2013-00080",
+   "ml:claas:the-vehicles-concerned-were-manufactured-between-13-july-2017-and-27-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "21d7e7e5c7dc7d07"
+  "enriquecido": true,
+  "hashContenido": "a48080fb024c8beb"
  },
  "slug": "tractor-agricola-claas-safety-gate-10001267"
 }

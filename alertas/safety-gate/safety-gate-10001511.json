@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46*1830*00-01",
     "Type: 463A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 21 September 2017 and 8 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 21 September 2017 and 8 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 21 September 2017 and 8 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,24 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +96,16 @@
   "claves": [
    "ref:A12/00919/20",
    "mm:mercedes-benz:type-approval-number-e1-2007-46-1830-00-01",
-   "mm:mercedes-benz:type-463a"
+   "mm:mercedes-benz:type-463a",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-21-september-2017-and-8-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6bae3305b721aeac"
+  "enriquecido": true,
+  "hashContenido": "d3636c8cdebf7026"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001511"
 }

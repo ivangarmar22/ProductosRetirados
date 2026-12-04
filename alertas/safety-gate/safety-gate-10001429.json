@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-07"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,12 +29,16 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "Packaging and vessel: CN 8236Packaging: RN-1063914"
+     "numero": "Packaging and vessel: CN 8236"
+    },
+    {
+     "numero": "Packaging: RN-1063914"
     }
    ],
    "ean": [],
    "descripcion": "5 ml de suero líquido transparente.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto está empaquetado en un cilindro de plástico transparente con una tapa de tornillo de plástico negro con un cepillo incorporado, todo en una caja de cartón negro y también se vendió en línea."
   }
  ],
  "riesgo": {
@@ -91,15 +95,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00900/20",
-   "ml:vivele:packaging-and-vessel-cn-8236packaging-rn-1063914"
+   "ml:vivele:packaging-and-vessel-cn-8236",
+   "ml:vivele:packaging-rn-1063914"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "260d60560b1e757e"
+  "enriquecido": true,
+  "hashContenido": "3f9417e05182bb15"
  },
  "slug": "suero-de-crecimiento-de-pestanas-vivele-safety-gate-10001429"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-25"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,15 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "EXP.:March"
+     "numero": "EXP.:March, 2023"
     },
     {
-     "numero": "2023SD2020M01"
+     "numero": "SD2020M01"
     }
    ],
    "ean": [],
    "descripcion": "Mascarilla protectora respiratoria de categoría KN95 y FFP2.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una bolsa de plástico que contiene 10 unidades cada una y se empaqueta en una caja de cartón blanca con 5 juegos de 10 unidades."
   }
  ],
  "riesgo": {
@@ -97,16 +98,16 @@
   "claves": [
    "ref:A12/00794/20",
    "mm:safe:kn95",
-   "ml:safe:exp-march",
-   "ml:safe:2023sd2020m01"
+   "ml:safe:exp-march-2023",
+   "ml:safe:sd2020m01"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "846ff7344391df41"
+  "enriquecido": true,
+  "hashContenido": "2db2a99fe12cf7e1"
  },
  "slug": "mascara-de-filtro-de-particulas-safe-safety-gate-10001322"
 }

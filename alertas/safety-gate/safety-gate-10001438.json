@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Seat"
    ],
    "modelos": [
-    "Type-approval number: e9*2007/46*3134*",
-    "Type: KJ"
+    "Type-approval number: e9*2007/46*3134*, Type: KJ"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured in 2020."
+   "fechasTexto": "The affected vehicles were manufactured in 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00901/20",
-   "mm:seat:type-approval-number-e9-2007-46-3134",
-   "mm:seat:type-kj"
+   "mm:seat:type-approval-number-e9-2007-46-3134-type-kj",
+   "ml:seat:the-affected-vehicles-were-manufactured-in-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b8780b2418632b06"
+  "enriquecido": true,
+  "hashContenido": "6ea8903fb4c6a448"
  },
  "slug": "coche-de-pasajeros-seat-safety-gate-10001438"
 }

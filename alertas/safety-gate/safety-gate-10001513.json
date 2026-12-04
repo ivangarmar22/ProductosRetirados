@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1614*",
-    "e1*2007/46*1616*",
-    "e1*2007/46*1622*",
-    "Types: SYN2E",
-    "SYN2Z",
-    "SZN2Z"
+    "Type-approval numbers: e1*2007/46*1614*;e1*2007/46*1616*; e1*2007/46*1622*",
+    "Types: SYN2E, SYN2Z, SZN2Z"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2 December 2016 and 6 July 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos con ruedas gemelas y una distancia entre ejes corta.",
-   "fechasTexto": "The affected vehicles were manufactured between 2 December 2016 and 6 July 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 2 December 2016 and 6 July 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Polonia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00920/20",
-   "mm:vw:type-approval-numbers-e1-2007-46-1614",
-   "mm:vw:e1-2007-46-1616",
-   "mm:vw:e1-2007-46-1622",
-   "mm:vw:types-syn2e",
-   "mm:vw:syn2z",
-   "mm:vw:szn2z"
+   "mm:vw:type-approval-numbers-e1-2007-46-1614-e1-2007-46-1616-e1-2007-46-1622",
+   "mm:vw:types-syn2e-syn2z-szn2z",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-2-december-2016-and-6-july-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b72b8dce191dc3ab"
+  "enriquecido": true,
+  "hashContenido": "b11bb7ba443f8061"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-vw-safety-gate-10001513"
 }

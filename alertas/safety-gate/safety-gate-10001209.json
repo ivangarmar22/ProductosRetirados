@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Individual type approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2014 to 2016"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "2014 to 2016"
+   "fechasTexto": "2014 to 2016",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00808/20",
-   "mm:dautel:individual-type-approval"
+   "mm:dautel:individual-type-approval",
+   "ml:dautel:2014-to-2016"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5a3a09bc3742bf4d"
+  "enriquecido": true,
+  "hashContenido": "95787a7463fa467c"
  },
  "slug": "camion-dautel-safety-gate-10001209"
 }

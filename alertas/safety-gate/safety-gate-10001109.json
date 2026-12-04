@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-09"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -29,12 +29,16 @@
    ],
    "lotes": [
     {
-     "numero": "Manufacturing Date: 2020-03-Testing Date: 2020-03-08"
+     "numero": "Manufacturing Date: 2020-03-"
+    },
+    {
+     "numero": "Testing Date: 2020-03-08"
     }
    ],
    "ean": [],
    "descripcion": "Mascarilla protectora respiratoria de categoría KN95.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una bolsa de plástico que contiene 10 unidades."
   }
  ],
  "riesgo": {
@@ -64,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -86,11 +92,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "77402591ce7a4b73"
+  "enriquecido": true,
+  "hashContenido": "32c0083ec3ace3b6"
  },
  "slug": "mascara-de-filtro-de-particulas-three-dimensional-protective-respiraor-safety-gate-10001109"
 }

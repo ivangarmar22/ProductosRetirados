@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-13",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-15"
  },
  "categoria": {
   "literal": "Artículos de pirotecnia",
@@ -27,8 +27,7 @@
     "Dragon Fireworks"
    ],
    "modelos": [
-    "DPA code 6038",
-    "6140001"
+    "DPA code 6038, 6140001"
    ],
    "lotes": [
     {
@@ -37,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Cohete negro sin palo.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Paquete primario con 4 cohetes que consta de una caja de cartón con ventana transparente."
   }
  ],
  "riesgo": {
@@ -97,17 +97,16 @@
  "dedup": {
   "claves": [
    "ref:A11/00046/20",
-   "mm:dragon-fireworks:dpa-code-6038",
-   "mm:dragon-fireworks:6140001",
+   "mm:dragon-fireworks:dpa-code-6038-6140001",
    "ml:dragon-fireworks:6038-1-19"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5c4c057d73ad20ff"
+  "enriquecido": true,
+  "hashContenido": "d46ded5a27e9e72d"
  },
  "slug": "cohete-dragon-fireworks-safety-gate-10001207"
 }

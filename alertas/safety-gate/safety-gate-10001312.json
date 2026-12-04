@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-23"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,17 @@
     "Evobus"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0012",
-    "e1*2007/46*0014",
-    "e1*2007/46*0018 bis *0025",
-    "e1*2007/46*0132",
-    "Models: 632 01",
-    "632 02",
-    "632 03",
-    "632 04",
-    "632 07",
-    "633 01",
-    "633 04",
-    "633 05",
-    "633 02",
-    "633 03"
+    "Type-approval numbers: e1*2007/46*0012, e1*2007/46*0014, e1*2007/46*0018 bis *0025, e1*2007/46*0132, Models: 632 01, 632 02, 632 03, 632 04, 632 07, 633 01, 633 04, 633 05, 633 02, 633 03"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "July 2014 to December 2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "July 2014 to December 2018"
+   "fechasTexto": "July 2014 to December 2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +67,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "HR",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,28 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00809/20",
-   "mm:evobus:type-approval-numbers-e1-2007-46-0012",
-   "mm:evobus:e1-2007-46-0014",
-   "mm:evobus:e1-2007-46-0018-bis-0025",
-   "mm:evobus:e1-2007-46-0132",
-   "mm:evobus:models-632-01",
-   "mm:evobus:632-02",
-   "mm:evobus:632-03",
-   "mm:evobus:632-04",
-   "mm:evobus:632-07",
-   "mm:evobus:633-01",
-   "mm:evobus:633-04",
-   "mm:evobus:633-05",
-   "mm:evobus:633-02",
-   "mm:evobus:633-03"
+   "mm:evobus:type-approval-numbers-e1-2007-46-0012-e1-2007-46-0014-e1-2007-46-0018-bis-0025-e1-2007-46-0132-models-632-01-632-02-632-03-632-04-632-07-633-01-633-04-633-05-633-02-633-03",
+   "ml:evobus:july-2014-to-december-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7599d741443f6d21"
+  "enriquecido": true,
+  "hashContenido": "9e089ea1a983fd33"
  },
  "slug": "autobus-evobus-safety-gate-10001312"
 }

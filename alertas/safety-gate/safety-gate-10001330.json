@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-20"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -33,12 +33,16 @@
    ],
    "lotes": [
     {
-     "numero": "Expiry date: 1 March 2025H107CB1120"
+     "numero": "Expiry date: 1 March 2025"
+    },
+    {
+     "numero": "H107CB1120"
     }
    ],
    "ean": [],
    "descripcion": "Máscara protectora de boca desechable de un solo uso.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una bolsa de plástico transparente que contiene 100 unidades y una etiqueta de papel en impresión azul oscuro y claro."
   }
  ],
  "riesgo": {
@@ -94,15 +98,16 @@
    "mm:protekcia:registry-number-1673c2017-ssa",
    "mm:protekcia:cve-cup01",
    "mm:protekcia:hindernis-mx",
-   "ml:protekcia:expiry-date-1-march-2025h107cb1120"
+   "ml:protekcia:expiry-date-1-march-2025",
+   "ml:protekcia:h107cb1120"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9e45f4d58172ff53"
+  "enriquecido": true,
+  "hashContenido": "ae83c8b143a8dc36"
  },
  "slug": "mascara-de-filtro-de-particulas-protekcia-safety-gate-10001330"
 }

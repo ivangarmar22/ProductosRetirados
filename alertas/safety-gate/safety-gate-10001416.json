@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-22"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -32,12 +32,16 @@
    ],
    "lotes": [
     {
-     "numero": "A utiliser de preference avant: 03/2025VE03-2020"
+     "numero": "A utiliser de preference avant: 03/2025"
+    },
+    {
+     "numero": "VE03-2020"
     }
    ],
    "ean": [],
    "descripcion": "100 ml de solución de gel hidroalcohólico para desinfección y limpieza de manos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella azul con tapa de plástico blanco y boquilla de pulverización."
   }
  ],
  "riesgo": {
@@ -93,15 +97,16 @@
    "ref:A12/00914/20",
    "mm:vecteur-energy:argent-colloidal-200-ppm",
    "mm:vecteur-energy:lavande",
-   "ml:vecteur-energy:a-utiliser-de-preference-avant-03-2025ve03-2020"
+   "ml:vecteur-energy:a-utiliser-de-preference-avant-03-2025",
+   "ml:vecteur-energy:ve03-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "159fe3ed53059ba1"
+  "enriquecido": true,
+  "hashContenido": "9fa55383761fd01f"
  },
  "slug": "desinfectante-de-manos-vecteur-energy-safety-gate-10001416"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-28"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,13 +27,13 @@
     "Calvin Klein"
    ],
    "modelos": [
-    "Model: CK5454",
-    "Colour: 604"
+    "Model: CK5454, Colour: 604"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Marco de espectáculo metálico.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -91,16 +91,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00830/20",
-   "mm:calvin-klein:model-ck5454",
-   "mm:calvin-klein:colour-604"
+   "mm:calvin-klein:model-ck5454-colour-604"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a2a2465096f61243"
+  "enriquecido": true,
+  "hashContenido": "fcf1f534fcabe4dd"
  },
  "slug": "marco-de-espectaculo-calvin-klein-safety-gate-10001264"
 }

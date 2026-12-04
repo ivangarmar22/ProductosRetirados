@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*1885*00-03",
-    "Type: H1GLE"
+    "Type-approval number: e1*2007/46*1885*00-03, Type: H1GLE"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 30 November and 13 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos: BR 167; Vehículos equipados con una segunda fila de asientos y bolsas laterales traseras ajustables eléctricamente.",
-   "fechasTexto": "The affected vehicles were manufactured between 30 November and 13 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 30 November and 13 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "HU",
+   "IE",
+   "IS",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00833/20",
-   "mm:mercedes-benz:type-approval-number-e1-2007-46-1885-00-03",
-   "mm:mercedes-benz:type-h1gle"
+   "mm:mercedes-benz:type-approval-number-e1-2007-46-1885-00-03-type-h1gle",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-30-november-and-13-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1777bb46a945fe38"
+  "enriquecido": true,
+  "hashContenido": "a9fe8c10d985c3f6"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001363"
 }

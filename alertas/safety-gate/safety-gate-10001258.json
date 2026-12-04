@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Model: GA-NF-XL-M3",
     "Type-approval number: e13*2007/46*2040"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "December 2018 to July 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Minibús",
-   "fechasTexto": "December 2018 to July 2019"
+   "fechasTexto": "December 2018 to July 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,15 +79,16 @@
   "claves": [
    "ref:A12/00758/20",
    "mm:mercedes-benz-minibus:model-ga-nf-xl-m3",
-   "mm:mercedes-benz-minibus:type-approval-number-e13-2007-46-2040"
+   "mm:mercedes-benz-minibus:type-approval-number-e13-2007-46-2040",
+   "ml:mercedes-benz-minibus:december-2018-to-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3d81de726aae8413"
+  "enriquecido": true,
+  "hashContenido": "cb69b3631b419aa1"
  },
  "slug": "minibus-mercedes-benz-minibus-safety-gate-10001258"
 }

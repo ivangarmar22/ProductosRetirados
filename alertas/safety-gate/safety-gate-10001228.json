@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,20 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "639/2",
-    "639/4",
-    "639/5",
-    "e1*2007/46*0457*19",
-    "*22-23",
-    "e1*2007/46*0458*14",
-    "*18",
-    "e1*2007/46*0459*10",
-    "*12"
+    "639/2, 639/4, 639/5",
+    "e1*2007/46*0457*19, *22-23; e1*2007/46*0458*14, *18; e1*2007/46*0459*10, *12"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 15 March 2019 to 10 January 2020"
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "From 15 March 2019 to 10 January 2020"
+   "fechasTexto": "From 15 March 2019 to 10 January 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -80,21 +78,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00739/20",
-   "mm:mercedes-benz:639-2",
-   "mm:mercedes-benz:639-4",
-   "mm:mercedes-benz:639-5",
-   "mm:mercedes-benz:e1-2007-46-0457-19",
-   "mm:mercedes-benz:22-23",
-   "mm:mercedes-benz:e1-2007-46-0458-14",
-   "mm:mercedes-benz:e1-2007-46-0459-10"
+   "mm:mercedes-benz:639-2-639-4-639-5",
+   "mm:mercedes-benz:e1-2007-46-0457-19-22-23-e1-2007-46-0458-14-18-e1-2007-46-0459-10-12",
+   "ml:mercedes-benz:from-15-march-2019-to-10-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8397eb4cb13d0194"
+  "enriquecido": true,
+  "hashContenido": "f194198a00c6d344"
  },
  "slug": "furgoneta-de-pasajeros-mercedes-benz-safety-gate-10001228"
 }

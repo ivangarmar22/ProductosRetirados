@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: e1*2001/116*0431*49-53 Type: 204"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 13 September 2018 and 6 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos BR 205.",
-   "fechasTexto": "The affected vehicles were manufactured between 13 September 2018 and 6 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 13 September 2018 and 6 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "FR",
+   "HU",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00902/20",
-   "mm:mercedes-benz:type-approval-number-e1-2001-116-0431-49-53-type-204"
+   "mm:mercedes-benz:type-approval-number-e1-2001-116-0431-49-53-type-204",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-13-september-2018-and-6-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9b365036627d0ee1"
+  "enriquecido": true,
+  "hashContenido": "4691a15a12777952"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001431"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval numbers: e1*2007/46*0457*21-*22",
     "Types: 639/2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 March 2018 and 25 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 26 March 2018 and 25 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 26 March 2018 and 25 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +95,16 @@
   "claves": [
    "ref:A12/00838/20",
    "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0457-21-22",
-   "mm:mercedes-benz:types-639-2"
+   "mm:mercedes-benz:types-639-2",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-26-march-2018-and-25-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bd07bc3ad29bd56a"
+  "enriquecido": true,
+  "hashContenido": "b1877a5c01a583a7"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10001313"
 }

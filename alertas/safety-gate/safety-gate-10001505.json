@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2007/46*1783*##",
     "Type: AW"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 February and 11 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 20 February and 11 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 20 February and 11 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "GR",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +83,16 @@
   "claves": [
    "ref:A12/00918/20",
    "mm:vw:type-approval-number-e1-2007-46-1783",
-   "mm:vw:type-aw"
+   "mm:vw:type-aw",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-20-february-and-11-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e2cdff3753c7f936"
+  "enriquecido": true,
+  "hashContenido": "7d584803b4f8d0fe"
  },
  "slug": "coche-de-pasajeros-vw-safety-gate-10001505"
 }

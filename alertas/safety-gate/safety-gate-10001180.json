@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,20 +27,19 @@
     "Audi"
    ],
    "modelos": [
-    "Type-approval number: e1 * 2007/46 * 1550 *",
-    "Type: FY (Audi Q5)",
-    "Type-approval number: e1 * 2007/46 * 1801 *",
-    "Type: F2",
-    "(Audi A6",
-    "A7)",
-    "Type-approval number: e1*2001/116*0430*",
-    "Type: B8",
-    "(Audi A4/A5)"
+    "Type-approval number: e1 * 2007/46 * 1550 *, Type: FY (Audi Q5)",
+    "Type-approval number: e1 * 2007/46 * 1801 *, Type: F2, (Audi A6, A7)",
+    "Type-approval number: e1*2001/116*0430*, Type: B8, (Audi A4/A5)"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between May 2017 and March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos equipados con motor 2.0 TFSI & TDI y sistema híbrido suave.",
-   "fechasTexto": "The affected vehicles were manufactured between May 2017 and March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between May 2017 and March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -70,7 +69,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,22 +94,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00689/20",
-   "mm:audi:type-approval-number-e1-2007-46-1550",
-   "mm:audi:type-fy-audi-q5",
-   "mm:audi:type-approval-number-e1-2007-46-1801",
-   "mm:audi:type-f2",
-   "mm:audi:audi-a6",
-   "mm:audi:type-approval-number-e1-2001-116-0430",
-   "mm:audi:type-b8",
-   "mm:audi:audi-a4-a5"
+   "mm:audi:type-approval-number-e1-2007-46-1550-type-fy-audi-q5",
+   "mm:audi:type-approval-number-e1-2007-46-1801-type-f2-audi-a6-a7",
+   "mm:audi:type-approval-number-e1-2001-116-0430-type-b8-audi-a4-a5",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-may-2017-and-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "45e2a4c5da5d6cd0"
+  "enriquecido": true,
+  "hashContenido": "653b0fb7cfa5b2cb"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10001180"
 }

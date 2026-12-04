@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-14"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "SERIA 07/2016SERIA 12/2018"
+     "numero": "SERIA 07/2016"
+    },
+    {
+     "numero": "SERIA 12/2018"
     }
    ],
    "ean": [],
    "descripcion": "Tire a lo largo de un juego de juguetes de madera que consiste en un carro de aspecto de vaca que contiene 30 bloques de construcción en diferentes formas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón."
   }
  ],
  "riesgo": {
@@ -66,7 +70,11 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "CZ",
+   "EE",
+   "GR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -90,15 +98,16 @@
   "claves": [
    "ref:A12/00925/20",
    "mm:ecotoys:item-n-2019",
-   "ml:ecotoys:seria-07-2016seria-12-2018"
+   "ml:ecotoys:seria-07-2016",
+   "ml:ecotoys:seria-12-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "02f2eab56d713601"
+  "enriquecido": true,
+  "hashContenido": "edb500e0134e7b0b"
  },
  "slug": "tira-a-lo-largo-del-juguete-ecotoys-safety-gate-10001518"
 }

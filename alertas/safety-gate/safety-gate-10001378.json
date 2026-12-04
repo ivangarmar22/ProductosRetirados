@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e13*2007/46*0634"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2 and 21 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 2 and 21 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 2 and 21 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00836/20",
-   "mm:bentley:e13-2007-46-0634"
+   "mm:bentley:e13-2007-46-0634",
+   "ml:bentley:the-affected-vehicles-were-manufactured-between-2-and-21-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f4c9e8a11e675a18"
+  "enriquecido": true,
+  "hashContenido": "6a83c48faa71491e"
  },
  "slug": "coche-de-pasajeros-bentley-safety-gate-10001378"
 }

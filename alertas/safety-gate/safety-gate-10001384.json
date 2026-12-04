@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*1666*13",
-    "Type: R1EC"
+    "Type-approval number: e1*2007/46*1666*13, Type: R1EC"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 18 and 19 September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos coupé/cabriolet de clase electrónica, serie de modelos BR 238.",
-   "fechasTexto": "The affected vehicles were manufactured between 18 and 19 September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 18 and 19 September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00850/20",
-   "mm:mercedes-benz:type-approval-number-e1-2007-46-1666-13",
-   "mm:mercedes-benz:type-r1ec"
+   "mm:mercedes-benz:type-approval-number-e1-2007-46-1666-13-type-r1ec",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-18-and-19-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5aa6a215cb858ba7"
+  "enriquecido": true,
+  "hashContenido": "83693e24c32b1ae2"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001384"
 }

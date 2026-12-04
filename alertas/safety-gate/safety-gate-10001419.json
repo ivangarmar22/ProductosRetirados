@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-10"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "CITROEN"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0530*07 to *09",
-    "e2*2007/46*0531*04 to *07",
+    "Type-approval numbers: e2*2007/46*0530*07 to *09, e2*2007/46*0531*04 to *07",
     "Type: V"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 17 December 2018 and 26 April 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero.",
-   "fechasTexto": "The affected vehicles were manufactured between 17 December 2018 and 26 April 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 17 December 2018 and 26 April 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +93,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00871/20",
-   "mm:citroen:type-approval-numbers-e2-2007-46-0530-07-to-09",
-   "mm:citroen:e2-2007-46-0531-04-to-07",
-   "mm:citroen:type-v"
+   "mm:citroen:type-approval-numbers-e2-2007-46-0530-07-to-09-e2-2007-46-0531-04-to-07",
+   "mm:citroen:type-v",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-17-december-2018-and-26-april-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f2552d4f0e6ea06b"
+  "enriquecido": true,
+  "hashContenido": "e79168f29ba7cf02"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-citroen-safety-gate-10001419"
 }

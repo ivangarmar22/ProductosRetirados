@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2001/116*0335*",
     "Type: 221"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 8 March 2017 and 3 May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos de Clase S (BR 222) y Serie S Coupé/Cabriolet (BR 217) con motores de gasolina de 4,0 l de 8 cilindros.",
-   "fechasTexto": "The affected vehicles were manufactured between 8 March 2017 and 3 May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 8 March 2017 and 3 May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,24 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +96,16 @@
   "claves": [
    "ref:A12/00923/20",
    "mm:mercedes-benz:type-approval-number-e1-2001-116-0335",
-   "mm:mercedes-benz:type-221"
+   "mm:mercedes-benz:type-221",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-8-march-2017-and-3-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "31d56fe7efc520ac"
+  "enriquecido": true,
+  "hashContenido": "741170951d9dda2c"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10001493"
 }

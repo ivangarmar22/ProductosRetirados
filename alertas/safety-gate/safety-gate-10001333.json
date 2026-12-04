@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e4*168/2013*00126*00",
     "Type: SC82"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 20 December 2019 and 10 March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 20 December 2019 and 10 March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 20 December 2019 and 10 March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "HU",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +87,16 @@
   "claves": [
    "ref:A12/00837/20",
    "mm:honda:type-approval-number-e4-168-2013-00126-00",
-   "mm:honda:type-sc82"
+   "mm:honda:type-sc82",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-20-december-2019-and-10-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "46137f4c238bfff7"
+  "enriquecido": true,
+  "hashContenido": "ba5ac89780104813"
  },
  "slug": "moto-honda-safety-gate-10001333"
 }

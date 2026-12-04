@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 June 2013 and 23 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Camioneta de recogida",
-   "fechasTexto": "The affected vehicles were manufactured between 12 June 2013 and 23 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 12 June 2013 and 23 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "LU",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00922/20",
-   "mm:dodge:type-approval-number-individual-approval"
+   "mm:dodge:type-approval-number-individual-approval",
+   "ml:dodge:the-affected-vehicles-were-manufactured-between-12-june-2013-and-23-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0c2856a06bab90c1"
+  "enriquecido": true,
+  "hashContenido": "dd70b8c045432b8c"
  },
  "slug": "camioneta-de-recogida-dodge-safety-gate-10001503"
 }

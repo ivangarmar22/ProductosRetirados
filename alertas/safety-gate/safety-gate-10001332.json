@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-25",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-25"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -32,12 +32,16 @@
    ],
    "lotes": [
     {
-     "numero": "Lot no. 20200418Production date: 2020/04/18"
+     "numero": "Lot no. 20200418"
+    },
+    {
+     "numero": "Production date: 2020/04/18"
     }
    ],
    "ean": [],
    "descripcion": "Mascarilla protectora respiratoria de categoría KN95.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un blíster de plástico con cierre de cremallera que contiene 5 piezas."
   }
  ],
  "riesgo": {
@@ -88,15 +92,16 @@
    "ref:A12/00796/20",
    "mm:mask:kn95",
    "mm:mask:personal-protective-mask-non-medical",
-   "ml:mask:lot-no-20200418production-date-2020-04-18"
+   "ml:mask:lot-no-20200418",
+   "ml:mask:production-date-2020-04-18"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3fb952985c3973cd"
+  "enriquecido": true,
+  "hashContenido": "0ba5bbc572b86532"
  },
  "slug": "mascara-de-filtro-de-particulas-mask-safety-gate-10001332"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Westfalia"
    ],
    "modelos": [
-    "Type-approval numbers: e13*2007/46*1453*",
-    "e1*2007/46*2059*01",
-    "Types: 81",
-    "8H"
+    "Type-approval numbers: e13*2007/46*1453*, e1*2007/46*2059*01",
+    "Types: 81, 8H"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between February 2018 and March 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between February 2018 and March 2020."
+   "fechasTexto": "The affected vehicles were manufactured between February 2018 and March 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,17 +78,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00763/20",
-   "mm:westfalia:type-approval-numbers-e13-2007-46-1453",
-   "mm:westfalia:e1-2007-46-2059-01",
-   "mm:westfalia:types-81"
+   "mm:westfalia:type-approval-numbers-e13-2007-46-1453-e1-2007-46-2059-01",
+   "mm:westfalia:types-81-8h",
+   "ml:westfalia:the-affected-vehicles-were-manufactured-between-february-2018-and-march-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "03c0e21a534ff915"
+  "enriquecido": true,
+  "hashContenido": "70501e73e26453ed"
  },
  "slug": "autocaravana-westfalia-safety-gate-10001256"
 }

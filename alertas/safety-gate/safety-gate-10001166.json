@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-05-06"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -36,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Scooter para adultos en 2 versiones a color: negro con detalles naranjas, o beige-negro-marrón.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE",
+   "PL",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,11 +100,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e21c7b7e53335526"
+  "enriquecido": true,
+  "hashContenido": "0b13996dfca7a65b"
  },
  "slug": "patinete-para-adultos-firefly-safety-gate-10001166"
 }

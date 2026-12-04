@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Liebherr"
    ],
    "modelos": [
-    "Type-approval number: e1*167/2013*00062",
-    "Model: T"
+    "Type-approval number: e1*167/2013*00062, Model: T"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "3 April 2018 to 23 April 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Tractor agrícola",
-   "fechasTexto": "3 April 2018 to 23 April 2020"
+   "fechasTexto": "3 April 2018 to 23 April 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Austria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00759/20",
-   "mm:liebherr:type-approval-number-e1-167-2013-00062",
-   "mm:liebherr:model-t"
+   "mm:liebherr:type-approval-number-e1-167-2013-00062-model-t",
+   "ml:liebherr:3-april-2018-to-23-april-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "83a8d22d66270be1"
+  "enriquecido": true,
+  "hashContenido": "689480c4d1f6bc7c"
  },
  "slug": "tractor-agricola-liebherr-safety-gate-10001266"
 }

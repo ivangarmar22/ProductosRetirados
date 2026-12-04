@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,13 +28,17 @@
    ],
    "modelos": [
     "Model series: BR 453",
-    "Type-approval number: e1*2001/116*0413*40",
-    "Type: 451"
+    "Type-approval number: e1*2001/116*0413*40, Type: 451"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 May 2019 and 28 May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 22 May 2019 and 28 May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 22 May 2019 and 28 May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -77,16 +81,16 @@
   "claves": [
    "ref:A12/00748/20",
    "mm:smart:model-series-br-453",
-   "mm:smart:type-approval-number-e1-2001-116-0413-40",
-   "mm:smart:type-451"
+   "mm:smart:type-approval-number-e1-2001-116-0413-40-type-451",
+   "ml:smart:the-affected-vehicles-were-manufactured-between-22-may-2019-and-28-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "77dc9c00fc640285"
+  "enriquecido": true,
+  "hashContenido": "40005ba4e3f431db"
  },
  "slug": "coche-de-pasajeros-smart-safety-gate-10001219"
 }

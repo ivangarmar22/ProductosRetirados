@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-31"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,36 +31,13 @@
    ],
    "lotes": [
     {
-     "numero": "2020/03/21"
-    },
-    {
-     "numero": "2020/03/26"
-    },
-    {
-     "numero": "2020/03/27"
-    },
-    {
-     "numero": "2020/03/28"
-    },
-    {
-     "numero": "2020/03/29"
-    },
-    {
-     "numero": "2020/04/01"
-    },
-    {
-     "numero": "2020/04/08"
-    },
-    {
-     "numero": "2020/04/14"
-    },
-    {
-     "numero": "2020/04/16"
+     "numero": "2020/03/21, 2020/03/26, 2020/03/27, 2020/03/28, 2020/03/29, 2020/04/01, 2020/04/08, 2020/04/14, 2020/04/16"
     }
    ],
    "ean": [],
    "descripcion": "Mascarilla protectora respiratoria de categoría KN95.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón que contiene 50 unidades."
   }
  ],
  "riesgo": {
@@ -90,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -114,23 +93,15 @@
   "claves": [
    "ref:A12/00629/20",
    "mm:nep:8410",
-   "ml:nep:2020-03-21",
-   "ml:nep:2020-03-26",
-   "ml:nep:2020-03-27",
-   "ml:nep:2020-03-28",
-   "ml:nep:2020-03-29",
-   "ml:nep:2020-04-01",
-   "ml:nep:2020-04-08",
-   "ml:nep:2020-04-14",
-   "ml:nep:2020-04-16"
+   "ml:nep:2020-03-21-2020-03-26-2020-03-27-2020-03-28-2020-03-29-2020-04-01-2020-04-08-2020-04-14-2020-04-16"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "05b01b3ede92ad87"
+  "enriquecido": true,
+  "hashContenido": "5b6a5ee1214fd3b9"
  },
  "slug": "mascara-de-filtro-de-particulas-nep-safety-gate-10001139"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-11-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Mazda"
    ],
    "modelos": [
-    "Type-approval number: e1*2001/116*0448*22",
-    "e1*2001/116*0448*23",
-    "e1*2001/116*0448*24",
-    "e1*2001/116*0448*25"
+    "Type-approval number: e1*2001/116*0448*22, e1*2001/116*0448*23, e1*2001/116*0448*24, e1*2001/116*0448*25"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 December 2014 and 8 December 2015."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóviles de pasajeros equipados con faros tipo led. Serie de modelos CX-5 (KE); Gama de VIN: JMZ KE**** ** 400014-477205.",
-   "fechasTexto": "The affected vehicles were manufactured between 11 December 2014 and 8 December 2015."
+   "fechasTexto": "The affected vehicles were manufactured between 11 December 2014 and 8 December 2015.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,18 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FR",
+   "IE",
+   "LU",
+   "MT",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +88,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00826/20",
-   "mm:mazda:type-approval-number-e1-2001-116-0448-22",
-   "mm:mazda:e1-2001-116-0448-23",
-   "mm:mazda:e1-2001-116-0448-24",
-   "mm:mazda:e1-2001-116-0448-25"
+   "mm:mazda:type-approval-number-e1-2001-116-0448-22-e1-2001-116-0448-23-e1-2001-116-0448-24-e1-2001-116-0448-25",
+   "ml:mazda:the-affected-vehicles-were-manufactured-between-11-december-2014-and-8-december-2015"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "346b13173675d5f3"
+  "enriquecido": true,
+  "hashContenido": "d0937ba87461221f"
  },
  "slug": "coche-de-pasajeros-mazda-safety-gate-10001346"
 }

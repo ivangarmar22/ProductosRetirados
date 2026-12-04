@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,33 +27,19 @@
     "Scania"
    ],
    "modelos": [
-    "Models: N323",
-    "N324",
-    "N333",
-    "N334",
-    "N320",
-    "N330",
-    "N332",
-    "N341",
-    "N351",
-    "Type-approval numbers: re4*2007/46*0038*19",
-    "e4*2007/46*0039*19",
-    "e4*2007/46*0040*15",
-    "e4*2007/46*0045*12",
-    "e4*2007/46*0046*17",
-    "e4*2007/46*0605*10",
-    "e4*2007/46*1128*00 - *03",
-    "e4*2007/46*1129*00 -*03",
-    "e4*2007/46*1130*00 - *03",
-    "e4*2007/46*1131*00 - *03",
-    "e4*2007/46*0030*19",
-    "e4*2007/46*0031*19",
-    "e4*2007/46*0032*16"
+    "Models: N323, N324, N333, N334, N320, N330, N332, N341, N351",
+    "Type-approval numbers: re4*2007/46*0038*19, e4*2007/46*0039*19, e4*2007/46*0040*15, e4*2007/46*0045*12, e4*2007/46*0046*17, e4*2007/46*0605*10",
+    "e4*2007/46*1128*00 - *03, e4*2007/46*1129*00 -*03, e4*2007/46*1130*00 - *03, e4*2007/46*1131*00 - *03, e4*2007/46*0030*19, e4*2007/46*0031*19, e4*2007/46*0032*16,"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Vehicles produced between 2018 and 2020 are affected."
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "Vehicles produced between 2018 and 2020 are affected."
+   "fechasTexto": "Vehicles produced between 2018 and 2020 are affected.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -85,7 +71,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FI",
+   "FR",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,36 +88,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00819/20",
-   "mm:scania:models-n323",
-   "mm:scania:n324",
-   "mm:scania:n333",
-   "mm:scania:n334",
-   "mm:scania:n320",
-   "mm:scania:n330",
-   "mm:scania:n332",
-   "mm:scania:n341",
-   "mm:scania:n351",
-   "mm:scania:type-approval-numbers-re4-2007-46-0038-19",
-   "mm:scania:e4-2007-46-0039-19",
-   "mm:scania:e4-2007-46-0040-15",
-   "mm:scania:e4-2007-46-0045-12",
-   "mm:scania:e4-2007-46-0046-17",
-   "mm:scania:e4-2007-46-0605-10",
-   "mm:scania:e4-2007-46-1128-00-03",
-   "mm:scania:e4-2007-46-1129-00-03",
-   "mm:scania:e4-2007-46-1130-00-03",
-   "mm:scania:e4-2007-46-1131-00-03",
-   "mm:scania:e4-2007-46-0030-19",
-   "mm:scania:e4-2007-46-0031-19",
-   "mm:scania:e4-2007-46-0032-16"
+   "mm:scania:models-n323-n324-n333-n334-n320-n330-n332-n341-n351",
+   "mm:scania:type-approval-numbers-re4-2007-46-0038-19-e4-2007-46-0039-19-e4-2007-46-0040-15-e4-2007-46-0045-12-e4-2007-46-0046-17-e4-2007-46-0605-10",
+   "mm:scania:e4-2007-46-1128-00-03-e4-2007-46-1129-00-03-e4-2007-46-1130-00-03-e4-2007-46-1131-00-03-e4-2007-46-0030-19-e4-2007-46-0031-19-e4-2007-46-0032-16",
+   "ml:scania:vehicles-produced-between-2018-and-2020-are-affected"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a96f0b472b7d3426"
+  "enriquecido": true,
+  "hashContenido": "39c4fdf9f6a4a21c"
  },
  "slug": "camion-scania-safety-gate-10001319"
 }

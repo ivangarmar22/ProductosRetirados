@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-18",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-18"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "Production Date: 2020/03/02Production Line: 200301"
+     "numero": "Production Date: 2020/03/02"
+    },
+    {
+     "numero": "Production Line: 200301"
     }
    ],
    "ean": [],
    "descripcion": "Máscara protectora protectora de media cara blanca tipo KN95, con clip para la nariz y bandas elásticas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve individualmente en una bolsa de plástico."
   }
  ],
  "riesgo": {
@@ -86,15 +90,16 @@
   "claves": [
    "ref:A12/00903/20",
    "mm:inuan:kn95",
-   "ml:inuan:production-date-2020-03-02production-line-200301"
+   "ml:inuan:production-date-2020-03-02",
+   "ml:inuan:production-line-200301"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6d91d73c26bbd108"
+  "enriquecido": true,
+  "hashContenido": "d5fe97094199f1d9"
  },
  "slug": "mascara-de-filtro-de-particulas-inuan-safety-gate-10001504"
 }

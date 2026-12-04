@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 13 November 1998 and 30 September 1999."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con inflador de airbag Takata NADI (Non-Azide Driver Inflator).",
-   "fechasTexto": "The affected vehicles were manufactured between 13 November 1998 and 30 September 1999."
+   "fechasTexto": "The affected vehicles were manufactured between 13 November 1998 and 30 September 1999.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Tailandia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,15 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00832/20",
-   "mm:ford:type-approval-number-individual-approval"
+   "mm:ford:type-approval-number-individual-approval",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-13-november-1998-and-30-september-1999"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9e104a1e127aa6d4"
+  "enriquecido": true,
+  "hashContenido": "59572d19f98d0c11"
  },
  "slug": "coche-de-pasajeros-ford-safety-gate-10001306"
 }

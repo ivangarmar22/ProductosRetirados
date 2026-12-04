@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-29"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -29,12 +29,19 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "CSM 100220EXP: 10.02.2023PRD: 10.02.2020"
+     "numero": "CSM 100220"
+    },
+    {
+     "numero": "EXP: 10.02.2023"
+    },
+    {
+     "numero": "PRD: 10.02.2020"
     }
    ],
    "ean": [],
    "descripcion": "60 ml de gel de manos desinfectante hidroalcohólico transparente. El producto se fabrica en diferentes perfumes.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico transparente con tapa de cierre automático y etiqueta en diferentes colores, dependiendo del perfume (azul, verde, gris, rosa, rojo o amarillo)."
   }
  ],
  "riesgo": {
@@ -65,7 +72,9 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Turquía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -96,15 +105,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00777/20",
-   "ml:symex:csm-100220exp-10-02-2023prd-10-02-2020"
+   "ml:symex:csm-100220",
+   "ml:symex:exp-10-02-2023",
+   "ml:symex:prd-10-02-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b21b473ee1582e13"
+  "enriquecido": true,
+  "hashContenido": "8240c3c1c115a32e"
  },
  "slug": "desinfectante-de-manos-symex-safety-gate-10001302"
 }

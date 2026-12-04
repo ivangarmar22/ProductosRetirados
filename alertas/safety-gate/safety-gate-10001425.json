@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-16"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -24,21 +24,24 @@
   {
    "nombre": "CDL 5",
    "marcas": [
-    "Clair de Lune, So French"
+    "Clair de Lune",
+    "So French"
    ],
    "modelos": [
-    "For Women",
-    "Original",
-    "Natural Spray"
+    "For Women / Original / Natural Spray"
    ],
    "lotes": [
     {
-     "numero": "LOT Nº 335 exp.: 08/2023"
+     "numero": "LOT Nº 335"
+    },
+    {
+     "numero": "exp.: 08/2023"
     }
    ],
    "ean": [],
    "descripcion": "100 ml de eau de parfum naranja.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de vidrio, con boquilla de pulverización incorporada y una tapa de plástico dorado, y se empaqueta en una caja de cartón envuelta en celofán."
   }
  ],
  "riesgo": {
@@ -91,18 +94,20 @@
  "dedup": {
   "claves": [
    "ref:A12/00890/20",
-   "mm:clair-de-lune-so-french:for-women",
-   "mm:clair-de-lune-so-french:original",
-   "mm:clair-de-lune-so-french:natural-spray",
-   "ml:clair-de-lune-so-french:lot-n-335-exp-08-2023"
+   "mm:clair-de-lune:for-women-original-natural-spray",
+   "ml:clair-de-lune:lot-n-335",
+   "ml:clair-de-lune:exp-08-2023",
+   "mm:so-french:for-women-original-natural-spray",
+   "ml:so-french:lot-n-335",
+   "ml:so-french:exp-08-2023"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "19121ac81a1af851"
+  "enriquecido": true,
+  "hashContenido": "94fe4b7c89c5ed2d"
  },
  "slug": "perfume-clair-de-lune-so-french-safety-gate-10001425"
 }

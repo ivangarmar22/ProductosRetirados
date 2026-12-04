@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-19"
  },
  "categoria": {
   "literal": "Artículos de puericultura y equipamiento infantil",
@@ -24,11 +24,11 @@
   {
    "nombre": "Bicycle Gear, Children's front bicycle seat",
    "marcas": [
-    "A.I.&E., BQ"
+    "A.I.&E.",
+    "BQ"
    ],
    "modelos": [
-    "BG-6",
-    "Item No.14248"
+    "BG-6, Item No.14248"
    ],
    "lotes": [
     {
@@ -39,7 +39,8 @@
     "8711252142487"
    ],
    "descripcion": "Asiento infantil delantero (tipo C-15) para bicicletas, hecho de material plástico negro. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -94,17 +95,18 @@
   "claves": [
    "ref:INFO/00071/20",
    "ean:8711252142487",
-   "mm:a-i-e-bq:bg-6",
-   "mm:a-i-e-bq:item-no-14248",
-   "ml:a-i-e-bq:2014107"
+   "mm:a-i-e:bg-6-item-no-14248",
+   "ml:a-i-e:2014107",
+   "mm:bq:bg-6-item-no-14248",
+   "ml:bq:2014107"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ff6ab398291c7658"
+  "enriquecido": true,
+  "hashContenido": "073fc54da98d48b4"
  },
  "slug": "asiento-de-bicicleta-para-ninos-a-i-e-bq-safety-gate-10001369"
 }

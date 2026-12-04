@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-13"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,17 @@
     "Royal Enfield"
    ],
    "modelos": [
-    "e11*168/2013*00274*01",
-    "e5*168/2013*00016*00",
-    "e11*168/2013*00317*00",
-    "e5*168/2013*00017*01",
-    "e5*168/2013*00017*02",
-    "e11*168/2013*00317*00"
+    "e11*168/2013*00274*01, e5*168/2013*00016*00, e11*168/2013*00317*00, e5*168/2013*00017*01, e5*168/2013*00017*02, e11*168/2013*00317*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 October 2017 and 1 May 2020."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 1 October 2017 and 1 May 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1 October 2017 and 1 May 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "India",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,19 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00835/20",
-   "mm:royal-enfield:e11-168-2013-00274-01",
-   "mm:royal-enfield:e5-168-2013-00016-00",
-   "mm:royal-enfield:e11-168-2013-00317-00",
-   "mm:royal-enfield:e5-168-2013-00017-01",
-   "mm:royal-enfield:e5-168-2013-00017-02"
+   "mm:royal-enfield:e11-168-2013-00274-01-e5-168-2013-00016-00-e11-168-2013-00317-00-e5-168-2013-00017-01-e5-168-2013-00017-02-e11-168-2013-00317-00",
+   "ml:royal-enfield:the-affected-vehicles-were-manufactured-between-1-october-2017-and-1-may-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "23d53bad73b5357e"
+  "enriquecido": true,
+  "hashContenido": "a862743b215fc860"
  },
  "slug": "moto-royal-enfield-safety-gate-10001317"
 }

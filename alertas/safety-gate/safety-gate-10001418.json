@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-09",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,18 @@
     "Peugeot"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0532*07 and *09",
-    "e2*2007/46*0533*02",
-    "*05",
-    "*06 and *07",
+    "Type-approval numbers: e2*2007/46*0532*07 and *09, e2*2007/46*0533*02, *05, *06 and *07",
     "Type: V"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 March and 15 April 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero.",
-   "fechasTexto": "The affected vehicles were manufactured between 22 March and 15 April 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 22 March and 15 April 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "PL",
+   "PT",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,18 +89,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00877/20",
-   "mm:peugeot:type-approval-numbers-e2-2007-46-0532-07-and-09",
-   "mm:peugeot:e2-2007-46-0533-02",
-   "mm:peugeot:06-and-07",
-   "mm:peugeot:type-v"
+   "mm:peugeot:type-approval-numbers-e2-2007-46-0532-07-and-09-e2-2007-46-0533-02-05-06-and-07",
+   "mm:peugeot:type-v",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-22-march-and-15-april-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4fbf3f7704c07c16"
+  "enriquecido": true,
+  "hashContenido": "a67e72c6e9e7192c"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-peugeot-safety-gate-10001418"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-16"
  },
  "categoria": {
   "literal": "Guirnaldas luminosas",
@@ -27,14 +27,13 @@
     "Salcar"
    ],
    "modelos": [
-    "X000QNP4XH",
-    "910043",
-    "10m LED"
+    "X000QNP4XH, 910043, 10m LED"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Manguera de luz transparente con lámpara led, 10 m de largo con conexión de energía. La manguera ligera se enrolla en el embalaje exterior.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El embalaje exterior es una caja de cartón cuadrada negra."
   }
  ],
  "riesgo": {
@@ -99,17 +98,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00892/20",
-   "mm:salcar:x000qnp4xh",
-   "mm:salcar:910043",
-   "mm:salcar:10m-led"
+   "mm:salcar:x000qnp4xh-910043-10m-led"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2f8c5def9ca82dd9"
+  "enriquecido": true,
+  "hashContenido": "c21829eec8dbeac6"
  },
  "slug": "manguera-de-luz-led-salcar-safety-gate-10001390"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-17"
  },
  "categoria": {
   "literal": "Artículos de puericultura y equipamiento infantil",
@@ -31,15 +31,13 @@
    ],
    "lotes": [
     {
-     "numero": "October 2017 – January 2020"
-    },
-    {
-     "numero": "serial nr. between ZG0247548 and ZG(0)270529"
+     "numero": "October 2017 – January 2020, serial nr. between ZG0247548 and ZG(0)270529"
     }
    ],
    "ean": [],
    "descripcion": "Asiento de coche para niños. Se puede instalar mirando hacia atrás con una base ISOfix o con el propio cinturón de seguridad de 3 puntos de los vehículos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +67,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,16 +88,15 @@
   "claves": [
    "ref:A12/00772/20",
    "mm:besafe:e4-44r04-16-4006",
-   "ml:besafe:october-2017-january-2020",
-   "ml:besafe:serial-nr-between-zg0247548-and-zg-0-270529"
+   "ml:besafe:october-2017-january-2020-serial-nr-between-zg0247548-and-zg-0-270529"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0f850bbad67e74bd"
+  "enriquecido": true,
+  "hashContenido": "0df0c8d84f6e6595"
  },
  "slug": "asiento-de-coche-para-ninos-besafe-safety-gate-10001257"
 }

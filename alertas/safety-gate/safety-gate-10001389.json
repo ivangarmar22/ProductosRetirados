@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-16"
  },
  "categoria": {
   "literal": "Guirnaldas luminosas",
@@ -27,14 +27,13 @@
     "Salcar"
    ],
    "modelos": [
-    "X000QNN1B9",
-    "910044",
-    "10m LED Licherschlauch 240er Weiß"
+    "X000QNN1B9, 910044, 10m LED Licherschlauch 240er Weiß"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Manguera de luz transparente con lámpara led, 10 m de largo con conexión de energía. Un tubo de luz se enrolla en el embalaje exterior.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El embalaje exterior es una caja cuadrada negra."
   }
  ],
  "riesgo": {
@@ -103,17 +102,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00891/20",
-   "mm:salcar:x000qnn1b9",
-   "mm:salcar:910044",
-   "mm:salcar:10m-led-licherschlauch-240er-wei"
+   "mm:salcar:x000qnn1b9-910044-10m-led-licherschlauch-240er-wei"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e3903784b1232a41"
+  "enriquecido": true,
+  "hashContenido": "87166b5894efe359"
  },
  "slug": "manguera-de-luz-led-salcar-safety-gate-10001389"
 }

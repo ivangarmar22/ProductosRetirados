@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-22"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -32,12 +32,19 @@
    ],
    "lotes": [
     {
-     "numero": "200301Expire Date: 20220318Production date: 20200319"
+     "numero": "200301"
+    },
+    {
+     "numero": "Expire Date: 20220318"
+    },
+    {
+     "numero": "Production date: 20200319"
     }
    ],
    "ean": [],
    "descripcion": "Máscara media de filtración respiratoria protectora KN95 de categoría FFP2 según EN 149.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envuelve individualmente en una bolsa de plástico y se vende en una caja de cartón que contiene 800 piezas."
   }
  ],
  "riesgo": {
@@ -96,15 +103,17 @@
    "ref:A12/00912/20",
    "mm:mlkd:dk-p001",
    "mm:mlkd:ffp2-nr",
-   "ml:mlkd:200301expire-date-20220318production-date-20200319"
+   "ml:mlkd:200301",
+   "ml:mlkd:expire-date-20220318",
+   "ml:mlkd:production-date-20200319"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6c241b121c692940"
+  "enriquecido": true,
+  "hashContenido": "3c124df656a676c8"
  },
  "slug": "mascara-de-filtro-de-particulas-mlkd-safety-gate-10001508"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,13 +27,13 @@
     "Burberry"
    ],
    "modelos": [
-    "Model: OBE1313Q",
-    "colour: 1240"
+    "Model: OBE1313Q, colour: 1240"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Marco de espectáculo metálico.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -71,7 +71,9 @@
   "ccaa": [],
   "paisNotificante": "Finlandia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -91,16 +93,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00828/20",
-   "mm:burberry:model-obe1313q",
-   "mm:burberry:colour-1240"
+   "mm:burberry:model-obe1313q-colour-1240"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ad56d043ce3c108b"
+  "enriquecido": true,
+  "hashContenido": "89289af43f8ca39a"
  },
  "slug": "marco-de-espectaculo-burberry-safety-gate-10001263"
 }

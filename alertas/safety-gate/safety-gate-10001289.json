@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval number: e1*2001/116*0354*25",
-    "Type: 906 AC 35"
+    "Type-approval number: e1*2001/116*0354*25 ,Type: 906 AC 35"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 and 13 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": null,
-   "fechasTexto": "The affected vehicles were manufactured between 9 and 13 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 9 and 13 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -73,16 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00779/20",
-   "mm:mercedes-benz:type-approval-number-e1-2001-116-0354-25",
-   "mm:mercedes-benz:type-906-ac-35"
+   "mm:mercedes-benz:type-approval-number-e1-2001-116-0354-25-type-906-ac-35",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-9-and-13-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1f750bc7bcd796d2"
+  "enriquecido": true,
+  "hashContenido": "e38c504ed8534a62"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10001289"
 }

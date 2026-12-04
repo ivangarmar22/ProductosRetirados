@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-08"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e11*2001/116*0313*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between May 2007 and May 2012."
+    }
+   ],
    "ean": [],
    "descripcion": "Serie de modelos FD.",
-   "fechasTexto": "The affected vehicles were manufactured between May 2007 and May 2012."
+   "fechasTexto": "The affected vehicles were manufactured between May 2007 and May 2012.",
+   "envase": "Gama de VIN: KMHDB51CP8U018757 — KMHDC81TP9U026854."
   }
  ],
  "riesgo": {
@@ -62,7 +67,21 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +91,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00827/20",
-   "mm:hyundai:e11-2001-116-0313"
+   "mm:hyundai:e11-2001-116-0313",
+   "ml:hyundai:the-affected-vehicles-were-manufactured-between-may-2007-and-may-2012"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ad1ee64d64b6a3be"
+  "enriquecido": true,
+  "hashContenido": "43aab50f3123412d"
  },
  "slug": "coche-de-pasajeros-hyundai-safety-gate-10001344"
 }

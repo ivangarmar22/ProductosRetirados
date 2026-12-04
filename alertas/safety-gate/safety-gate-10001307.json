@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-29"
  },
  "categoria": {
   "literal": "Equipos de alumbrado",
@@ -27,13 +27,13 @@
     "Fuxuan"
    ],
    "modelos": [
-    "FX-788T",
-    "FX-788A"
+    "FX-788T, FX-788A"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Lámpara led portátil, blanca y azul recargable, que puede ser operada directamente desde la red eléctrica, las baterías o por el módulo solar. El producto se suministra con un cable de carga.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se envasa en una caja de cartón colorida (azul/verde)."
   }
  ],
  "riesgo": {
@@ -97,16 +97,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00802/20",
-   "mm:fuxuan:fx-788t",
-   "mm:fuxuan:fx-788a"
+   "mm:fuxuan:fx-788t-fx-788a"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e2e75bdfcdfff8d5"
+  "enriquecido": true,
+  "hashContenido": "721ef59b5e4cdcd3"
  },
  "slug": "lampara-torcha-led-portatil-fuxuan-safety-gate-10001307"
 }

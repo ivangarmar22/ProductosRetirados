@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-02",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: GB",
     "e1*2007/46 *1892*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "Manufactured in February 2020"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "Manufactured in February 2020"
+   "fechasTexto": "Manufactured in February 2020",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +81,16 @@
   "claves": [
    "ref:A12/00842/20",
    "mm:audi:type-gb",
-   "mm:audi:e1-2007-46-1892"
+   "mm:audi:e1-2007-46-1892",
+   "ml:audi:manufactured-in-february-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dbdc03e0dee18afa"
+  "enriquecido": true,
+  "hashContenido": "b5d8984b2ac5e6fe"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10001373"
 }

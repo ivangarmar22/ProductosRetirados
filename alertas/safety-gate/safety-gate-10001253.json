@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-05-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-11"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -27,13 +27,13 @@
     "Ray Ban"
    ],
    "modelos": [
-    "Model: ORX6378",
-    "colour: 2905"
+    "Model: ORX6378, colour: 2905"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Marco de gafas en metal dorado con acabado en resina dura de color oscuro.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto también se vendió en línea."
   }
  ],
  "riesgo": {
@@ -71,7 +71,10 @@
   "ccaa": [],
   "paisNotificante": "Finlandia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "MT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,16 +98,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00817/20",
-   "mm:ray-ban:model-orx6378",
-   "mm:ray-ban:colour-2905"
+   "mm:ray-ban:model-orx6378-colour-2905"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "cb632fa89e244c0b"
+  "enriquecido": true,
+  "hashContenido": "2f9dfdd9d2802061"
  },
  "slug": "marco-de-espectaculo-ray-ban-safety-gate-10001253"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-06-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-17"
  },
  "categoria": {
   "literal": "Equipos de protección",
@@ -31,12 +31,19 @@
    ],
    "lotes": [
     {
-     "numero": "Lot number: LK-003-A004Production 91441300053799610KProduction date: 16/03/2020 Expiry Date: 15/03/2021"
+     "numero": "Lot number: LK-003-A004"
+    },
+    {
+     "numero": "Production 91441300053799610K"
+    },
+    {
+     "numero": "Production date: 16/03/2020 Expiry Date: 15/03/2021"
     }
    ],
    "ean": [],
    "descripcion": "Mascarilla protectora respiratoria de la categoría FFP2 según EN 149, fabricada en tejido no tejido.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en conjuntos que consisten en 5 unidades empaquetadas en una bolsa de plástico PE impresa con cierre de cremallera."
   }
  ],
  "riesgo": {
@@ -98,15 +105,17 @@
   "claves": [
    "ref:A12/00881/20",
    "mm:lexuslance:lk-003-a004",
-   "ml:lexuslance:lot-number-lk-003-a004production-91441300053799610kproduction-date-16-03-2020-expiry-date-15-03-2021"
+   "ml:lexuslance:lot-number-lk-003-a004",
+   "ml:lexuslance:production-91441300053799610k",
+   "ml:lexuslance:production-date-16-03-2020-expiry-date-15-03-2021"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f7dcd2d617f42488"
+  "enriquecido": true,
+  "hashContenido": "d49034044056b178"
  },
  "slug": "mascara-de-filtro-de-particulas-lexuslance-safety-gate-10001428"
 }
