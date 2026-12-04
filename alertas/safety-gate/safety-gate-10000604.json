@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "Opel"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0597*09",
-    "e2*2007/46*0597*11 - *13",
+    "Type-approval numbers: e2*2007/46*0597*09, e2*2007/46*0597*11 - *13",
     "Type: Z"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between September and October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Opel: E19-190469, 20-C-028.",
-   "fechasTexto": "The affected vehicles were manufactured between September and October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between September and October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "LU",
+   "NL",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +83,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00209/20",
-   "mm:opel:type-approval-numbers-e2-2007-46-0597-09",
-   "mm:opel:e2-2007-46-0597-11-13",
-   "mm:opel:type-z"
+   "mm:opel:type-approval-numbers-e2-2007-46-0597-09-e2-2007-46-0597-11-13",
+   "mm:opel:type-z",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-september-and-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2ef2de3b6b452a07"
+  "enriquecido": true,
+  "hashContenido": "f16a645a716b4d5b"
  },
  "slug": "coche-de-pasajeros-opel-safety-gate-10000604"
 }

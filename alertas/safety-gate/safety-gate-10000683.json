@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Evobus"
    ],
    "modelos": [
-    "Type-approval numbesr: e1*2007/46*0090",
-    "e1*NKS*0050",
-    "Types: 628 03",
-    "628 09"
+    "Type-approval numbesr: e1*2007/46*0090, e1*NKS*0050",
+    "Types: 628 03, 628 09"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 8 December 2018 to 2 October 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "From 8 December 2018 to 2 October 2019"
+   "fechasTexto": "From 8 December 2018 to 2 October 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +81,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00328/20",
-   "mm:evobus:type-approval-numbesr-e1-2007-46-0090",
-   "mm:evobus:e1-nks-0050",
-   "mm:evobus:types-628-03",
-   "mm:evobus:628-09"
+   "mm:evobus:type-approval-numbesr-e1-2007-46-0090-e1-nks-0050",
+   "mm:evobus:types-628-03-628-09",
+   "ml:evobus:from-8-december-2018-to-2-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1cc6927d0596e1e8"
+  "enriquecido": true,
+  "hashContenido": "5197fa8cfd9b56c9"
  },
  "slug": "autobus-evobus-safety-gate-10000683"
 }

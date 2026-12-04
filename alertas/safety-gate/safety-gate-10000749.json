@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: E5*2007/46*0076"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 5 July 2018 and 29 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de pasajeros equipado con sistema de llamada de emergencia (eCall) bajo el código de recuperación Land Rover: N441.",
-   "fechasTexto": "The affected vehicles were manufactured between 5 July 2018 and 29 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 5 July 2018 and 29 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00413/20",
-   "mm:land-rover:type-approval-number-e5-2007-46-0076"
+   "mm:land-rover:type-approval-number-e5-2007-46-0076",
+   "ml:land-rover:the-affected-vehicles-were-manufactured-between-5-july-2018-and-29-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6ad1142a4b340089"
+  "enriquecido": true,
+  "hashContenido": "2107d27ea0883c86"
  },
  "slug": "coche-de-pasajeros-land-rover-safety-gate-10000749"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Renault"
    ],
    "modelos": [
-    "Type-approval numbers: Captur (e2*2007/46*0684*00)",
-    "Clio (e2*2007/46*0676*00",
-    "e2*2007/46*0676*01",
-    "e2*2007/46*0676*02)",
-    "Zoe (2*2007/46*0251*15)",
-    "Types: XJA",
-    "XJB",
-    "X10"
+    "Type-approval numbers: Captur (e2*2007/46*0684*00), Clio (e2*2007/46*0676*00, e2*2007/46*0676*01, e2*2007/46*0676*02), Zoe (2*2007/46*0251*15)",
+    "Types: XJA, XJB, X10"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between April and October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Renault: 0D9V.",
-   "fechasTexto": "The affected vehicles were manufactured between April and October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between April and October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,19 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "EE",
+   "ES",
+   "FR",
+   "GR",
+   "HR",
+   "NL",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +90,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00239/20",
-   "mm:renault:type-approval-numbers-captur-e2-2007-46-0684-00",
-   "mm:renault:clio-e2-2007-46-0676-00",
-   "mm:renault:e2-2007-46-0676-01",
-   "mm:renault:e2-2007-46-0676-02",
-   "mm:renault:zoe-2-2007-46-0251-15",
-   "mm:renault:types-xja",
-   "mm:renault:xjb",
-   "mm:renault:x10"
+   "mm:renault:type-approval-numbers-captur-e2-2007-46-0684-00-clio-e2-2007-46-0676-00-e2-2007-46-0676-01-e2-2007-46-0676-02-zoe-2-2007-46-0251-15",
+   "mm:renault:types-xja-xjb-x10",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-april-and-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "188f5c67ab70f9fe"
+  "enriquecido": true,
+  "hashContenido": "347998a46a714354"
  },
  "slug": "coche-de-pasajeros-renault-safety-gate-10000649"
 }

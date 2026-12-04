@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*2001/116*0379*45-*46",
     "Type: S-D"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between May and June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Opel: E19-190456.",
-   "fechasTexto": "The affected vehicles were manufactured between May and June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between May and June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +93,16 @@
   "claves": [
    "ref:A12/00384/20",
    "mm:opel:type-approval-number-e1-2001-116-0379-45-46",
-   "mm:opel:type-s-d"
+   "mm:opel:type-s-d",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-may-and-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "56513536e1be9564"
+  "enriquecido": true,
+  "hashContenido": "99801fb45b866016"
  },
  "slug": "coche-de-pasajeros-opel-safety-gate-10000761"
 }

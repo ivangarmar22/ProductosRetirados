@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-05"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -31,14 +31,18 @@
    ],
    "lotes": [
     {
-     "numero": "EXP: 25/08/2020LOT: 25836"
+     "numero": "EXP: 25/08/2020"
+    },
+    {
+     "numero": "LOT: 25836"
     }
    ],
    "ean": [
     "8718692414099"
    ],
    "descripcion": "200 ml de espuma de afeitar.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una lata de aluminio impreso en color con boquilla de plástico negro y tapa de plástico negro."
   }
  ],
  "riesgo": {
@@ -68,7 +72,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Turquía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -93,15 +99,16 @@
    "ref:A12/00243/20",
    "ean:8718692414099",
    "mm:body-x-fuze:normal-skin",
-   "ml:body-x-fuze:exp-25-08-2020lot-25836"
+   "ml:body-x-fuze:exp-25-08-2020",
+   "ml:body-x-fuze:lot-25836"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8952633df7dac8db"
+  "enriquecido": true,
+  "hashContenido": "31bf707d0280ceb3"
  },
  "slug": "espuma-de-afeitar-body-x-fuze-safety-gate-10000518"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-15",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-04-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e4*2001/116*0008*71 to e4*2001/116*0008*72 e4*KS07/46*0011*00 to e4*KS07/46*0011*24"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured from 15/05/2012 to 30/06/2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código Lotus de recuperación: 2019/02R.",
-   "fechasTexto": "The affected vehicles were manufactured from 15/05/2012 to 30/06/2019."
+   "fechasTexto": "The affected vehicles were manufactured from 15/05/2012 to 30/06/2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,9 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00048/20",
-   "mm:lotus:e4-2001-116-0008-71-to-e4-2001-116-0008-72-e4-ks07-46-0011-00-to-e4-ks07-46-0011-24"
+   "mm:lotus:e4-2001-116-0008-71-to-e4-2001-116-0008-72-e4-ks07-46-0011-00-to-e4-ks07-46-0011-24",
+   "ml:lotus:the-affected-vehicles-were-manufactured-from-15-05-2012-to-30-06-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "da1bff08ae102b49"
+  "enriquecido": true,
+  "hashContenido": "34e18982a40fa1d1"
  },
  "slug": "coche-de-pasajeros-lotus-safety-gate-10000299"
 }

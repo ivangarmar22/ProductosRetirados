@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-16"
  },
  "categoria": {
   "literal": "Artículos de puericultura y equipamiento infantil",
@@ -27,12 +27,14 @@
     "by Baby Bubbles"
    ],
    "modelos": [
-    "Sea Foam PC03-BLGN",
-    "Twilight Campfire PC01-WD00"
+    "Sea Foam PC03-BLGN / Twilight Campfire PC01-WD00"
    ],
    "lotes": [
     {
-     "numero": "PC01-WD00PC03-BLGN"
+     "numero": "PC01-WD00"
+    },
+    {
+     "numero": "PC03-BLGN"
     }
    ],
    "ean": [
@@ -40,7 +42,8 @@
     "7350103380282"
    ],
    "descripcion": "Soportes de chupete de perlas de madera y silicio en cajas de cartón.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,7 +77,10 @@
   "ccaa": [],
   "paisNotificante": "Finlandia",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -108,17 +114,17 @@
    "ref:A12/00409/20",
    "ean:7350103380107",
    "ean:7350103380282",
-   "mm:by-baby-bubbles:sea-foam-pc03-blgn",
-   "mm:by-baby-bubbles:twilight-campfire-pc01-wd00",
-   "ml:by-baby-bubbles:pc01-wd00pc03-blgn"
+   "mm:by-baby-bubbles:sea-foam-pc03-blgn-twilight-campfire-pc01-wd00",
+   "ml:by-baby-bubbles:pc01-wd00",
+   "ml:by-baby-bubbles:pc03-blgn"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b7a40f6f663aa40a"
+  "enriquecido": true,
+  "hashContenido": "fb45018227a61f01"
  },
  "slug": "sosten-de-sosten-by-baby-bubbles-safety-gate-10000708"
 }

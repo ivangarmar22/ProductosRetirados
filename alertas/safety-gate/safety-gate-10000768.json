@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e2*2007/46*0642*05",
     "Type: A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between September and October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Citroen: ¿POR QUÉ?",
-   "fechasTexto": "The affected vehicles were manufactured between September and October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between September and October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "ES",
+   "FR",
+   "HU",
+   "PL",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +85,16 @@
   "claves": [
    "ref:A12/00383/20",
    "mm:citroen:type-approval-number-e2-2007-46-0642-05",
-   "mm:citroen:type-a"
+   "mm:citroen:type-a",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-september-and-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f3952194ad65ca46"
+  "enriquecido": true,
+  "hashContenido": "e6ce664721837737"
  },
  "slug": "coche-de-pasajeros-citroen-safety-gate-10000768"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-15"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -27,17 +27,15 @@
     "BECO"
    ],
    "modelos": [
-    "Art.: 9634",
-    "9635",
-    "9636",
-    "9667"
+    "Art.: 9634, 9635, 9636, 9667"
    ],
    "lotes": [],
    "ean": [
     "4013368346709"
    ],
    "descripcion": "Guantes de color (dependiendo de la talla S = turquesa, M = rojo, L = azul); red acolchada entre los dedos; brazalete con cierre de velcro; Artículos 9634 y 9635: En la parte superior: Textil (80 % poliamida, 20 % elastano), palma: 100 % neopreno; Artículos 9636 y 9667: Parte superior y palma: 100 % neopreno",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Cartón de colores con percha"
   }
  ],
  "riesgo": {
@@ -72,7 +70,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "EE",
+   "GR",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -93,18 +96,15 @@
   "claves": [
    "ref:A12/00355/20",
    "ean:4013368346709",
-   "mm:beco:art-9634",
-   "mm:beco:9635",
-   "mm:beco:9636",
-   "mm:beco:9667"
+   "mm:beco:art-9634-9635-9636-9667"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "cf06f7f2eeee0ac9"
+  "enriquecido": true,
+  "hashContenido": "4344a79393f1a952"
  },
  "slug": "guantes-de-natacion-beco-safety-gate-10000721"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: e13*168/2013*00200*01"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 January 2018 and 31 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "La moto.",
-   "fechasTexto": "The affected vehicles were manufactured between 1 January 2018 and 31 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 1 January 2018 and 31 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00281/20",
-   "mm:royal-alloy:type-approval-number-e13-168-2013-00200-01"
+   "mm:royal-alloy:type-approval-number-e13-168-2013-00200-01",
+   "ml:royal-alloy:the-affected-vehicles-were-manufactured-between-1-january-2018-and-31-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "68432c45e5e923e8"
+  "enriquecido": true,
+  "hashContenido": "bad7aa038da8dc99"
  },
  "slug": "moto-royal-alloy-safety-gate-10000684"
 }

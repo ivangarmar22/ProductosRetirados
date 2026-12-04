@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-27",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-18"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -30,7 +30,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Juguete en forma de fútbol aplanado con un borde de iluminación.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -60,7 +61,9 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -86,11 +89,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "92aef45acfbc7dcd"
+  "enriquecido": true,
+  "hashContenido": "588ce29488181cec"
  },
  "slug": "hoverball-amenon-safety-gate-10000716"
 }

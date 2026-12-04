@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,29 +27,18 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0356",
-    "e1*2001/116*0252",
-    "e1*2007/46*0217",
-    "e1*2007/46*1614",
-    "e1*2007/46*1613",
-    "e1*2007/46*1619",
-    "e1*2001/116*0220",
-    "e1*2001/116*0289",
-    "e1*2007/46*0130",
-    "Types: 2H",
-    "2K",
-    "2KN",
-    "SYN2E",
-    "SYN1E",
-    "SZN1E",
-    "7HC",
-    "7HMA",
-    "7J0"
+    "Type-approval numbers: e1*2007/46*0356, e1*2001/116*0252, e1*2007/46*0217, e1*2007/46*1614, e1*2007/46*1613, e1*2007/46*1619, e1*2001/116*0220, e1*2001/116*0289, e1*2007/46*0130",
+    "Types: 2H, 2K, 2KN, SYN2E, SYN1E, SZN1E, 7HC, 7HMA, 7J0"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 17 January 2006 and 16 January 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos con código de recuperación de VW: 01E4.",
-   "fechasTexto": "The affected vehicles were manufactured between 17 January 2006 and 16 January 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 17 January 2006 and 16 January 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "ES",
+   "FI",
+   "FR",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,31 +86,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00220/20",
-   "mm:vw:type-approval-numbers-e1-2007-46-0356",
-   "mm:vw:e1-2001-116-0252",
-   "mm:vw:e1-2007-46-0217",
-   "mm:vw:e1-2007-46-1614",
-   "mm:vw:e1-2007-46-1613",
-   "mm:vw:e1-2007-46-1619",
-   "mm:vw:e1-2001-116-0220",
-   "mm:vw:e1-2001-116-0289",
-   "mm:vw:e1-2007-46-0130",
-   "mm:vw:types-2h",
-   "mm:vw:2kn",
-   "mm:vw:syn2e",
-   "mm:vw:syn1e",
-   "mm:vw:szn1e",
-   "mm:vw:7hc",
-   "mm:vw:7hma",
-   "mm:vw:7j0"
+   "mm:vw:type-approval-numbers-e1-2007-46-0356-e1-2001-116-0252-e1-2007-46-0217-e1-2007-46-1614-e1-2007-46-1613-e1-2007-46-1619-e1-2001-116-0220-e1-2001-116-0289-e1-2007-46-0130",
+   "mm:vw:types-2h-2k-2kn-syn2e-syn1e-szn1e-7hc-7hma-7j0",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-17-january-2006-and-16-january-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ae758ca56a5cdcb9"
+  "enriquecido": true,
+  "hashContenido": "b91cdbfdee4b5112"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-vw-safety-gate-10000562"
 }

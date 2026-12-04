@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,13 +28,17 @@
    ],
    "modelos": [
     "Typ: E",
-    "Type-approval number: e2*2007/46*0623*05",
-    "e2*2007/46*0625*02 bis e2*2007/46*0625*08"
+    "Type-approval number: e2*2007/46*0623*05, e2*2007/46*0625*02 bis e2*2007/46*0625*08"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between July 2018 and November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero bajo el código de recuperación de Peugeot: ¿POR QUÉ?",
-   "fechasTexto": "The affected vehicles were manufactured between July 2018 and November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between July 2018 and November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "MT",
+   "PL",
+   "PT",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,16 +93,16 @@
   "claves": [
    "ref:A12/00342/20",
    "mm:peugeot:typ-e",
-   "mm:peugeot:type-approval-number-e2-2007-46-0623-05",
-   "mm:peugeot:e2-2007-46-0625-02-bis-e2-2007-46-0625-08"
+   "mm:peugeot:type-approval-number-e2-2007-46-0623-05-e2-2007-46-0625-02-bis-e2-2007-46-0625-08",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-july-2018-and-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a7c54420f259659f"
+  "enriquecido": true,
+  "hashContenido": "d1e48ec30fdf4d76"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-peugeot-safety-gate-10000706"
 }

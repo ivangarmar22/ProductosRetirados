@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,17 @@
     "Ford"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0272*22",
-    "e13*2007/46*1911*06",
-    "e9*2007/46*0092*29"
+    "Type-approval numbers: e1*2007/46*0272*22, e13*2007/46*1911*06, e9*2007/46*0092*29"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 14 and 28 January 2020 (Focus), between 14 and 27 January 2020 (Ecosport), between 22 and 26 January 2020 (Transit Connect)"
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Ford: 20S05.",
-   "fechasTexto": "The affected vehicles were manufactured between 14 and 28 January 2020 (Focus), between 14 and 27 January 2020 (Ecosport), between 22 and 26 January 2020 (Transit Connect)"
+   "fechasTexto": "The affected vehicles were manufactured between 14 and 28 January 2020 (Focus), between 14 and 27 January 2020 (Ecosport), between 22 and 26 January 2020 (Transit Connect)",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": null,
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "DK",
+   "ES",
+   "FI",
+   "FR",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00382/20",
-   "mm:ford:type-approval-numbers-e1-2007-46-0272-22",
-   "mm:ford:e13-2007-46-1911-06",
-   "mm:ford:e9-2007-46-0092-29"
+   "mm:ford:type-approval-numbers-e1-2007-46-0272-22-e13-2007-46-1911-06-e9-2007-46-0092-29",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-14-and-28-january-2020-focus-between-14-and-27-january-2020-ecosport-between-22-and-26-january-2020-transit-connect"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0f0aef43dbf78ec4"
+  "enriquecido": true,
+  "hashContenido": "c9e0268dc23fbdc0"
  },
  "slug": "coche-de-pasajeros-ford-safety-gate-10000752"
 }

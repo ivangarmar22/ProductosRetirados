@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e13*2007/46*1479*00 - *05",
     "Type: K2XX"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2015 and 2017."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Cadillac: N192268490.",
-   "fechasTexto": "The affected vehicles were manufactured between 2015 and 2017."
+   "fechasTexto": "The affected vehicles were manufactured between 2015 and 2017.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU",
+   "NL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +83,16 @@
   "claves": [
    "ref:A12/00279/20",
    "mm:cadillac:type-approval-number-e13-2007-46-1479-00-05",
-   "mm:cadillac:type-k2xx"
+   "mm:cadillac:type-k2xx",
+   "ml:cadillac:the-affected-vehicles-were-manufactured-between-2015-and-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0a505995bfd6a762"
+  "enriquecido": true,
+  "hashContenido": "46961a0e9563e318"
  },
  "slug": "coche-de-pasajeros-cadillac-safety-gate-10000669"
 }

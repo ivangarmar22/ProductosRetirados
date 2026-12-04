@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,13 +28,17 @@
    ],
    "modelos": [
     "Type-approval number: e6*2007/46*0318*",
-    "Type: ZE1HE (EU",
-    "M)"
+    "Type: ZE1HE (EU,M)"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 17 December 2018 and 28 February 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Toyota: 19SMD-039.",
-   "fechasTexto": "The affected vehicles were manufactured between 17 December 2018 and 28 February 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 17 December 2018 and 28 February 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,17 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "ES",
+   "FI",
+   "HR",
+   "NL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,15 +89,16 @@
   "claves": [
    "ref:A12/00211/20",
    "mm:toyota:type-approval-number-e6-2007-46-0318",
-   "mm:toyota:type-ze1he-eu"
+   "mm:toyota:type-ze1he-eu-m",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-17-december-2018-and-28-february-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a9b7f1620fb041ec"
+  "enriquecido": true,
+  "hashContenido": "539f5036513e3ed1"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10000607"
 }

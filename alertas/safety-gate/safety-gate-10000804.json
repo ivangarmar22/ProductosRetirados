@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 July 2001 and 6 November 2003."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Nissan: R20A1.",
-   "fechasTexto": "The affected vehicles were manufactured between 19 July 2001 and 6 November 2003."
+   "fechasTexto": "The affected vehicles were manufactured between 19 July 2001 and 6 November 2003.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "GR",
+   "PL",
+   "RO"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,15 +82,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00392/20",
-   "mm:nissan:type-approval-number-individual-approval"
+   "mm:nissan:type-approval-number-individual-approval",
+   "ml:nissan:the-affected-vehicles-were-manufactured-between-19-july-2001-and-6-november-2003"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "52168659c2bbfd7f"
+  "enriquecido": true,
+  "hashContenido": "b77d6db209dbab4e"
  },
  "slug": "coche-de-pasajeros-nissan-safety-gate-10000804"
 }

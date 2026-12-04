@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval numbers: e2*2007/46*0534*09 to e2*2007/46*0534*12",
     "Type: M"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between September and October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Peugeot: EL JTP.",
-   "fechasTexto": "The affected vehicles were manufactured between September and October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between September and October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "ES",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +90,16 @@
   "claves": [
    "ref:A12/00381/20",
    "mm:peugeot:type-approval-numbers-e2-2007-46-0534-09-to-e2-2007-46-0534-12",
-   "mm:peugeot:type-m"
+   "mm:peugeot:type-m",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-september-and-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "726a8362aaa14b20"
+  "enriquecido": true,
+  "hashContenido": "3dc0bdc6a65627ec"
  },
  "slug": "coche-de-pasajeros-peugeot-safety-gate-10000767"
 }

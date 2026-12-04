@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-10"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -32,15 +32,13 @@
    ],
    "lotes": [
     {
-     "numero": "P.D.:03/2017"
-    },
-    {
-     "numero": "E.D:03/2020"
+     "numero": "P.D.:03/2017, E.D:03/2020"
     }
    ],
    "ean": [],
    "descripcion": "320 ml de eau de colonia ligeramente amarilla.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de vidrio transparente con una tapa de botella verde y etiquetado multicolor (verde, amarillo y blanco). La botella se asemeja a la de un producto alimenticio."
   }
  ],
  "riesgo": {
@@ -78,7 +76,9 @@
   "ccaa": [],
   "paisNotificante": "Finlandia",
   "paisOrigen": "Turquía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -103,16 +103,15 @@
    "ref:A12/00213/20",
    "mm:kartopu:80-kolonya",
    "mm:kartopu:s-n-003",
-   "ml:kartopu:p-d-03-2017",
-   "ml:kartopu:e-d-03-2020"
+   "ml:kartopu:p-d-03-2017-e-d-03-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3a6bc10731837928"
+  "enriquecido": true,
+  "hashContenido": "0dca983268290cc1"
  },
  "slug": "perfume-kartopu-safety-gate-10000506"
 }

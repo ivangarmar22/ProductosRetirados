@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,33 +27,19 @@
     "VW"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0539",
-    "e1*2007/46*0623",
-    "e1*2001/116*0301",
-    "e1*2001/116*0450",
-    "e1*96/79*0071",
-    "e1*98/14*0071",
-    "e1*2001/116*0071",
-    "e1*2001/116*0106",
-    "Types: 16",
-    "AU",
-    "5Z",
-    "5N",
-    "1J",
-    "9C",
-    "AW",
-    "7L",
-    "7P",
-    "7PH",
-    "e1*2007/46*1783",
-    "e1*2001/116*0203",
-    "e1*2007/46*0376",
-    "e1*2007/46*0403"
+    "Type-approval numbers: e1*2007/46*0539, e1*2007/46*0623, e1*2001/116*0301, e1*2001/116*0450, e1*96/79*0071, e1*98/14*0071, e1*2001/116*0071, e1*2001/116*0106,",
+    "Types: 16, AU, 5Z, 5N, 1J, 9C, AW, 7L, 7P, 7PH",
+    "e1*2007/46*1783, e1*2001/116*0203, e1*2007/46*0376, e1*2007/46*0403"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 6 January 2006 and 19 December 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de pasajeros bajo el código de recuperación de VW: 01D7.",
-   "fechasTexto": "The affected vehicles were manufactured between 6 January 2006 and 19 December 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 6 January 2006 and 19 December 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -83,7 +69,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "HU",
+   "IE",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -93,28 +85,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00222/20",
-   "mm:vw:type-approval-numbers-e1-2007-46-0539",
-   "mm:vw:e1-2007-46-0623",
-   "mm:vw:e1-2001-116-0301",
-   "mm:vw:e1-2001-116-0450",
-   "mm:vw:e1-96-79-0071",
-   "mm:vw:e1-98-14-0071",
-   "mm:vw:e1-2001-116-0071",
-   "mm:vw:e1-2001-116-0106",
-   "mm:vw:types-16",
-   "mm:vw:7ph",
-   "mm:vw:e1-2007-46-1783",
-   "mm:vw:e1-2001-116-0203",
-   "mm:vw:e1-2007-46-0376",
-   "mm:vw:e1-2007-46-0403"
+   "mm:vw:type-approval-numbers-e1-2007-46-0539-e1-2007-46-0623-e1-2001-116-0301-e1-2001-116-0450-e1-96-79-0071-e1-98-14-0071-e1-2001-116-0071-e1-2001-116-0106",
+   "mm:vw:types-16-au-5z-5n-1j-9c-aw-7l-7p-7ph",
+   "mm:vw:e1-2007-46-1783-e1-2001-116-0203-e1-2007-46-0376-e1-2007-46-0403",
+   "ml:vw:the-affected-vehicles-were-manufactured-between-6-january-2006-and-19-december-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9d7d500e4135a4de"
+  "enriquecido": true,
+  "hashContenido": "20255b702a0f402e"
  },
  "slug": "coche-de-pasajeros-vw-safety-gate-10000556"
 }

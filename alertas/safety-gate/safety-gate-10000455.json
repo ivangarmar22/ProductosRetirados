@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-30"
  },
  "categoria": {
   "literal": "Maquinaria",
@@ -27,8 +27,7 @@
     "BRP"
    ],
    "modelos": [
-    "MXZ",
-    "Renegade"
+    "MXZ, Renegade"
    ],
    "lotes": [
     {
@@ -37,7 +36,8 @@
    ],
    "ean": [],
    "descripcion": "Motos de nieve Ski-Doo MXZ y modelos Renegade equipados con motor 850 E-TEC.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -68,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Canadá",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "FI",
+   "IS"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,17 +87,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00090/20",
-   "mm:brp:mxz",
-   "mm:brp:renegade",
+   "mm:brp:mxz-renegade",
    "ml:brp:2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6e54e219f9a1a846"
+  "enriquecido": true,
+  "hashContenido": "23726ff03c185274"
  },
  "slug": "moto-de-nieve-brp-safety-gate-10000455"
 }

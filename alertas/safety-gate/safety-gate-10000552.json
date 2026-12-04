@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Renault"
    ],
    "modelos": [
-    "Model series: X98",
-    "X87",
-    "Type-approval numbers: e2*2001/116*0327*87",
-    "e2*2001/116*0327*88",
-    "e2*2001/116*0327*89",
-    "e2*2007/46*0008*40",
-    "e2*2007/46*0008*41",
-    "e2*2007/46*0008*42"
+    "Model series: X98, X87",
+    "Type-approval numbers: e2*2001/116*0327*87, e2*2001/116*0327*88, e2*2001/116*0327*89, e2*2007/46*0008*40, e2*2007/46*0008*41, e2*2007/46*0008*42"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured prior to 24 July 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos equipados con motores H4Bt, producidos en Bursa, Valladolid y Novo Mesto bajo el código de retirada Renault: 0D78.",
-   "fechasTexto": "The affected vehicles were manufactured prior to 24 July 2019."
+   "fechasTexto": "The affected vehicles were manufactured prior to 24 July 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,14 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "EE",
+   "FI",
+   "GR",
+   "IE",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +85,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00347/20",
-   "mm:renault:model-series-x98",
-   "mm:renault:x87",
-   "mm:renault:type-approval-numbers-e2-2001-116-0327-87",
-   "mm:renault:e2-2001-116-0327-88",
-   "mm:renault:e2-2001-116-0327-89",
-   "mm:renault:e2-2007-46-0008-40",
-   "mm:renault:e2-2007-46-0008-41",
-   "mm:renault:e2-2007-46-0008-42"
+   "mm:renault:model-series-x98-x87",
+   "mm:renault:type-approval-numbers-e2-2001-116-0327-87-e2-2001-116-0327-88-e2-2001-116-0327-89-e2-2007-46-0008-40-e2-2007-46-0008-41-e2-2007-46-0008-42",
+   "ml:renault:the-affected-vehicles-were-manufactured-prior-to-24-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "49052ee0e44ffbb2"
+  "enriquecido": true,
+  "hashContenido": "77100dc8fb14ec96"
  },
  "slug": "coche-de-pasajeros-renault-safety-gate-10000552"
 }

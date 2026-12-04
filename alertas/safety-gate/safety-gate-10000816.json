@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-30"
  },
  "categoria": {
   "literal": "Guirnaldas luminosas",
@@ -27,13 +27,13 @@
     "DRF"
    ],
    "modelos": [
-    "56567",
-    "62531"
+    "56567; 62531"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Cadena de iluminación con 100 lámparas led blancas no reemplazables. El producto incluye una toma de corriente que permite la conexión de otra cadena de iluminación.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Paquete de embalaje: caja de cartón de colores."
   }
  ],
  "riesgo": {
@@ -89,16 +89,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00400/20",
-   "mm:drf:56567",
-   "mm:drf:62531"
+   "mm:drf:56567-62531"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "016bf6a3cc44c237"
+  "enriquecido": true,
+  "hashContenido": "d600a67db41951ae"
  },
  "slug": "cadena-de-iluminacion-drf-safety-gate-10000816"
 }

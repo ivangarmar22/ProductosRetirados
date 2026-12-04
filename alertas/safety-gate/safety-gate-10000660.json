@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0457*22",
-    "e1*2007/46*0458*17",
-    "e1*2007/46*0459*11",
-    "Types: 639/2",
-    "639/4",
-    "639/5"
+    "Type-approval numbers: e1*2007/46*0457*22, e1*2007/46*0458*17, e1*2007/46*0459*11",
+    "Types: 639/2, 639/4, 639/5"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 and 28 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero bajo el código de recuperación Mercedes-Benz: VS2STANGE.",
-   "fechasTexto": "The affected vehicles were manufactured between 9 and 28 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 9 and 28 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "HU",
+   "LU",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00238/20",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0457-22",
-   "mm:mercedes-benz:e1-2007-46-0458-17",
-   "mm:mercedes-benz:e1-2007-46-0459-11",
-   "mm:mercedes-benz:types-639-2",
-   "mm:mercedes-benz:639-4",
-   "mm:mercedes-benz:639-5"
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0457-22-e1-2007-46-0458-17-e1-2007-46-0459-11",
+   "mm:mercedes-benz:types-639-2-639-4-639-5",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-9-and-28-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ec7cfca4f975a7e0"
+  "enriquecido": true,
+  "hashContenido": "6b514d18138b48bc"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10000660"
 }

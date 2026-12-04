@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e9*168/2013*11258*01"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "25/01/2016 to 01/05/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "La moto.",
-   "fechasTexto": "25/01/2016 to 01/05/2019"
+   "fechasTexto": "25/01/2016 to 01/05/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "GR",
+   "LU",
+   "MT",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00150/20",
-   "mm:triumph-motorcycles:e9-168-2013-11258-01"
+   "mm:triumph-motorcycles:e9-168-2013-11258-01",
+   "ml:triumph-motorcycles:25-01-2016-to-01-05-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f4d754d6f218589e"
+  "enriquecido": true,
+  "hashContenido": "84ae4f71823c32fb"
  },
  "slug": "moto-triumph-motorcycles-safety-gate-10000513"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2026-04-21"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1*98/14*0188*",
     "Type: GG/GY"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 3 June 2002 and 31 June 2015."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Mazda: AF058A.",
-   "fechasTexto": "The affected vehicles were manufactured between 3 June 2002 and 31 June 2015."
+   "fechasTexto": "The affected vehicles were manufactured between 3 June 2002 and 31 June 2015.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,15 +94,16 @@
   "claves": [
    "ref:A12/00343/20",
    "mm:mazda:type-approval-number-e1-98-14-0188",
-   "mm:mazda:type-gg-gy"
+   "mm:mazda:type-gg-gy",
+   "ml:mazda:the-affected-vehicles-were-manufactured-between-3-june-2002-and-31-june-2015"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9397d46251a3457a"
+  "enriquecido": true,
+  "hashContenido": "b7801abb7dcdccf9"
  },
  "slug": "coche-de-pasajeros-mazda-safety-gate-10000701"
 }

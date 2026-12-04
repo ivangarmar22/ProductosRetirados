@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "e2*2007/46*0532*10 to e2*2007/46*0533*08",
     "Type: V"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "21 February 2019 to 9 September 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "21 February 2019 to 9 September 2019"
+   "fechasTexto": "21 February 2019 to 9 September 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +97,16 @@
   "claves": [
    "ref:A12/00348/20",
    "mm:opel:e2-2007-46-0532-10-to-e2-2007-46-0533-08",
-   "mm:opel:type-v"
+   "mm:opel:type-v",
+   "ml:opel:21-february-2019-to-9-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "73bf771ee7888703"
+  "enriquecido": true,
+  "hashContenido": "d90d050268bfc068"
  },
  "slug": "coche-de-pasajeros-opel-safety-gate-10000720"
 }

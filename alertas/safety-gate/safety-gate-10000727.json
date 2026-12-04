@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "Opel"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0532*10",
-    "e2*2007/46*0533*",
+    "Type-approval numbers: e2*2007/46*0532*10; e2*2007/46*0533*",
     "Type: V"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 8 May and 30 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero bajo el código Opel de recuperación: E19-190444, 20-C-018.",
-   "fechasTexto": "The affected vehicles were manufactured between 8 May and 30 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 8 May and 30 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BE",
+   "BG",
+   "DK",
+   "FI",
+   "FR",
+   "GR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +91,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00363/20",
-   "mm:opel:type-approval-numbers-e2-2007-46-0532-10",
-   "mm:opel:e2-2007-46-0533",
-   "mm:opel:type-v"
+   "mm:opel:type-approval-numbers-e2-2007-46-0532-10-e2-2007-46-0533",
+   "mm:opel:type-v",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-8-may-and-30-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ee2c3c438488d202"
+  "enriquecido": true,
+  "hashContenido": "afa410bd3d733467"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-opel-safety-gate-10000727"
 }

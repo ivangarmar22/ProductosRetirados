@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e9*2007/46*6666",
     "Type: KN"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured in 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de pasajeros bajo el código de retirada del asiento: 20BW.",
-   "fechasTexto": "The affected vehicles were manufactured in 2020."
+   "fechasTexto": "The affected vehicles were manufactured in 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "IE",
+   "NL",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +84,16 @@
   "claves": [
    "ref:A12/00324/20",
    "mm:seat:type-approval-number-e9-2007-46-6666",
-   "mm:seat:type-kn"
+   "mm:seat:type-kn",
+   "ml:seat:the-affected-vehicles-were-manufactured-in-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "148d1df0da17ba88"
+  "enriquecido": true,
+  "hashContenido": "400c48d7f3bebd8a"
  },
  "slug": "coche-de-pasajeros-seat-safety-gate-10000687"
 }

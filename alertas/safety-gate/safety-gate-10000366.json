@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-11"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -30,9 +30,12 @@
     "174833G #64 Black"
    ],
    "lotes": [],
-   "ean": [],
+   "ean": [
+    "6924405920142"
+   ],
    "descripcion": "mangos de entrenamiento, negro y azul.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón blanca y verde con imagen de las manijas de entrenamiento"
   }
  ],
  "riesgo": {
@@ -81,15 +84,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00234/20",
+   "ean:6924405920142",
    "mm:kely:174833g-64-black"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3453f9f60de487b4"
+  "enriquecido": true,
+  "hashContenido": "74380c0c4e51a5fa"
  },
  "slug": "barra-de-entrenamiento-kely-safety-gate-10000366"
 }

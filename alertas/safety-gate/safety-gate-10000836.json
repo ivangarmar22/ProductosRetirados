@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-08-05"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,15 +27,15 @@
     "Swat"
    ],
    "modelos": [
-    "Prod: 2017",
-    "Lotto N.HS170210"
+    "Prod: 2017, Lotto N.HS170210"
    ],
    "lotes": [],
    "ean": [
     "8034048372524"
    ],
    "descripcion": "Juego de pistola de juguete de plástico que incluye 3 pistolas, 9 proyectiles con ventosa, 1 objetivo, 1 pinza, 1 brújula, 1 binocular y 1 máscara.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Paquete de embalaje: ampolla"
   }
  ],
  "riesgo": {
@@ -73,7 +73,9 @@
   "ccaa": [],
   "paisNotificante": "Hungría",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,16 +99,15 @@
   "claves": [
    "ref:A12/00396/20",
    "ean:8034048372524",
-   "mm:swat:prod-2017",
-   "mm:swat:lotto-n-hs170210"
+   "mm:swat:prod-2017-lotto-n-hs170210"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "85b02e0e5dd68b6a"
+  "enriquecido": true,
+  "hashContenido": "04b0a588d58fce58"
  },
  "slug": "juego-de-pistola-de-juguete-swat-safety-gate-10000836"
 }

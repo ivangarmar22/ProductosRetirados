@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: e9*168/2013*11005*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between October 2016 and May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta de tres ruedas bajo el código de recuperación Quadro: 001/2019.",
-   "fechasTexto": "The affected vehicles were manufactured between October 2016 and May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between October 2016 and May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Italia",
   "paisOrigen": "Taiwán",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00086/20",
-   "mm:quadro:type-approval-number-e9-168-2013-11005-00"
+   "mm:quadro:type-approval-number-e9-168-2013-11005-00",
+   "ml:quadro:the-affected-vehicles-were-manufactured-between-october-2016-and-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ebbacfda5ba0c748"
+  "enriquecido": true,
+  "hashContenido": "490011da0f08d136"
  },
  "slug": "moto-quadro-safety-gate-10000219"
 }

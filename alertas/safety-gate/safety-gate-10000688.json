@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e9*2007/46*6531",
     "Type: 4701"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 October 2017 and 3 October 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Camioneta con enganche de remolque adaptado bajo el código de recuperación de Mercedes-Benz: VS4AHSTABI.",
-   "fechasTexto": "The affected vehicles were manufactured between 26 October 2017 and 3 October 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 26 October 2017 and 3 October 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "ES",
+   "FR",
+   "GR",
+   "HR",
+   "PT",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +88,16 @@
   "claves": [
    "ref:A12/00322/20",
    "mm:mercedes-benz:type-approval-number-e9-2007-46-6531",
-   "mm:mercedes-benz:type-4701"
+   "mm:mercedes-benz:type-4701",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-26-october-2017-and-3-october-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4ef1911958d5b350"
+  "enriquecido": true,
+  "hashContenido": "0d49c3c1776c9039"
  },
  "slug": "camioneta-de-recogida-mercedes-benz-safety-gate-10000688"
 }

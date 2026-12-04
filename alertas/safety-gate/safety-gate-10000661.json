@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-31"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -31,10 +31,15 @@
     "Type-approval numbers: e1*2007/46*1829*03",
     "Type: F2A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 October and 15 November 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros con el código de recuperación de Mercedes-Benz 7891002.",
-   "fechasTexto": "The affected vehicles were manufactured between 12 October and 15 November 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 12 October and 15 November 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "LU",
+   "PT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +84,16 @@
    "ref:A12/00237/20",
    "mm:mercedes-benz:model-series-br-177",
    "mm:mercedes-benz:type-approval-numbers-e1-2007-46-1829-03",
-   "mm:mercedes-benz:type-f2a"
+   "mm:mercedes-benz:type-f2a",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-12-october-and-15-november-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e2a842562b18ba2d"
+  "enriquecido": true,
+  "hashContenido": "0e29abf4489e8b32"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10000661"
 }

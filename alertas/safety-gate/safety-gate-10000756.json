@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "Peugeot"
    ],
    "modelos": [
-    "Type-approval number: e2*2007/46*0532*11",
-    "e2*2007/46*0533*09",
+    "Type-approval number: e2*2007/46*0532*11, e2*2007/46*0533*09",
     "Type: V"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 16 and 18 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero bajo el código de recuperación de Peugeot: JTC.",
-   "fechasTexto": "The affected vehicles were manufactured between 16 and 18 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 16 and 18 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "ES",
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +81,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00380/20",
-   "mm:peugeot:type-approval-number-e2-2007-46-0532-11",
-   "mm:peugeot:e2-2007-46-0533-09",
-   "mm:peugeot:type-v"
+   "mm:peugeot:type-approval-number-e2-2007-46-0532-11-e2-2007-46-0533-09",
+   "mm:peugeot:type-v",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-16-and-18-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "78776c2b968e29da"
+  "enriquecido": true,
+  "hashContenido": "5c53cc54ac476231"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-peugeot-safety-gate-10000756"
 }

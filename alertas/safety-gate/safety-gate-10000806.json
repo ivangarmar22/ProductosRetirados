@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,31 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0354*22",
-    "*23",
-    "*0424*15",
-    "e1*2007/46*0296*11",
-    "*12",
-    "*0301*18",
-    "*19",
-    "*0304*06",
-    "*0305*11",
-    "*1760*00",
-    "*01",
-    "*1762*00",
-    "*01",
-    "Types: 906AC35",
-    "906AC35/4X4",
-    "906BB50",
-    "906BB35",
-    "906BB35/4x4 906BB50/4x4",
-    "KL3A4",
-    "KL3A5"
+    "Type-approval numbers: e1*2001/116*0354*22, *23, *0424*15, e1*2007/46*0296*11, *12, *0301*18, *19, *0304*06, *0305*11, *1760*00, *01, *1762*00, *01",
+    "Types: 906AC35, 906AC35/4X4, 906BB50, 906BB35, 906BB35/4x4 906BB50/4x4, KL3A4, KL3A5"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 8 February and 19 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero bajo el código de recuperación Mercedes-Benz: VS3HELI (8292253).",
-   "fechasTexto": "The affected vehicles were manufactured between 8 February and 19 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 8 February and 19 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -81,7 +68,23 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IS",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -91,29 +94,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00415/20",
-   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0354-22",
-   "mm:mercedes-benz:0424-15",
-   "mm:mercedes-benz:e1-2007-46-0296-11",
-   "mm:mercedes-benz:0301-18",
-   "mm:mercedes-benz:0304-06",
-   "mm:mercedes-benz:0305-11",
-   "mm:mercedes-benz:1760-00",
-   "mm:mercedes-benz:1762-00",
-   "mm:mercedes-benz:types-906ac35",
-   "mm:mercedes-benz:906ac35-4x4",
-   "mm:mercedes-benz:906bb50",
-   "mm:mercedes-benz:906bb35",
-   "mm:mercedes-benz:906bb35-4x4-906bb50-4x4",
-   "mm:mercedes-benz:kl3a4",
-   "mm:mercedes-benz:kl3a5"
+   "mm:mercedes-benz:type-approval-numbers-e1-2001-116-0354-22-23-0424-15-e1-2007-46-0296-11-12-0301-18-19-0304-06-0305-11-1760-00-01-1762-00-01",
+   "mm:mercedes-benz:types-906ac35-906ac35-4x4-906bb50-906bb35-906bb35-4x4-906bb50-4x4-kl3a4-kl3a5",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-8-february-and-19-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "95ebc4fdfd48dce8"
+  "enriquecido": true,
+  "hashContenido": "0a46089d62929929"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10000806"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,46 +27,18 @@
     "Mercedes- Benz"
    ],
    "modelos": [
-    "Models: 963-0-A",
-    "963-4-A",
-    "963-2-A",
-    "963-0-B",
-    "963-4-B",
-    "963-2-B",
-    "963-0-C",
-    "963-4-D",
-    "963-4-C",
-    "963-0-D",
-    "963-7-E",
-    "963-4-E",
-    "963-2-E",
-    "963-0-F",
-    "963-2-F",
-    "963-8-G",
-    "963-8-H",
-    "Type-approval numbers: e1*2007/46*0726",
-    "e1*2007/46*0727",
-    "*0728",
-    "*0729",
-    "*0730",
-    "*0731",
-    "*0732",
-    "*0733",
-    "*0734",
-    "*0735",
-    "*0736",
-    "*0737",
-    "*0738",
-    "*0739",
-    "*0741",
-    "*0741",
-    "*0742",
-    "*0743"
+    "Models: 963-0-A, 963-4-A, 963-2-A, 963-0-B, 963-4-B, 963-2-B, 963-0-C, 963-4-D, 963-4-C, 963-0-D, 963-7-E, 963-4-E, 963-2-E, 963-0-F, 963-2-F, 963-8-G, 963-8-H",
+    "Type-approval numbers: e1*2007/46*0726, e1*2007/46*0727, *0728, *0729, *0730, *0731, *0732, *0733, *0734, *0735, *0736, *0737, *0738, *0739, *0741, *0741, *0742, *0743"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2 December 2019 to 12 December 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "2 December 2019 to 12 December 2019"
+   "fechasTexto": "2 December 2019 to 12 December 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -96,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "HR",
+   "HU",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -106,48 +89,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00224/20",
-   "mm:mercedes-benz:models-963-0-a",
-   "mm:mercedes-benz:963-4-a",
-   "mm:mercedes-benz:963-2-a",
-   "mm:mercedes-benz:963-0-b",
-   "mm:mercedes-benz:963-4-b",
-   "mm:mercedes-benz:963-2-b",
-   "mm:mercedes-benz:963-0-c",
-   "mm:mercedes-benz:963-4-d",
-   "mm:mercedes-benz:963-4-c",
-   "mm:mercedes-benz:963-0-d",
-   "mm:mercedes-benz:963-7-e",
-   "mm:mercedes-benz:963-4-e",
-   "mm:mercedes-benz:963-2-e",
-   "mm:mercedes-benz:963-0-f",
-   "mm:mercedes-benz:963-2-f",
-   "mm:mercedes-benz:963-8-g",
-   "mm:mercedes-benz:963-8-h",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0726",
-   "mm:mercedes-benz:e1-2007-46-0727",
-   "mm:mercedes-benz:0728",
-   "mm:mercedes-benz:0729",
-   "mm:mercedes-benz:0730",
-   "mm:mercedes-benz:0731",
-   "mm:mercedes-benz:0732",
-   "mm:mercedes-benz:0733",
-   "mm:mercedes-benz:0734",
-   "mm:mercedes-benz:0735",
-   "mm:mercedes-benz:0736",
-   "mm:mercedes-benz:0737",
-   "mm:mercedes-benz:0738",
-   "mm:mercedes-benz:0739",
-   "mm:mercedes-benz:0741",
-   "mm:mercedes-benz:0742",
-   "mm:mercedes-benz:0743"
+   "mm:mercedes-benz:models-963-0-a-963-4-a-963-2-a-963-0-b-963-4-b-963-2-b-963-0-c-963-4-d-963-4-c-963-0-d-963-7-e-963-4-e-963-2-e-963-0-f-963-2-f-963-8-g-963-8-h",
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0726-e1-2007-46-0727-0728-0729-0730-0731-0732-0733-0734-0735-0736-0737-0738-0739-0741-0741-0742-0743",
+   "ml:mercedes-benz:2-december-2019-to-12-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6ef515d1cba6cbf5"
+  "enriquecido": true,
+  "hashContenido": "947a9fe7d0c82fbe"
  },
  "slug": "camion-mercedes-benz-safety-gate-10000638"
 }

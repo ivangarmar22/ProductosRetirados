@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-01"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -30,9 +30,12 @@
     "Traffic: A-03"
    ],
    "lotes": [],
-   "ean": [],
+   "ean": [
+    "8595608805680"
+   ],
    "descripcion": "Juego de alfombrilla de rompecabezas de espuma que consta de diez piezas de 32x32 cm con elementos extraíbles que representan vehículos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un embalaje de plástico transparente con una etiqueta de papel adjunta. El producto también se vendió en línea."
   }
  ],
  "riesgo": {
@@ -93,15 +96,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00422/20",
+   "ean:8595608805680",
    "mm:cosing:traffic-a-03"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "21945838c8c0765a"
+  "enriquecido": true,
+  "hashContenido": "98f15a492dc1c09b"
  },
  "slug": "alfombra-de-juego-de-puzzle-cosing-safety-gate-10000841"
 }

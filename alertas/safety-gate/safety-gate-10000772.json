@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-03",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-30"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -32,7 +32,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Limo de juguete coloreado en cubo de plástico.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +63,9 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "UK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,11 +88,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e5c8d7411d2ed02d"
+  "enriquecido": true,
+  "hashContenido": "fddd1a04265cc3a9"
  },
  "slug": "juguete-de-limo-sambro-safety-gate-10000772"
 }

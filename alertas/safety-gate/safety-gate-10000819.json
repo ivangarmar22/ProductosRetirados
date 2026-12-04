@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e3*2007/46*0300*26",
     "Type: BU"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 14 November and 13 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de retirada de Jeep: VE8.",
-   "fechasTexto": "The affected vehicles were manufactured between 14 November and 13 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 14 November and 13 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "ES",
+   "HU",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +87,16 @@
   "claves": [
    "ref:A12/00412/20",
    "mm:jeep:type-approval-number-e3-2007-46-0300-26",
-   "mm:jeep:type-bu"
+   "mm:jeep:type-bu",
+   "ml:jeep:the-affected-vehicles-were-manufactured-between-14-november-and-13-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "04d8e495aa1b0350"
+  "enriquecido": true,
+  "hashContenido": "71d37787d718dfab"
  },
  "slug": "coche-de-pasajeros-jeep-safety-gate-10000819"
 }

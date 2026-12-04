@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,37 +27,21 @@
     "Bockmann"
    ],
    "modelos": [
-    "Champion Esprit silver + black",
-    "Comfort Esprit silver + black",
-    "HL-AL 2516/20",
-    "HL-AL 3016/20",
-    "KK 3015/20 H",
-    "KT 2513/20",
-    "KT 3015/20 H",
-    "KT 3015/20 M",
-    "KT-P 2513/20",
-    "KT-P 2513/20 M",
-    "KT-P 3015/20 M",
-    "Sales description: Uno Esprit silver + black",
-    "Duo Esprit silver + black",
-    "Duo Esprit C",
-    "Champion Uno Esprit silver + black",
-    "Champion Esprit C",
-    "TL-AL 3015/20",
-    "TL-AL 3015/20 AU",
-    "Type-approval numbers: e1*2007/46*0152*05",
-    "e1*2007/46*0088*04",
-    "e1*2007/46*0175*04",
-    "e1*2007/46*0177*04",
-    "Types: PHA",
-    "AT1",
-    "CHNB",
-    "KKT"
+    "Champion Esprit silver + black, Comfort Esprit silver + black, HL-AL 2516/20, HL-AL 3016/20, KK 3015/20 H, KT 2513/20, KT 3015/20 H, KT 3015/20 M, KT-P 2513/20, KT-P 2513/20 M, KT-P 3015/20 M,",
+    "Sales description: Uno Esprit silver + black, Duo Esprit silver + black, Duo Esprit C, Champion Uno Esprit silver + black, Champion Esprit C,",
+    "TL-AL 3015/20, TL-AL 3015/20 AU",
+    "Type-approval numbers: e1*2007/46*0152*05, e1*2007/46*0088*04, e1*2007/46*0175*04, e1*2007/46*0177*04",
+    "Types: PHA, AT1, CHNB, KKT"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 8 August and 8 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Tráiler",
-   "fechasTexto": "The affected vehicles were manufactured between 8 August and 8 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 8 August and 8 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -87,7 +71,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,40 +85,20 @@
  "dedup": {
   "claves": [
    "ref:A12/00378/20",
-   "mm:bockmann:champion-esprit-silver-black",
-   "mm:bockmann:comfort-esprit-silver-black",
-   "mm:bockmann:hl-al-2516-20",
-   "mm:bockmann:hl-al-3016-20",
-   "mm:bockmann:kk-3015-20-h",
-   "mm:bockmann:kt-2513-20",
-   "mm:bockmann:kt-3015-20-h",
-   "mm:bockmann:kt-3015-20-m",
-   "mm:bockmann:kt-p-2513-20",
-   "mm:bockmann:kt-p-2513-20-m",
-   "mm:bockmann:kt-p-3015-20-m",
-   "mm:bockmann:sales-description-uno-esprit-silver-black",
-   "mm:bockmann:duo-esprit-silver-black",
-   "mm:bockmann:duo-esprit-c",
-   "mm:bockmann:champion-uno-esprit-silver-black",
-   "mm:bockmann:champion-esprit-c",
-   "mm:bockmann:tl-al-3015-20",
-   "mm:bockmann:tl-al-3015-20-au",
-   "mm:bockmann:type-approval-numbers-e1-2007-46-0152-05",
-   "mm:bockmann:e1-2007-46-0088-04",
-   "mm:bockmann:e1-2007-46-0175-04",
-   "mm:bockmann:e1-2007-46-0177-04",
-   "mm:bockmann:types-pha",
-   "mm:bockmann:at1",
-   "mm:bockmann:chnb",
-   "mm:bockmann:kkt"
+   "mm:bockmann:champion-esprit-silver-black-comfort-esprit-silver-black-hl-al-2516-20-hl-al-3016-20-kk-3015-20-h-kt-2513-20-kt-3015-20-h-kt-3015-20-m-kt-p-2513-20-kt-p-2513-20-m-kt-p-3015-20-m",
+   "mm:bockmann:sales-description-uno-esprit-silver-black-duo-esprit-silver-black-duo-esprit-c-champion-uno-esprit-silver-black-champion-esprit-c",
+   "mm:bockmann:tl-al-3015-20-tl-al-3015-20-au",
+   "mm:bockmann:type-approval-numbers-e1-2007-46-0152-05-e1-2007-46-0088-04-e1-2007-46-0175-04-e1-2007-46-0177-04",
+   "mm:bockmann:types-pha-at1-chnb-kkt",
+   "ml:bockmann:the-affected-vehicles-were-manufactured-between-8-august-and-8-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8827dce6d655f9ec"
+  "enriquecido": true,
+  "hashContenido": "5133192bcbc95fdb"
  },
  "slug": "trailer-bockmann-safety-gate-10000751"
 }

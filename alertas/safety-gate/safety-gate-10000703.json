@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,17 @@
     "Subaru"
    ],
    "modelos": [
-    "e1*2007/46*0597*",
-    "e13*2007/46*1648*",
-    "e13*2007/46*1648* (IMPREZA & XV)",
-    "e13*2007/46*1648* (IMPREZA)"
+    "e1*2007/46*0597*, e13*2007/46*1648*, e13*2007/46*1648* (IMPREZA & XV); e13*2007/46*1648* (IMPREZA)"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2017 and 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Subaru: SRT283.",
-   "fechasTexto": "The affected vehicles were manufactured between 2017 and 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 2017 and 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "ES",
+   "GR",
+   "IE",
+   "LU",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00326/20",
-   "mm:subaru:e1-2007-46-0597",
-   "mm:subaru:e13-2007-46-1648",
-   "mm:subaru:e13-2007-46-1648-impreza-xv",
-   "mm:subaru:e13-2007-46-1648-impreza"
+   "mm:subaru:e1-2007-46-0597-e13-2007-46-1648-e13-2007-46-1648-impreza-xv-e13-2007-46-1648-impreza",
+   "ml:subaru:the-affected-vehicles-were-manufactured-between-2017-and-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8226d443c13eb3f8"
+  "enriquecido": true,
+  "hashContenido": "12f96117fb389282"
  },
  "slug": "coche-de-pasajeros-subaru-safety-gate-10000703"
 }

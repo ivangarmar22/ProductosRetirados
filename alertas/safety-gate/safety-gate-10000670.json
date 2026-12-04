@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-02-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e4*168/2013*00025*02",
     "Type: TG1"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 12 March 2018 and 5 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de motor de tres ruedas/motocicleta bajo Harley — Código de recuperación de Davidson: 0175.",
-   "fechasTexto": "The affected vehicles were manufactured between 12 March 2018 and 5 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 12 March 2018 and 5 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "GR",
+   "NL",
+   "SE",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +88,16 @@
   "claves": [
    "ref:A12/00276/20",
    "mm:harley-davidson:type-approval-number-e4-168-2013-00025-02",
-   "mm:harley-davidson:type-tg1"
+   "mm:harley-davidson:type-tg1",
+   "ml:harley-davidson:the-affected-vehicles-were-manufactured-between-12-march-2018-and-5-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9e7c49596dabbb27"
+  "enriquecido": true,
+  "hashContenido": "ab4cf71d3ee80b1c"
  },
  "slug": "vehiculo-de-motor-de-tres-ruedas-harley-davidson-safety-gate-10000670"
 }

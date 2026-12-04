@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2026-02-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,22 +27,18 @@
     "Seat"
    ],
    "modelos": [
-    "e9*2001/116*0072*01",
-    "e9*2001/116*0072*02",
-    "e9*2001/116*0072*03",
-    "e9*2001/116*0072*04",
-    "e9*2001/116*0072*05",
-    "e9*2001/116*0072*06",
-    "e9*2001/116*0072*07",
-    "e9*2001/116*0072*08",
-    "e9*2001/116*0072*09",
-    "e9*2001/116*0072*10",
-    "e9*2001/116*0072*11"
+    "e9*2001/116*0072*01, e9*2001/116*0072*02, e9*2001/116*0072*03, e9*2001/116*0072*04, e9*2001/116*0072*05, e9*2001/116*0072*06, e9*2001/116*0072*07,",
+    "e9*2001/116*0072*08, e9*2001/116*0072*09, e9*2001/116*0072*10, e9*2001/116*0072*11"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "From 2009 to 2013."
+    }
+   ],
    "ean": [],
    "descripcion": "— Año modelo: 2009, 2010, 2011, 2012, 2013; — De Vin: de VSSZZZZ3RZ9R002832 a VSSZZZ3RZDR008861.",
-   "fechasTexto": "From 2009 to 2013."
+   "fechasTexto": "From 2009 to 2013.",
+   "envase": "Países de origen: Portugal y España."
   }
  ],
  "riesgo": {
@@ -73,7 +69,13 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Portugal",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "GR",
+   "MT",
+   "RO"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -83,25 +85,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00337/20",
-   "mm:seat:e9-2001-116-0072-01",
-   "mm:seat:e9-2001-116-0072-02",
-   "mm:seat:e9-2001-116-0072-03",
-   "mm:seat:e9-2001-116-0072-04",
-   "mm:seat:e9-2001-116-0072-05",
-   "mm:seat:e9-2001-116-0072-06",
-   "mm:seat:e9-2001-116-0072-07",
-   "mm:seat:e9-2001-116-0072-08",
-   "mm:seat:e9-2001-116-0072-09",
-   "mm:seat:e9-2001-116-0072-10",
-   "mm:seat:e9-2001-116-0072-11"
+   "mm:seat:e9-2001-116-0072-01-e9-2001-116-0072-02-e9-2001-116-0072-03-e9-2001-116-0072-04-e9-2001-116-0072-05-e9-2001-116-0072-06-e9-2001-116-0072-07",
+   "mm:seat:e9-2001-116-0072-08-e9-2001-116-0072-09-e9-2001-116-0072-10-e9-2001-116-0072-11",
+   "ml:seat:from-2009-to-2013"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ddc69819d1eec02a"
+  "enriquecido": true,
+  "hashContenido": "6ceb3240577c2f15"
  },
  "slug": "coche-de-pasajeros-seat-safety-gate-10000726"
 }

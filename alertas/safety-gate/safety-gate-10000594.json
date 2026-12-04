@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-24"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,14 +29,18 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "051Mfg. Date: 04-2017 Exp. Date: 03-2020"
+     "numero": "051"
+    },
+    {
+     "numero": "Mfg. Date: 04-2017 Exp. Date: 03-2020"
     }
    ],
    "ean": [
     "4011643677258"
    ],
    "descripcion": "Colorante de henna marrón en polvo que se utilizará para la pintura corporal y tatuajes temporales. Para ser dados como regalos en bodas. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una bolsa de plástico con impresión multicolor en el interior de una caja de cartón impresa en forma de cono con una etiqueta."
   }
  ],
  "riesgo": {
@@ -86,15 +90,16 @@
   "claves": [
    "ref:A12/00186/20",
    "ean:4011643677258",
-   "ml:malki-mumtaz:051mfg-date-04-2017-exp-date-03-2020"
+   "ml:malki-mumtaz:051",
+   "ml:malki-mumtaz:mfg-date-04-2017-exp-date-03-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "6349100e85ddcf35"
+  "enriquecido": true,
+  "hashContenido": "09c85404e161643b"
  },
  "slug": "producto-de-henna-malki-mumtaz-safety-gate-10000594"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "Renault"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0676*00",
-    "e2*2007/46*0676*01",
+    "Type-approval numbers: e2*2007/46*0676*00, e2*2007/46*0676*01",
     "Type: BJA"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 10 June and 28 August 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismo fabricado en la planta de Novo Mesto bajo el código Renault de recuperación: 0D7K.",
-   "fechasTexto": "The affected vehicles were manufactured between 10 June and 28 August 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 10 June and 28 August 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "NL",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +82,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00218/20",
-   "mm:renault:type-approval-numbers-e2-2007-46-0676-00",
-   "mm:renault:e2-2007-46-0676-01",
-   "mm:renault:type-bja"
+   "mm:renault:type-approval-numbers-e2-2007-46-0676-00-e2-2007-46-0676-01",
+   "mm:renault:type-bja",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-10-june-and-28-august-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "06e8dad02c0ea6c4"
+  "enriquecido": true,
+  "hashContenido": "4aaab5e83e8875d8"
  },
  "slug": "coche-de-pasajeros-renault-safety-gate-10000555"
 }

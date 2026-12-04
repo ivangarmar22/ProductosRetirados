@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,19 @@
     "Toyota/Lexus"
    ],
    "modelos": [
-    "Lexus SC430: e6*98/14*0084*.",
-    "Type-approval numbers: Yaris: e2*98/14*0248*.",
-    "e2*2001/116*0248*.. Corolla: e11*98/14*0179*.",
-    "e11*98/14*0180*.",
-    "e11*98/14*0181*.. Avensis: e11*2011/116*0196*.. Avensis Verso: e6*98/14*0083*",
-    "Types: YARIS",
-    "P1F",
-    "P1F COROLLA",
-    "E12U",
-    "E12J",
-    "E12T AVENSIS",
-    "T25 AVENSIS VERSO",
-    "M2 LEXUS SC430",
-    "Z4"
+    "Lexus SC430: e6*98/14*0084*..",
+    "Type-approval numbers: Yaris: e2*98/14*0248*.., e2*2001/116*0248*.. Corolla: e11*98/14*0179*.., e11*98/14*0180*.., e11*98/14*0181*.. Avensis: e11*2011/116*0196*.. Avensis Verso: e6*98/14*0083*",
+    "Types: YARIS / P1F / P1F COROLLA / E12U / E12J / E12T AVENSIS / T25 AVENSIS VERSO / M2 LEXUS SC430 / Z4"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2001 and 2014."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Toyota/Lexus: 18SMD-104.",
-   "fechasTexto": "The affected vehicles were manufactured between 2001 and 2014."
+   "fechasTexto": "The affected vehicles were manufactured between 2001 and 2014.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -76,7 +70,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "GR",
+   "HU",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -87,26 +93,17 @@
   "claves": [
    "ref:A12/00376/20",
    "mm:toyota-lexus:lexus-sc430-e6-98-14-0084",
-   "mm:toyota-lexus:type-approval-numbers-yaris-e2-98-14-0248",
-   "mm:toyota-lexus:e2-2001-116-0248-corolla-e11-98-14-0179",
-   "mm:toyota-lexus:e11-98-14-0180",
-   "mm:toyota-lexus:e11-98-14-0181-avensis-e11-2011-116-0196-avensis-verso-e6-98-14-0083",
-   "mm:toyota-lexus:types-yaris",
-   "mm:toyota-lexus:p1f",
-   "mm:toyota-lexus:p1f-corolla",
-   "mm:toyota-lexus:e12u",
-   "mm:toyota-lexus:e12j",
-   "mm:toyota-lexus:e12t-avensis",
-   "mm:toyota-lexus:t25-avensis-verso",
-   "mm:toyota-lexus:m2-lexus-sc430"
+   "mm:toyota-lexus:type-approval-numbers-yaris-e2-98-14-0248-e2-2001-116-0248-corolla-e11-98-14-0179-e11-98-14-0180-e11-98-14-0181-avensis-e11-2011-116-0196-avensis-verso-e6-98-14-0083",
+   "mm:toyota-lexus:types-yaris-p1f-p1f-corolla-e12u-e12j-e12t-avensis-t25-avensis-verso-m2-lexus-sc430-z4",
+   "ml:toyota-lexus:the-affected-vehicles-were-manufactured-between-2001-and-2014"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2da04265b8ff026c"
+  "enriquecido": true,
+  "hashContenido": "16902b9f488b1639"
  },
  "slug": "coche-de-pasajeros-toyota-lexus-safety-gate-10000742"
 }

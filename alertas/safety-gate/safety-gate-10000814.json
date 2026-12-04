@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-30"
  },
  "categoria": {
   "literal": "Guirnaldas luminosas",
@@ -27,13 +27,13 @@
     "DRF"
    ],
    "modelos": [
-    "56503",
-    "62689"
+    "56503; 62689"
    ],
    "lotes": [],
    "ean": [],
    "descripcion": "Cadena de iluminación en forma de cortina con 240 lámparas led de colores no reemplazables. El producto incluye una toma de corriente que permite la conexión de otra cadena de iluminación.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Paquete de embalaje: caja de cartón colorida"
   }
  ],
  "riesgo": {
@@ -93,16 +93,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00399/20",
-   "mm:drf:56503",
-   "mm:drf:62689"
+   "mm:drf:56503-62689"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c10133acf7dbde4c"
+  "enriquecido": true,
+  "hashContenido": "bf5107089773c95d"
  },
  "slug": "cadena-de-iluminacion-drf-safety-gate-10000814"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-01"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -30,9 +30,12 @@
     "A3206NOV"
    ],
    "lotes": [],
-   "ean": [],
+   "ean": [
+    "8591945084375"
+   ],
    "descripcion": "Estera de rompecabezas de espuma que consta de diez piezas de 32x32 cm con elementos extraíbles que representan animales y vehículos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en un embalaje de plástico transparente con una etiqueta de papel adjunta. El producto también se vendió en línea."
   }
  ],
  "riesgo": {
@@ -89,15 +92,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00423/20",
+   "ean:8591945084375",
    "mm:alltoys:a3206nov"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f485dfdcc9906614"
+  "enriquecido": true,
+  "hashContenido": "1c032901b96cc633"
  },
  "slug": "alfombra-de-juego-de-puzzle-alltoys-safety-gate-10000840"
 }

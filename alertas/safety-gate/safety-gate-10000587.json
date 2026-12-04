@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: Individual approval",
     "Type: Pick-up"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 24 June and 1 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Ford: EN 19S40.",
-   "fechasTexto": "The affected vehicles were manufactured between 24 June and 1 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 24 June and 1 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -76,15 +81,16 @@
   "claves": [
    "ref:A12/00210/20",
    "mm:ford:type-approval-number-individual-approval",
-   "mm:ford:type-pick-up"
+   "mm:ford:type-pick-up",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-24-june-and-1-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a8961b67eec7fc20"
+  "enriquecido": true,
+  "hashContenido": "51552a9ee67e2a93"
  },
  "slug": "camioneta-de-recogida-ford-safety-gate-10000587"
 }

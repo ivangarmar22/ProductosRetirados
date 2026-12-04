@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-12",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,17 @@
     "Subaru"
    ],
    "modelos": [
-    "e1*2007/46*0597*",
-    "e13*2007/46*1648*",
-    "e13*2007/46*1648* (IMPREZA/XV)",
-    "e13*2007/46*1648* (IMPREZA)",
-    "e13*2007/46*1305*",
-    "e13*2007/46*1998* (FORESTER)"
+    "e1*2007/46*0597*, e13*2007/46*1648*, e13*2007/46*1648* (IMPREZA/XV); e13*2007/46*1648* (IMPREZA); e13*2007/46*1305*, e13*2007/46*1998* (FORESTER)"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2017 and 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Subaru: SRT284.",
-   "fechasTexto": "The affected vehicles were manufactured between 2017 and 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 2017 and 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +69,18 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "ES",
+   "GR",
+   "LU",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,20 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00327/20",
-   "mm:subaru:e1-2007-46-0597",
-   "mm:subaru:e13-2007-46-1648",
-   "mm:subaru:e13-2007-46-1648-impreza-xv",
-   "mm:subaru:e13-2007-46-1648-impreza",
-   "mm:subaru:e13-2007-46-1305",
-   "mm:subaru:e13-2007-46-1998-forester"
+   "mm:subaru:e1-2007-46-0597-e13-2007-46-1648-e13-2007-46-1648-impreza-xv-e13-2007-46-1648-impreza-e13-2007-46-1305-e13-2007-46-1998-forester",
+   "ml:subaru:the-affected-vehicles-were-manufactured-between-2017-and-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3d221350f4c3e30c"
+  "enriquecido": true,
+  "hashContenido": "6da67c369afc15c6"
  },
  "slug": "coche-de-pasajeros-subaru-safety-gate-10000705"
 }

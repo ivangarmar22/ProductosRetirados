@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-16"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -32,10 +32,15 @@
     "Vehicles equipped with supercharged 2ZR engines",
     "e11*KS07/46*4079"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "18/07/2017 through 12/04/2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros.",
-   "fechasTexto": "18/07/2017 through 12/04/2018"
+   "fechasTexto": "18/07/2017 through 12/04/2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,16 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "DK",
+   "ES",
+   "FI",
+   "HU",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,15 +92,16 @@
    "mm:toyota:model-code-nsp131",
    "mm:toyota:model-year-2017-2018",
    "mm:toyota:vehicles-equipped-with-supercharged-2zr-engines",
-   "mm:toyota:e11-ks07-46-4079"
+   "mm:toyota:e11-ks07-46-4079",
+   "ml:toyota:18-07-2017-through-12-04-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "948aeedea42f4b7b"
+  "enriquecido": true,
+  "hashContenido": "d6c8bb4d8c6fae93"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10000591"
 }

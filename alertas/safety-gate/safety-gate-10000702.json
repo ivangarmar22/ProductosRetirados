@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-06-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,19 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Model series: BR 176",
-    "BR 246",
-    "BR 117",
+    "Model series: BR 176, BR 246, BR 117",
     "Type-approval number: e1*2001/116*0470*15-*18",
     "Type: 245 G"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 28 August 2014 and 2 November 2017."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Mercedes-Benz: 9190204.",
-   "fechasTexto": "The affected vehicles were manufactured between 28 August 2014 and 2 November 2017."
+   "fechasTexto": "The affected vehicles were manufactured between 28 August 2014 and 2 November 2017.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +69,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "HR",
+   "HU",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,19 +92,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00346/20",
-   "mm:mercedes-benz:model-series-br-176",
-   "mm:mercedes-benz:br-246",
-   "mm:mercedes-benz:br-117",
+   "mm:mercedes-benz:model-series-br-176-br-246-br-117",
    "mm:mercedes-benz:type-approval-number-e1-2001-116-0470-15-18",
-   "mm:mercedes-benz:type-245-g"
+   "mm:mercedes-benz:type-245-g",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-28-august-2014-and-2-november-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a562535c4d76763f"
+  "enriquecido": true,
+  "hashContenido": "b761f6185f3f9654"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10000702"
 }

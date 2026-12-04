@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,17 @@
     "Renault"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0014*38",
-    "e2*2007/46*0014*39",
-    "e2*2007/46*0104*19",
-    "e2*98/14*0213*66",
-    "e2*98/14*0213*67"
+    "Type-approval numbers: e2*2007/46*0014*38, e2*2007/46*0014*39, e2*2007/46*0104*19, e2*98/14*0213*66, e2*98/14*0213*67"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 28 March and 06 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero fabricado en Sandouville con el código de recuperación Renault: 0D4U.",
-   "fechasTexto": "The affected vehicles were manufactured between 28 March and 06 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 28 March and 06 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "NL",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,19 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00236/20",
-   "mm:renault:type-approval-numbers-e2-2007-46-0014-38",
-   "mm:renault:e2-2007-46-0014-39",
-   "mm:renault:e2-2007-46-0104-19",
-   "mm:renault:e2-98-14-0213-66",
-   "mm:renault:e2-98-14-0213-67"
+   "mm:renault:type-approval-numbers-e2-2007-46-0014-38-e2-2007-46-0014-39-e2-2007-46-0104-19-e2-98-14-0213-66-e2-98-14-0213-67",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-28-march-and-06-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f26fba0b929ca7b1"
+  "enriquecido": true,
+  "hashContenido": "f2677aa3eb079c4f"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-renault-safety-gate-10000643"
 }

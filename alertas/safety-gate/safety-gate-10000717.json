@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type: Z-B",
     "e8*2007/46*0264*04 - 08"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2 May 2017 to 21 February 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "2 May 2017 to 21 February 2019"
+   "fechasTexto": "2 May 2017 to 21 February 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HR",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +95,16 @@
   "claves": [
    "ref:A12/00349/20",
    "mm:opel:type-z-b",
-   "mm:opel:e8-2007-46-0264-04-08"
+   "mm:opel:e8-2007-46-0264-04-08",
+   "ml:opel:2-may-2017-to-21-february-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "52b2b16cdc66866f"
+  "enriquecido": true,
+  "hashContenido": "fcf826d6c3a82183"
  },
  "slug": "coche-de-pasajeros-opel-safety-gate-10000717"
 }

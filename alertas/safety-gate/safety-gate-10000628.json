@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval number: e1*2007/46*0457*19",
-    "*21",
+    "Type-approval number: e1*2007/46*0457*19, *21",
     "Type: 639/2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 8 March and 3 May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Mercedes-Benz: VS2POLSTA.",
-   "fechasTexto": "The affected vehicles were manufactured between 8 March and 3 May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 8 March and 3 May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "HU",
+   "IE",
+   "PL",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,16 +87,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00215/20",
-   "mm:mercedes-benz:type-approval-number-e1-2007-46-0457-19",
-   "mm:mercedes-benz:type-639-2"
+   "mm:mercedes-benz:type-approval-number-e1-2007-46-0457-19-21",
+   "mm:mercedes-benz:type-639-2",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-8-march-and-3-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0a73690b224b7c1a"
+  "enriquecido": true,
+  "hashContenido": "c02d598dd216aec5"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10000628"
 }

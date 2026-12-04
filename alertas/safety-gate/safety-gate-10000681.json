@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1 * 2007/46 * 0284 *",
     "Type: 4H"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between December 2009 and September 2016."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros con conducción a la derecha bajo el código de recuperación Audi: 48O8.",
-   "fechasTexto": "The affected vehicles were manufactured between December 2009 and September 2016."
+   "fechasTexto": "The affected vehicles were manufactured between December 2009 and September 2016.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "HU"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +82,16 @@
   "claves": [
    "ref:A12/00323/20",
    "mm:audi:type-approval-number-e1-2007-46-0284",
-   "mm:audi:type-4h"
+   "mm:audi:type-4h",
+   "ml:audi:the-affected-vehicles-were-manufactured-between-december-2009-and-september-2016"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ab43a47278ae95ad"
+  "enriquecido": true,
+  "hashContenido": "42b3bf0fc36d32df"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10000681"
 }

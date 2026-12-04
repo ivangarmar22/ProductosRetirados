@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-21"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -31,12 +31,22 @@
    ],
    "lotes": [
     {
-     "numero": "ORD00240039_01ORD00240040_01ORD00240041_01ORD00240042_01"
+     "numero": "ORD00240039_01"
+    },
+    {
+     "numero": "ORD00240040_01"
+    },
+    {
+     "numero": "ORD00240041_01"
+    },
+    {
+     "numero": "ORD00240042_01"
     }
    ],
    "ean": [],
    "descripcion": "Dinosaurio de juguete de plástico controlado a distancia. Batería alimentada.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja de cartón con ventana de plástico"
   }
  ],
  "riesgo": {
@@ -68,7 +78,9 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,15 +101,18 @@
   "claves": [
    "ref:A11/00026/20",
    "mm:pepco:item-n0-304848",
-   "ml:pepco:ord00240039-01ord00240040-01ord00240041-01ord00240042-01"
+   "ml:pepco:ord00240039-01",
+   "ml:pepco:ord00240040-01",
+   "ml:pepco:ord00240041-01",
+   "ml:pepco:ord00240042-01"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e3737433236c98cc"
+  "enriquecido": true,
+  "hashContenido": "b5ea385c503ca9e4"
  },
  "slug": "juguete-de-plastico-pepco-safety-gate-10000731"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-30",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-16"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -32,14 +32,21 @@
    ],
    "lotes": [
     {
-     "numero": "Batch: B20209Best By: 08/28/21LOT: PBTDBL181508"
+     "numero": "Batch: B20209"
+    },
+    {
+     "numero": "Best By: 08/28/21"
+    },
+    {
+     "numero": "LOT: PBTDBL181508"
     }
    ],
    "ean": [
     "00815579028849"
    ],
    "descripcion": "16 ml de tinta amarilla del tatuaje.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico transparente con boquilla dosificadora y tapón de tornillo."
   }
  ],
  "riesgo": {
@@ -95,15 +102,17 @@
    "ean:00815579028849",
    "mm:tina-davies:2-blonde",
    "mm:tina-davies:ref-pbtdbl-1-2",
-   "ml:tina-davies:batch-b20209best-by-08-28-21lot-pbtdbl181508"
+   "ml:tina-davies:batch-b20209",
+   "ml:tina-davies:best-by-08-28-21",
+   "ml:tina-davies:lot-pbtdbl181508"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "277cdf58e9c3c79b"
+  "enriquecido": true,
+  "hashContenido": "e6e98b8702ed8e08"
  },
  "slug": "tinta-de-tatuaje-tina-davies-safety-gate-10000357"
 }

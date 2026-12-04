@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-06",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-30"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "E11*2007/46*3784",
     "Model 2020"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "11/09/2019 to 26/11/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros.",
-   "fechasTexto": "11/09/2019 to 26/11/2019"
+   "fechasTexto": "11/09/2019 to 26/11/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +81,16 @@
   "claves": [
    "ref:A12/00195/20",
    "mm:land-rover:e11-2007-46-3784",
-   "mm:land-rover:model-2020"
+   "mm:land-rover:model-2020",
+   "ml:land-rover:11-09-2019-to-26-11-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2e00780b7395c09e"
+  "enriquecido": true,
+  "hashContenido": "e233c57c5538f43f"
  },
  "slug": "coche-de-pasajeros-land-rover-safety-gate-10000627"
 }

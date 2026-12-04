@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-07",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e2*2007/46*0388*",
     "Type: X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 February 2014 and 30 March 2016."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero bajo el código de recuperación Toyota: 19SMD-080.",
-   "fechasTexto": "The affected vehicles were manufactured between 26 February 2014 and 30 March 2016."
+   "fechasTexto": "The affected vehicles were manufactured between 26 February 2014 and 30 March 2016.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "HU",
+   "IE",
+   "NL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +90,16 @@
   "claves": [
    "ref:A12/00208/20",
    "mm:toyota:type-approval-number-e2-2007-46-0388",
-   "mm:toyota:type-x"
+   "mm:toyota:type-x",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-26-february-2014-and-30-march-2016"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "06085abfc9919d7e"
+  "enriquecido": true,
+  "hashContenido": "f77fa19df0ae6791"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-toyota-safety-gate-10000605"
 }

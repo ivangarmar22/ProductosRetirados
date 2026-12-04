@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-05",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "CITROEN"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0623*05",
-    "e2*2007/46*0625*02 to e2*2007/46*0625*08",
+    "Type-approval numbers: e2*2007/46*0623*05, e2*2007/46*0625*02 to e2*2007/46*0625*08",
     "Type: E"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between July 2018 and November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Citroen: A HAZ.",
-   "fechasTexto": "The affected vehicles were manufactured between July 2018 and November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between July 2018 and November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,21 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "EE",
+   "FR",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +92,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00344/20",
-   "mm:citroen:type-approval-numbers-e2-2007-46-0623-05",
-   "mm:citroen:e2-2007-46-0625-02-to-e2-2007-46-0625-08",
-   "mm:citroen:type-e"
+   "mm:citroen:type-approval-numbers-e2-2007-46-0623-05-e2-2007-46-0625-02-to-e2-2007-46-0625-08",
+   "mm:citroen:type-e",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-july-2018-and-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "22335703825b5cae"
+  "enriquecido": true,
+  "hashContenido": "06e4069e87da8fee"
  },
  "slug": "coche-de-pasajeros-citroen-safety-gate-10000704"
 }

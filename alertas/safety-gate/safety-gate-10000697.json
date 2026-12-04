@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-10",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-03-10"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,12 +29,13 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "Exp. 2020"
+     "numero": "Unknown, Exp. 2020"
     }
    ],
    "ean": [],
    "descripcion": "Henna en polvo para el cabello y las manos en una caja verde",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Caja verde; ‘Especial Nadra Special For Golden Brown Hair & Hands’, con bolsa interior."
   }
  ],
  "riesgo": {
@@ -87,15 +88,15 @@
  "dedup": {
   "claves": [
    "ref:A12/00369/20",
-   "ml:special-nadra:exp-2020"
+   "ml:special-nadra:unknown-exp-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "38189a3183eab3a1"
+  "enriquecido": true,
+  "hashContenido": "6aef71894a72fadd"
  },
  "slug": "polvo-de-henna-special-nadra-safety-gate-10000697"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-08-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e13*2007/46*0992*",
     "Type: 992"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 February and 5 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Porsche: AKC1.",
-   "fechasTexto": "The affected vehicles were manufactured between 26 February and 5 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 26 February and 5 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "GR",
+   "HR",
+   "IE",
+   "NL",
+   "PL",
+   "PT",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +94,16 @@
   "claves": [
    "ref:A12/00217/20",
    "mm:porsche:type-approval-number-e13-2007-46-0992",
-   "mm:porsche:type-992"
+   "mm:porsche:type-992",
+   "ml:porsche:the-affected-vehicles-were-manufactured-between-26-february-and-5-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5ea5eb387d02c342"
+  "enriquecido": true,
+  "hashContenido": "b6aeec671eb81456"
  },
  "slug": "coche-de-pasajeros-porsche-safety-gate-10000647"
 }

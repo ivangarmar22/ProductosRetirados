@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-18"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -32,12 +32,19 @@
    ],
    "lotes": [
     {
-     "numero": "Batch: RD76B90IMX40 Exp: 30/04/2023Lot. SS271"
+     "numero": "Batch: RD76B90IMX40"
+    },
+    {
+     "numero": "Exp: 30/04/2023"
+    },
+    {
+     "numero": "Lot. SS271"
     }
    ],
    "ean": [],
    "descripcion": "29,6 ml de tinta roja de tatuaje en un frasco de plástico transparente equipado con una boquilla dosificadora y una tapa atornillada.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Botella indicando marca y lote."
   }
  ],
  "riesgo": {
@@ -67,7 +74,9 @@
   "ccaa": [],
   "paisNotificante": "Italia",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -92,15 +101,17 @@
    "ref:A12/00456/20",
    "mm:intenze:article-st1083rc",
    "mm:intenze:ref-1036c08318d05140476",
-   "ml:intenze:batch-rd76b90imx40-exp-30-04-2023lot-ss271"
+   "ml:intenze:batch-rd76b90imx40",
+   "ml:intenze:exp-30-04-2023",
+   "ml:intenze:lot-ss271"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1402d1c7e2e6e970"
+  "enriquecido": true,
+  "hashContenido": "f447eb2dddf38952"
  },
  "slug": "tinta-de-tatuaje-intenze-safety-gate-10000893"
 }

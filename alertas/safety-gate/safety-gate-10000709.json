@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-26"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -27,8 +27,7 @@
     "AWESOME"
    ],
    "modelos": [
-    "Nicotine content: 0 mg",
-    "3 mg or 6 mg"
+    "Nicotine content: 0 mg, 3 mg or 6 mg"
    ],
    "lotes": [
     {
@@ -39,7 +38,8 @@
     "8802269102004"
    ],
    "descripcion": "Rellenar recipiente con 100 ml de líquido para cigarrillos electrónicos.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico naranja con tapa de tornillo y cerradura de seguridad para niños."
   }
  ],
  "riesgo": {
@@ -93,17 +93,16 @@
   "claves": [
    "ref:A12/00312/20",
    "ean:8802269102004",
-   "mm:awesome:nicotine-content-0-mg",
-   "mm:awesome:3-mg-or-6-mg",
+   "mm:awesome:nicotine-content-0-mg-3-mg-or-6-mg",
    "ml:awesome:item-n-hk2269"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "629863cc376f2a40"
+  "enriquecido": true,
+  "hashContenido": "5a571da18a9652db"
  },
  "slug": "liquido-para-cigarrillos-electronicos-awesome-safety-gate-10000709"
 }

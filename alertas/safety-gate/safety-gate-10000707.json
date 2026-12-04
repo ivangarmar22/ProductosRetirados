@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-26",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: e4*2002/24*3114*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between October 2014 and May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta bajo el código de recuperación de Suzuki: C82.",
-   "fechasTexto": "The affected vehicles were manufactured between October 2014 and May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between October 2014 and May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,16 @@
   "ccaa": [],
   "paisNotificante": "Bélgica",
   "paisOrigen": "Indonesia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DE",
+   "ES",
+   "GR",
+   "LU",
+   "PL",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +86,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00321/20",
-   "mm:suzuki:type-approval-number-e4-2002-24-3114-00"
+   "mm:suzuki:type-approval-number-e4-2002-24-3114-00",
+   "ml:suzuki:the-affected-vehicles-were-manufactured-between-october-2014-and-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1997207f281c91b5"
+  "enriquecido": true,
+  "hashContenido": "0b1b340deaedd389"
  },
  "slug": "moto-suzuki-safety-gate-10000707"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-02"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,13 +28,17 @@
    ],
    "modelos": [
     "Model series: X52",
-    "Type-approval numbers: e2*2001/1616*0314*90",
-    "e2*2001/116*0314*91"
+    "Type-approval numbers: e2*2001/1616*0314*90, e2*2001/116*0314*91"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured before 26 July 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros equipado con motor H4Bt, producido en Pitești, SOMACA, Tánger bajo el código Dacia de recuperación: 0D9F.",
-   "fechasTexto": "The affected vehicles were manufactured before 26 July 2019."
+   "fechasTexto": "The affected vehicles were manufactured before 26 July 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "GR",
+   "RO",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,16 +84,16 @@
   "claves": [
    "ref:A12/00219/20",
    "mm:dacia:model-series-x52",
-   "mm:dacia:type-approval-numbers-e2-2001-1616-0314-90",
-   "mm:dacia:e2-2001-116-0314-91"
+   "mm:dacia:type-approval-numbers-e2-2001-1616-0314-90-e2-2001-116-0314-91",
+   "ml:dacia:the-affected-vehicles-were-manufactured-before-26-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fab4c33b2e6173d5"
+  "enriquecido": true,
+  "hashContenido": "175b2087d4c44bf7"
  },
  "slug": "coche-de-pasajeros-dacia-safety-gate-10000557"
 }

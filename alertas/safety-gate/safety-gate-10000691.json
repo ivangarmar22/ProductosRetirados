@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-09-07"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -32,12 +32,16 @@
    ],
    "lotes": [
     {
-     "numero": "All models delivered after October 2018Sizes 25.5 to 30.5"
+     "numero": "All models delivered after October 2018"
+    },
+    {
+     "numero": "Sizes 25.5 to 30.5"
     }
    ],
    "ean": [],
    "descripcion": "Par de botas de esquí en tamaños 25.5 a 30.5. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +71,9 @@
   "ccaa": [],
   "paisNotificante": "Austria",
   "paisOrigen": "Austria",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -97,15 +103,16 @@
    "ref:INFO/00034/20",
    "mm:fischer:item-number-u18519",
    "mm:fischer:travers-series",
-   "ml:fischer:all-models-delivered-after-october-2018sizes-25-5-to-30-5"
+   "ml:fischer:all-models-delivered-after-october-2018",
+   "ml:fischer:sizes-25-5-to-30-5"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "ee94addf0dea764c"
+  "enriquecido": true,
+  "hashContenido": "3b481f46663e4be3"
  },
  "slug": "bota-de-esqui-fischer-safety-gate-10000691"
 }

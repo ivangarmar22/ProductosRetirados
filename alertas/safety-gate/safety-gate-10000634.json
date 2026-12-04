@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -31,10 +31,15 @@
     "Type-approval number: e1*2007/46*1885*00",
     "Type: H1GLE"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 3 July 2018 and 19 June 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros equipado con una tercera fila de asientos bajo el código de recuperación Mercedes-Benz: 9290003.",
-   "fechasTexto": "The affected vehicles were manufactured between 3 July 2018 and 19 June 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 3 July 2018 and 19 June 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -76,15 +81,16 @@
    "ref:A12/00214/20",
    "mm:mercedes-benz:model-series-br-167",
    "mm:mercedes-benz:type-approval-number-e1-2007-46-1885-00",
-   "mm:mercedes-benz:type-h1gle"
+   "mm:mercedes-benz:type-h1gle",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-3-july-2018-and-19-june-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f112a86f274c7148"
+  "enriquecido": true,
+  "hashContenido": "be9f5c9fd5de7092"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10000634"
 }

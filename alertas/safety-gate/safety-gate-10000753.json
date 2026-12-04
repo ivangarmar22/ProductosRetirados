@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: e9*2007/46*3165*00"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 6 November 2019 and 29 January 2020."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Ford: 20S06.",
-   "fechasTexto": "The affected vehicles were manufactured between 6 November 2019 and 29 January 2020."
+   "fechasTexto": "The affected vehicles were manufactured between 6 November 2019 and 29 January 2020.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,19 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Rumanía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DE",
+   "DK",
+   "ES",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "RO",
+   "SE",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +89,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00375/20",
-   "mm:ford:type-approval-number-e9-2007-46-3165-00"
+   "mm:ford:type-approval-number-e9-2007-46-3165-00",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-6-november-2019-and-29-january-2020"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9bae855e18dfff81"
+  "enriquecido": true,
+  "hashContenido": "3ad8beb5eaf47757"
  },
  "slug": "coche-de-pasajeros-ford-safety-gate-10000753"
 }

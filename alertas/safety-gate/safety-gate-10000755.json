@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-03-04",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-09-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0300*16 - *17",
-    "e1*2007/46*1761*00",
-    "Types: 906BA35",
-    "FL3A4"
+    "Type-approval numbers: e1*2007/46*0300*16 - *17, e1*2007/46*1761*00",
+    "Types: 906BA35, FL3A4"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 7 January and 19 August 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero bajo el código de recuperación Mercedes-Benz: VS3UNTEVER (3390097).",
-   "fechasTexto": "The affected vehicles were manufactured between 7 January and 19 August 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 7 January and 19 August 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,18 +78,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00379/20",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0300-16-17",
-   "mm:mercedes-benz:e1-2007-46-1761-00",
-   "mm:mercedes-benz:types-906ba35",
-   "mm:mercedes-benz:fl3a4"
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0300-16-17-e1-2007-46-1761-00",
+   "mm:mercedes-benz:types-906ba35-fl3a4",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-between-7-january-and-19-august-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7056d530237d0db1"
+  "enriquecido": true,
+  "hashContenido": "8d6e87133f14fc14"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10000755"
 }

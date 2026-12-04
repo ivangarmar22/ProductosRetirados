@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-12-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -24,22 +24,22 @@
   {
    "nombre": "RAV4, HIGHLANDER, LAND CRUISER PRADO (Toyota), RX350, RX450H (Lexus)",
    "marcas": [
-    "Lexus, Toyota"
+    "Lexus",
+    "Toyota"
    ],
    "modelos": [
-    "Type-approval numbers: e6*2007/46*0166",
-    "e1*2007/46*0231 (Toyota)",
-    "e6*2007/46*0163 (Lexus)",
-    "Types: XA4 (EU",
-    "M)",
-    "J15TM TMG (Toyota)",
-    "AL2 (EU",
-    "M) (Lexus)"
+    "Type-approval numbers: e6*2007/46*0166, e1*2007/46*0231 (Toyota), e6*2007/46*0163 (Lexus)",
+    "Types: XA4 (EU, M), J15TM TMG (Toyota), AL2 (EU, M) (Lexus)"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between May 2015 and February 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código 19SMD-121.",
-   "fechasTexto": "The affected vehicles were manufactured between May 2015 and February 2018."
+   "fechasTexto": "The affected vehicles were manufactured between May 2015 and February 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +69,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "HR",
+   "HU",
+   "PL",
+   "RO",
+   "SE",
+   "SI",
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,21 +91,20 @@
  "dedup": {
   "claves": [
    "ref:A12/00216/20",
-   "mm:lexus-toyota:type-approval-numbers-e6-2007-46-0166",
-   "mm:lexus-toyota:e1-2007-46-0231-toyota",
-   "mm:lexus-toyota:e6-2007-46-0163-lexus",
-   "mm:lexus-toyota:types-xa4-eu",
-   "mm:lexus-toyota:j15tm-tmg-toyota",
-   "mm:lexus-toyota:al2-eu",
-   "mm:lexus-toyota:m-lexus"
+   "mm:lexus:type-approval-numbers-e6-2007-46-0166-e1-2007-46-0231-toyota-e6-2007-46-0163-lexus",
+   "mm:lexus:types-xa4-eu-m-j15tm-tmg-toyota-al2-eu-m-lexus",
+   "ml:lexus:the-affected-vehicles-were-manufactured-between-may-2015-and-february-2018",
+   "mm:toyota:type-approval-numbers-e6-2007-46-0166-e1-2007-46-0231-toyota-e6-2007-46-0163-lexus",
+   "mm:toyota:types-xa4-eu-m-j15tm-tmg-toyota-al2-eu-m-lexus",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-may-2015-and-february-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "977576ed4082f040"
+  "enriquecido": true,
+  "hashContenido": "3b81e6ffc508a290"
  },
  "slug": "coche-de-pasajeros-lexus-toyota-safety-gate-10000642"
 }

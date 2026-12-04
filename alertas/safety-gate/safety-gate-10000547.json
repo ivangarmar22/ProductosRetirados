@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-02-11",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-31"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,19 +27,18 @@
     "Evobus"
    ],
    "modelos": [
-    "Models: 628 02",
-    "628 03",
-    "628 09",
-    "633 04",
-    "Type-approval numbers: e1*2007/46*0087",
-    "e1*2007/46*0090",
-    "e1*NKS*0050",
-    "e1*2007/46*0014"
+    "Models: 628 02, 628 03, 628 09, 633 04",
+    "Type-approval numbers: e1*2007/46*0087, e1*2007/46*0090, e1*NKS*0050, e1*2007/46*0014"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The vehicles affected were produced between February 2013 and December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "The vehicles affected were produced between February 2013 and December 2019."
+   "fechasTexto": "The vehicles affected were produced between February 2013 and December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -79,22 +80,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00225/20",
-   "mm:evobus:models-628-02",
-   "mm:evobus:628-03",
-   "mm:evobus:628-09",
-   "mm:evobus:633-04",
-   "mm:evobus:type-approval-numbers-e1-2007-46-0087",
-   "mm:evobus:e1-2007-46-0090",
-   "mm:evobus:e1-nks-0050",
-   "mm:evobus:e1-2007-46-0014"
+   "mm:evobus:models-628-02-628-03-628-09-633-04",
+   "mm:evobus:type-approval-numbers-e1-2007-46-0087-e1-2007-46-0090-e1-nks-0050-e1-2007-46-0014",
+   "ml:evobus:the-vehicles-affected-were-produced-between-february-2013-and-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d9dd437466fabab2"
+  "enriquecido": true,
+  "hashContenido": "dddb9d709e64389b"
  },
  "slug": "autobus-evobus-safety-gate-10000547"
 }
