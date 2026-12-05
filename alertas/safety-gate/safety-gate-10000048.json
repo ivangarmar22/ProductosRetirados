@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-19",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,21 +27,18 @@
     "Evobus"
    ],
    "modelos": [
-    "Models: 628 02",
-    "632 07",
-    "633 04",
-    "633 01",
-    "634 01",
-    "Type-approval numbers: e1*2007/46*0087",
-    "e1*2007/46*0132",
-    "e1*2007/46*0014",
-    "e1*2007/46*0012",
-    "e1*2007/46*0202"
+    "Models: 628 02, 632 07, 633 04, 633 01, 634 01",
+    "Type-approval numbers: e1*2007/46*0087, e1*2007/46*0132, e1*2007/46*0014, e1*2007/46*0012, e1*2007/46*0202"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "December 2015 to November 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Autobús",
-   "fechasTexto": "December 2015 to November 2019"
+   "fechasTexto": "December 2015 to November 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -81,24 +78,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00065/19",
-   "mm:evobus:models-628-02",
-   "mm:evobus:632-07",
-   "mm:evobus:633-04",
-   "mm:evobus:633-01",
-   "mm:evobus:634-01",
-   "mm:evobus:type-approval-numbers-e1-2007-46-0087",
-   "mm:evobus:e1-2007-46-0132",
-   "mm:evobus:e1-2007-46-0014",
-   "mm:evobus:e1-2007-46-0012",
-   "mm:evobus:e1-2007-46-0202"
+   "mm:evobus:models-628-02-632-07-633-04-633-01-634-01",
+   "mm:evobus:type-approval-numbers-e1-2007-46-0087-e1-2007-46-0132-e1-2007-46-0014-e1-2007-46-0012-e1-2007-46-0202",
+   "ml:evobus:december-2015-to-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "cdb65f7ceda091d2"
+  "enriquecido": true,
+  "hashContenido": "0a1fd06ec42d459f"
  },
  "slug": "autobus-evobus-safety-gate-10000048"
 }

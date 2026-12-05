@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-02"
  },
  "categoria": {
   "literal": "Maquinaria",
@@ -31,12 +31,16 @@
    ],
    "lotes": [
     {
-     "numero": "120380Production date: 2017-03-01"
+     "numero": "120380"
+    },
+    {
+     "numero": "Production date: 2017-03-01"
     }
    ],
    "ean": [],
    "descripcion": "Combinación de mitra y sierra de banco.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende o entrega en una caja de cartón. El producto también se vendió en línea."
   }
  ],
  "riesgo": {
@@ -95,15 +99,16 @@
   "claves": [
    "ref:A11/00002/19",
    "mm:power-craft:48455",
-   "ml:power-craft:120380production-date-2017-03-01"
+   "ml:power-craft:120380",
+   "ml:power-craft:production-date-2017-03-01"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "2a4f67ea94fadc80"
+  "enriquecido": true,
+  "hashContenido": "f028f0e75f12568f"
  },
  "slug": "sierra-combinada-de-mitra-y-banco-power-craft-safety-gate-10000049"
 }

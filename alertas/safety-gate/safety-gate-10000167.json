@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-05"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,14 +29,18 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "B 189P 220717"
+     "numero": "B 189"
+    },
+    {
+     "numero": "P 220717"
     }
    ],
    "ean": [
     "8901030561856"
    ],
    "descripcion": "50 g de loción blanqueadora de piel en un tubo de plástico blanco y rosa con la imagen de una mujer, y una gorra rosa.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón blanco y rosa con la imagen de una mujer."
   }
  ],
  "riesgo": {
@@ -98,15 +102,16 @@
   "claves": [
    "ref:A12/00085/19",
    "ean:8901030561856",
-   "ml:fair-lovely:b-189p-220717"
+   "ml:fair-lovely:b-189",
+   "ml:fair-lovely:p-220717"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b78e8318c4f5fdc0"
+  "enriquecido": true,
+  "hashContenido": "ccf24236d0522902"
  },
  "slug": "producto-aclarador-de-la-piel-fair-lovely-safety-gate-10000167"
 }

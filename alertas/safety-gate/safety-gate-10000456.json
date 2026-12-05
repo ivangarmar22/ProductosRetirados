@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Arion, Axion"
    ],
    "modelos": [
-    "e1*167/2013*00096*03",
-    "e13*167/2013*00070*03 and individual approvals",
-    "A44",
-    "A74",
-    "A09",
-    "A23"
+    "e1*167/2013*00096*03, e13*167/2013*00070*03 and individual approvals",
+    "A44, A74, A09, A23"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "22.7.2019 to 27.11.2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Tractor/Tractor agrícola",
-   "fechasTexto": "22.7.2019 to 27.11.2019"
+   "fechasTexto": "22.7.2019 to 27.11.2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,14 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR",
+   "DK",
+   "EE",
+   "PL",
+   "SK",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +85,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00065/20",
-   "mm:arion-axion:e1-167-2013-00096-03",
-   "mm:arion-axion:e13-167-2013-00070-03-and-individual-approvals",
-   "mm:arion-axion:a44",
-   "mm:arion-axion:a74",
-   "mm:arion-axion:a09",
-   "mm:arion-axion:a23"
+   "mm:arion-axion:e1-167-2013-00096-03-e13-167-2013-00070-03-and-individual-approvals",
+   "mm:arion-axion:a44-a74-a09-a23",
+   "ml:arion-axion:22-7-2019-to-27-11-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d6f3ee971f51ff55"
+  "enriquecido": true,
+  "hashContenido": "3de53cb70060bf57"
  },
  "slug": "tractor-tractor-agricola-arion-axion-safety-gate-10000456"
 }

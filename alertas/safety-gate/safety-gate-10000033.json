@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,13 +27,17 @@
     "Land Rover"
    ],
    "modelos": [
-    "Type-approval numbers: E11*2007/46*0649",
-    "E11*2007/46*0909"
+    "Type-approval numbers: E11*2007/46*0649, E11*2007/46*0909"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 15 and 20 February 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de pasajeros bajo el código de recuperación de Land Rover: N306.",
-   "fechasTexto": "The affected vehicles were manufactured between 15 and 20 February 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 15 and 20 February 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +67,11 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Reino Unido",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR",
+   "GR",
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,16 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00019/20",
-   "mm:land-rover:type-approval-numbers-e11-2007-46-0649",
-   "mm:land-rover:e11-2007-46-0909"
+   "mm:land-rover:type-approval-numbers-e11-2007-46-0649-e11-2007-46-0909",
+   "ml:land-rover:the-affected-vehicles-were-manufactured-between-15-and-20-february-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0269927c0cc11b82"
+  "enriquecido": true,
+  "hashContenido": "9e5c5b7fab384477"
  },
  "slug": "coche-de-pasajeros-land-rover-safety-gate-10000033"
 }

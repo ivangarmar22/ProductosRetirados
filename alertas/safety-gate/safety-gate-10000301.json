@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,21 @@
     "Hyundai"
    ],
    "modelos": [
-    "Type-approval numbers: e4*2007/46*1054",
-    "e4*2007/46*1157",
-    "Types: AD",
-    "AE"
+    "Type-approval numbers: e4*2007/46*1054, e4*2007/46*1157",
+    "Types: AD, AE"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 July and 31 August 2019 (Elantra, IONIQ Hybrid)"
+    },
+    {
+     "numero": "and between 4 July and 31 August 2019 (IONIQ Elektro)"
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Hyundai: 91C064.",
-   "fechasTexto": "The affected vehicles were manufactured between 1 July and 31 August 2019 (Elantra, IONIQ Hybrid)and between 4 July and 31 August 2019 (IONIQ Elektro)"
+   "fechasTexto": "The affected vehicles were manufactured between 1 July and 31 August 2019 (Elantra, IONIQ Hybrid)and between 4 July and 31 August 2019 (IONIQ Elektro)",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +71,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "FI",
+   "IE",
+   "LU",
+   "PL",
+   "ES",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,17 +90,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00037/20",
-   "mm:hyundai:type-approval-numbers-e4-2007-46-1054",
-   "mm:hyundai:e4-2007-46-1157",
-   "mm:hyundai:types-ad"
+   "mm:hyundai:type-approval-numbers-e4-2007-46-1054-e4-2007-46-1157",
+   "mm:hyundai:types-ad-ae",
+   "ml:hyundai:the-affected-vehicles-were-manufactured-between-1-july-and-31-august-2019-elantra-ioniq-hybrid",
+   "ml:hyundai:and-between-4-july-and-31-august-2019-ioniq-elektro"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3f1c79db537b5281"
+  "enriquecido": true,
+  "hashContenido": "68d3bcf9cde5ffb3"
  },
  "slug": "coche-de-pasajeros-hyundai-safety-gate-10000301"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,13 +28,17 @@
    ],
    "modelos": [
     "Model series: X87",
-    "Type-approval numbers: e2*2001/116*0327*87",
-    "e2*2001/116*0327*88"
+    "Type-approval numbers: e2*2001/116*0327*87, e2*2001/116*0327*88"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 13 November and 20 December 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Turismos fabricados en Valladolid bajo el código Renault de retirada: 0D61.",
-   "fechasTexto": "The affected vehicles were manufactured between 13 November and 20 December 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 13 November and 20 December 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,14 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FR",
+   "IE",
+   "NL",
+   "PL",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,16 +86,16 @@
   "claves": [
    "ref:A12/00128/20",
    "mm:renault:model-series-x87",
-   "mm:renault:type-approval-numbers-e2-2001-116-0327-87",
-   "mm:renault:e2-2001-116-0327-88"
+   "mm:renault:type-approval-numbers-e2-2001-116-0327-87-e2-2001-116-0327-88",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-13-november-and-20-december-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8778c0545046446a"
+  "enriquecido": true,
+  "hashContenido": "b547b99d6e9126a0"
  },
  "slug": "coche-de-pasajeros-renault-safety-gate-10000479"
 }

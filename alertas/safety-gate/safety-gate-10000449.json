@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Model: 250",
     "Type-approval number: e3*2007/46*0049*24"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "26.9.2018 to 14.11.2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "26.9.2018 to 14.11.2019"
+   "fechasTexto": "26.9.2018 to 14.11.2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +70,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "LU",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +86,16 @@
   "claves": [
    "ref:A12/00067/20",
    "mm:fiat:model-250",
-   "mm:fiat:type-approval-number-e3-2007-46-0049-24"
+   "mm:fiat:type-approval-number-e3-2007-46-0049-24",
+   "ml:fiat:26-9-2018-to-14-11-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0791b11b272ac7d1"
+  "enriquecido": true,
+  "hashContenido": "7505afdbe29b8bc0"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-fiat-safety-gate-10000449"
 }

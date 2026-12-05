@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-03-19"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: e13*2007/46*1911*04"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 21 March 2018 and 07 March 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Ford: EN 19S50.",
-   "fechasTexto": "The affected vehicles were manufactured between 21 March 2018 and 07 March 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 21 March 2018 and 07 March 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,15 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "PL",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +85,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00002/20",
-   "mm:ford:type-approval-number-e13-2007-46-1911-04"
+   "mm:ford:type-approval-number-e13-2007-46-1911-04",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-21-march-2018-and-07-march-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a24ee97d9a211b89"
+  "enriquecido": true,
+  "hashContenido": "c14a680dcec38114"
  },
  "slug": "coche-de-pasajeros-ford-safety-gate-10000382"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: 1*2007/46*0412*17",
-    "e1*2007/46*0172*10",
-    "Typеs: X6",
-    "M7X"
+    "Type-approval numbers: 1*2007/46*0412*17, e1*2007/46*0172*10",
+    "Typеs: X6, M7X"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 11 September 2013 and 9 November 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de BMW: 0052920200.",
-   "fechasTexto": "The affected vehicles were manufactured between 11 September 2013 and 9 November 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 11 September 2013 and 9 November 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -65,7 +68,25 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IS",
+   "IE",
+   "LU",
+   "MT",
+   "PL",
+   "SK",
+   "SI",
+   "ES",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -75,18 +96,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00042/20",
-   "mm:bmw:type-approval-numbers-1-2007-46-0412-17",
-   "mm:bmw:e1-2007-46-0172-10",
-   "mm:bmw:typ-s-x6",
-   "mm:bmw:m7x"
+   "mm:bmw:type-approval-numbers-1-2007-46-0412-17-e1-2007-46-0172-10",
+   "mm:bmw:typ-s-x6-m7x",
+   "ml:bmw:the-affected-vehicles-were-manufactured-between-11-september-2013-and-9-november-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "766b297c698b3d89"
+  "enriquecido": true,
+  "hashContenido": "028239679ca6c62b"
  },
  "slug": "coche-de-pasajeros-bmw-safety-gate-10000294"
 }

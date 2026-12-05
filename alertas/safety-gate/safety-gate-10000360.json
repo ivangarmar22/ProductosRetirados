@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-16"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -31,15 +31,13 @@
    ],
    "lotes": [
     {
-     "numero": "B20209"
-    },
-    {
-     "numero": "Exp 08/20/21"
+     "numero": "B20209, Exp 08/20/21"
     }
    ],
    "ean": [],
    "descripcion": "15 ml de tinta de tatuaje gris. El producto también se vendió en línea.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico transparente con boquilla dosificadora y tapón de tornillo."
   }
  ],
  "riesgo": {
@@ -69,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Suecia",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,16 +89,15 @@
   "claves": [
    "ref:A12/00105/20",
    "mm:tina-davies:1-grey",
-   "ml:tina-davies:b20209",
-   "ml:tina-davies:exp-08-20-21"
+   "ml:tina-davies:b20209-exp-08-20-21"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "0dcf0f8c55a7b758"
+  "enriquecido": true,
+  "hashContenido": "06c3c9a12e234ca5"
  },
  "slug": "tinta-de-tatuaje-tina-davies-safety-gate-10000360"
 }

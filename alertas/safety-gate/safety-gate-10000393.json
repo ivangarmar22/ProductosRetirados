@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,32 +27,19 @@
     "Scania"
    ],
    "modelos": [
-    "Types: N323",
-    "N324",
-    "N333",
-    "N334",
-    "N322",
-    "N330",
-    "N331",
-    "N332",
-    "N340",
-    "N341",
-    "e4*2007/46*0040*15",
-    "e4*2007/46*0045*12",
-    "e4*2007/46*1128*00-*03",
-    "e4*2007/46*1129*00-03",
-    "e4*2007/46*1130*00-*03",
-    "e4*2007/46*1131*00-*03",
-    "e4*2007/46*0030*19",
-    "e4*2007/46*0031*19",
-    "e4*2007/46*0032*16",
-    "e4*2007/46*0038*19",
-    "e4*2007/46*0039*19"
+    "Types: N323, N324, N333, N334, N322, N330, N331, N332, N340, N341",
+    "e4*2007/46*0040*15, e4*2007/46*0045*12",
+    "e4*2007/46*1128*00-*03, e4*2007/46*1129*00-03, e4*2007/46*1130*00-*03, e4*2007/46*1131*00-*03, e4*2007/46*0030*19, e4*2007/46*0031*19, e4*2007/46*0032*16, e4*2007/46*0038*19, e4*2007/46*0039*19"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2016 to 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "2016 to 2019"
+   "fechasTexto": "2016 to 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -82,7 +69,16 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Grecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -92,35 +88,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00028/20",
-   "mm:scania:types-n323",
-   "mm:scania:n324",
-   "mm:scania:n333",
-   "mm:scania:n334",
-   "mm:scania:n322",
-   "mm:scania:n330",
-   "mm:scania:n331",
-   "mm:scania:n332",
-   "mm:scania:n340",
-   "mm:scania:n341",
-   "mm:scania:e4-2007-46-0040-15",
-   "mm:scania:e4-2007-46-0045-12",
-   "mm:scania:e4-2007-46-1128-00-03",
-   "mm:scania:e4-2007-46-1129-00-03",
-   "mm:scania:e4-2007-46-1130-00-03",
-   "mm:scania:e4-2007-46-1131-00-03",
-   "mm:scania:e4-2007-46-0030-19",
-   "mm:scania:e4-2007-46-0031-19",
-   "mm:scania:e4-2007-46-0032-16",
-   "mm:scania:e4-2007-46-0038-19",
-   "mm:scania:e4-2007-46-0039-19"
+   "mm:scania:types-n323-n324-n333-n334-n322-n330-n331-n332-n340-n341",
+   "mm:scania:e4-2007-46-0040-15-e4-2007-46-0045-12",
+   "mm:scania:e4-2007-46-1128-00-03-e4-2007-46-1129-00-03-e4-2007-46-1130-00-03-e4-2007-46-1131-00-03-e4-2007-46-0030-19-e4-2007-46-0031-19-e4-2007-46-0032-16-e4-2007-46-0038-19-e4-2007-46-0039-19",
+   "ml:scania:2016-to-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d2afe5e184a2a871"
+  "enriquecido": true,
+  "hashContenido": "f50405fbb39d9f18"
  },
  "slug": "camion-scania-safety-gate-10000393"
 }

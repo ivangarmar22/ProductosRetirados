@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2025-12-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,20 +27,17 @@
     "Honda"
    ],
    "modelos": [
-    "e11*2001/116*0302*11",
-    "e11*2001/116*0302*12",
-    "e11*2001/116*0302*13",
-    "e11*2001/116*0257*12",
-    "e11*2001/116*0257*13",
-    "e11*2001/116*0257*14",
-    "e6*2007/46*0158*00",
-    "e6*2007/46*0158*01",
-    "e6*2007/46*0158*02"
+    "e11*2001/116*0302*11, e11*2001/116*0302*12, e11*2001/116*0302*13, e11*2001/116*0257*12, e11*2001/116*0257*13, e11*2001/116*0257*14, e6*2007/46*0158*00, e6*2007/46*0158*01, e6*2007/46*0158*02"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2 February 2015 and 23 May 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros",
-   "fechasTexto": "The affected vehicles were manufactured between 2 February 2015 and 23 May 2018."
+   "fechasTexto": "The affected vehicles were manufactured between 2 February 2015 and 23 May 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -70,7 +67,23 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "México",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "NL",
+   "PL",
+   "RO",
+   "SK",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -80,23 +93,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00115/20",
-   "mm:honda:e11-2001-116-0302-11",
-   "mm:honda:e11-2001-116-0302-12",
-   "mm:honda:e11-2001-116-0302-13",
-   "mm:honda:e11-2001-116-0257-12",
-   "mm:honda:e11-2001-116-0257-13",
-   "mm:honda:e11-2001-116-0257-14",
-   "mm:honda:e6-2007-46-0158-00",
-   "mm:honda:e6-2007-46-0158-01",
-   "mm:honda:e6-2007-46-0158-02"
+   "mm:honda:e11-2001-116-0302-11-e11-2001-116-0302-12-e11-2001-116-0302-13-e11-2001-116-0257-12-e11-2001-116-0257-13-e11-2001-116-0257-14-e6-2007-46-0158-00-e6-2007-46-0158-01-e6-2007-46-0158-02",
+   "ml:honda:the-affected-vehicles-were-manufactured-between-2-february-2015-and-23-may-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "bf374bdc28965a99"
+  "enriquecido": true,
+  "hashContenido": "18d29a614631049f"
  },
  "slug": "coche-de-pasajeros-honda-safety-gate-10000495"
 }

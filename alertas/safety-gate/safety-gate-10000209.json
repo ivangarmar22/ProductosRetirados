@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-26"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,17 +27,18 @@
     "Toyota"
    ],
    "modelos": [
-    "200110003473",
-    "200110003470",
-    "Models: NLP10",
-    "SCP10",
-    "SCP12",
-    "Model year: 2003 - 2005"
+    "200110003473, 200110003470",
+    "Models: NLP10, SCP10, SCP12; Model year: 2003 - 2005"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 2003/02/10 and 2005/10/28."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Toyota: 19SMD-125.",
-   "fechasTexto": "The affected vehicles were manufactured between 2003/02/10 and 2005/10/28."
+   "fechasTexto": "The affected vehicles were manufactured between 2003/02/10 and 2005/10/28.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "IS",
+   "PL",
+   "RO",
+   "SK",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,20 +91,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00045/19",
-   "mm:toyota:200110003473",
-   "mm:toyota:200110003470",
-   "mm:toyota:models-nlp10",
-   "mm:toyota:scp10",
-   "mm:toyota:scp12",
-   "mm:toyota:model-year-2003-2005"
+   "mm:toyota:200110003473-200110003470",
+   "mm:toyota:models-nlp10-scp10-scp12-model-year-2003-2005",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-2003-02-10-and-2005-10-28"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "eba0986a9817418b"
+  "enriquecido": true,
+  "hashContenido": "89f5c99befe08b75"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10000209"
 }

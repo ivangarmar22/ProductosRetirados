@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-31"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,15 +27,18 @@
     "Mercedes- Benz"
    ],
    "modelos": [
-    "Type approval number: e1*2007/46*0457*20 - *21",
-    "e1*2007/46*0458*14 - *16",
-    "Type: 639/2",
-    "639/4"
+    "Type approval number: e1*2007/46*0457*20 - *21, e1*2007/46*0458*14 - *16",
+    "Type: 639/2, 639/4"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "14/11/2018 to 05/04/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/Vehículo comercial ligero.",
-   "fechasTexto": "14/11/2018 to 05/04/2019"
+   "fechasTexto": "14/11/2018 to 05/04/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -67,7 +70,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,18 +84,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00142/20",
-   "mm:mercedes-benz:type-approval-number-e1-2007-46-0457-20-21",
-   "mm:mercedes-benz:e1-2007-46-0458-14-16",
-   "mm:mercedes-benz:type-639-2",
-   "mm:mercedes-benz:639-4"
+   "mm:mercedes-benz:type-approval-number-e1-2007-46-0457-20-21-e1-2007-46-0458-14-16",
+   "mm:mercedes-benz:type-639-2-639-4",
+   "ml:mercedes-benz:14-11-2018-to-05-04-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "27c38b615bf4a3c3"
+  "enriquecido": true,
+  "hashContenido": "c5d999fbe94ba706"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10000516"
 }

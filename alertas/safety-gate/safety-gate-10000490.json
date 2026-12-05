@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-08-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 15 December 2018 and 10 September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Camioneta bajo el código de retirada de Jeep: V95",
-   "fechasTexto": "The affected vehicles were manufactured between 15 December 2018 and 10 September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 15 December 2018 and 10 September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -72,15 +77,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00138/20",
-   "mm:jeep:type-approval-number-individual-approval"
+   "mm:jeep:type-approval-number-individual-approval",
+   "ml:jeep:the-affected-vehicles-were-manufactured-between-15-december-2018-and-10-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "320361f7e1ed64ab"
+  "enriquecido": true,
+  "hashContenido": "263b8be79f8892f7"
  },
  "slug": "camioneta-de-recogida-jeep-safety-gate-10000490"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-09"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -24,7 +24,8 @@
   {
    "nombre": "P10H Hoverboard",
    "marcas": [
-    "P10, Wheel New"
+    "P10",
+    "Wheel New"
    ],
    "modelos": [
     "ZH-42-2000 (charger)"
@@ -32,7 +33,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Multicolor auto-equilibrio de dos ruedas hoverboard para su uso como un dispositivo de transporte personal.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón blanca con imágenes de producto en un lado."
   }
  ],
  "riesgo": {
@@ -81,15 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00023/20",
-   "mm:p10-wheel-new:zh-42-2000-charger"
+   "mm:p10:zh-42-2000-charger",
+   "mm:wheel-new:zh-42-2000-charger"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a66c4fa0078ee171"
+  "enriquecido": true,
+  "hashContenido": "44160f0d24ad4be2"
  },
  "slug": "scooter-de-autoequilibrio-hoverboard-p10-wheel-new-safety-gate-10000224"
 }

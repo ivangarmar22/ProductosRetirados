@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "Skoda"
    ],
    "modelos": [
-    "Type-approval numbes: e11*2001/116*0326*00-45",
-    "e8*2007/46*0317*00-07",
+    "Type-approval numbes: e11*2001/116*0326*00-45, e8*2007/46*0317*00-07",
     "Type: 3T"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between January and August 2015."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Skoda: 69Z9.",
-   "fechasTexto": "The affected vehicles were manufactured between January and August 2015."
+   "fechasTexto": "The affected vehicles were manufactured between January and August 2015.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Chequia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "HU",
+   "IS",
+   "IE",
+   "PL",
+   "PT",
+   "SK",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +91,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00156/20",
-   "mm:skoda:type-approval-numbes-e11-2001-116-0326-00-45",
-   "mm:skoda:e8-2007-46-0317-00-07",
-   "mm:skoda:type-3t"
+   "mm:skoda:type-approval-numbes-e11-2001-116-0326-00-45-e8-2007-46-0317-00-07",
+   "mm:skoda:type-3t",
+   "ml:skoda:the-affected-vehicles-were-manufactured-between-january-and-august-2015"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "871260ac333894a3"
+  "enriquecido": true,
+  "hashContenido": "7835942cd1805a83"
  },
  "slug": "coche-de-pasajeros-skoda-safety-gate-10000524"
 }

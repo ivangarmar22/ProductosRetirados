@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-21"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,41 +27,19 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2001/116*0287",
-    "e1*2007/46*0273",
-    "e1*2001/116*0352",
-    "e1*2007/46*0277",
-    "e1*2007/46*0283",
-    "e1*2007/46*0275",
-    "e24*2007/46*0024",
-    "e1*2007/46*0373",
-    "e1*2001/116*0308",
-    "e1*2007/46*0314",
-    "Types: 187",
-    "1K2",
-    "182",
-    "1C",
-    "1K4",
-    "X1",
-    "X1-N1",
-    "ZR",
-    "390L",
-    "3L",
-    "3K",
-    "3K-N1",
-    "392C",
-    "3C",
-    "M3",
-    "e1*2007/46*0315",
-    "e24*2007/46*0022",
-    "e1*2001/116*0346",
-    "e1*2007/46*0316",
-    "e1*2007/46*0377"
+    "Type-approval numbers: e1*2001/116*0287, e1*2007/46*0273, e1*2001/116*0352, e1*2007/46*0277, e1*2007/46*0283, e1*2007/46*0275, e24*2007/46*0024, e1*2007/46*0373, e1*2001/116*0308, e1*2007/46*0314,",
+    "Types: 187, 1K2, 182, 1C, 1K4, X1, X1-N1, ZR, 390L, 3L, 3K, 3K-N1, 392C, 3C, M3",
+    "e1*2007/46*0315, e24*2007/46*0022, e1*2001/116*0346, e1*2007/46*0316, e1*2007/46*0377"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "March 2007 to November 2011"
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo los códigos de recuperación de BMW: 0061950400, 0061670400, 0061120500.",
-   "fechasTexto": "March 2007 to November 2011"
+   "fechasTexto": "March 2007 to November 2011",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -101,37 +79,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00039/20",
-   "mm:bmw:type-approval-numbers-e1-2001-116-0287",
-   "mm:bmw:e1-2007-46-0273",
-   "mm:bmw:e1-2001-116-0352",
-   "mm:bmw:e1-2007-46-0277",
-   "mm:bmw:e1-2007-46-0283",
-   "mm:bmw:e1-2007-46-0275",
-   "mm:bmw:e24-2007-46-0024",
-   "mm:bmw:e1-2007-46-0373",
-   "mm:bmw:e1-2001-116-0308",
-   "mm:bmw:e1-2007-46-0314",
-   "mm:bmw:types-187",
-   "mm:bmw:1k2",
-   "mm:bmw:182",
-   "mm:bmw:1k4",
-   "mm:bmw:x1-n1",
-   "mm:bmw:390l",
-   "mm:bmw:3k-n1",
-   "mm:bmw:392c",
-   "mm:bmw:e1-2007-46-0315",
-   "mm:bmw:e24-2007-46-0022",
-   "mm:bmw:e1-2001-116-0346",
-   "mm:bmw:e1-2007-46-0316",
-   "mm:bmw:e1-2007-46-0377"
+   "mm:bmw:type-approval-numbers-e1-2001-116-0287-e1-2007-46-0273-e1-2001-116-0352-e1-2007-46-0277-e1-2007-46-0283-e1-2007-46-0275-e24-2007-46-0024-e1-2007-46-0373-e1-2001-116-0308-e1-2007-46-0314",
+   "mm:bmw:types-187-1k2-182-1c-1k4-x1-x1-n1-zr-390l-3l-3k-3k-n1-392c-3c-m3",
+   "mm:bmw:e1-2007-46-0315-e24-2007-46-0022-e1-2001-116-0346-e1-2007-46-0316-e1-2007-46-0377",
+   "ml:bmw:march-2007-to-november-2011"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "cf4feee257e4275c"
+  "enriquecido": true,
+  "hashContenido": "6b17fd985cb2606b"
  },
  "slug": "coche-de-pasajeros-bmw-safety-gate-10000321"
 }

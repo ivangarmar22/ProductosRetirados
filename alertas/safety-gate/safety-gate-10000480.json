@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-10-29"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval numbers: e8*2007/46*0264*00 - *08",
     "Type: Z-B"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between July 2016 and November 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Opel: E19-190511.",
-   "fechasTexto": "The affected vehicles were manufactured between July 2016 and November 2018."
+   "fechasTexto": "The affected vehicles were manufactured between July 2016 and November 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,19 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "IE",
+   "LU",
+   "PT",
+   "SK",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +91,16 @@
   "claves": [
    "ref:A12/00137/20",
    "mm:opel:type-approval-numbers-e8-2007-46-0264-00-08",
-   "mm:opel:type-z-b"
+   "mm:opel:type-z-b",
+   "ml:opel:the-affected-vehicles-were-manufactured-between-july-2016-and-november-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "5724dd27fefd7484"
+  "enriquecido": true,
+  "hashContenido": "7c0b9c8173f23262"
  },
  "slug": "coche-de-pasajeros-opel-safety-gate-10000480"
 }

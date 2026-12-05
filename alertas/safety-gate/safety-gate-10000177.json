@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-02-25"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,18 +27,18 @@
     "Mercedes-Benz"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*0457*19",
-    "*21",
-    "e1*2007/46*0458*14",
-    "e1*2007/46*0459*10",
-    "Types: 639/2",
-    "639/4",
-    "639/5"
+    "Type-approval numbers: e1*2007/46*0457*19, *21, e1*2007/46*0458*14, e1*2007/46*0459*10",
+    "Types: 639/2, 639/4, 639/5"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "30 January 2019 to 1 May 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Furgoneta de pasajeros/vehículo comercial ligero bajo el código de recuperación de Mercedes-Benz VS2KOPFSTU (9295053).",
-   "fechasTexto": "30 January 2019 to 1 May 2019"
+   "fechasTexto": "30 January 2019 to 1 May 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -68,7 +68,13 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "FR",
+   "GR",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -78,20 +84,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00095/19",
-   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0457-19",
-   "mm:mercedes-benz:e1-2007-46-0458-14",
-   "mm:mercedes-benz:e1-2007-46-0459-10",
-   "mm:mercedes-benz:types-639-2",
-   "mm:mercedes-benz:639-4",
-   "mm:mercedes-benz:639-5"
+   "mm:mercedes-benz:type-approval-numbers-e1-2007-46-0457-19-21-e1-2007-46-0458-14-e1-2007-46-0459-10",
+   "mm:mercedes-benz:types-639-2-639-4-639-5",
+   "ml:mercedes-benz:30-january-2019-to-1-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "dc27051f3bcd8462"
+  "enriquecido": true,
+  "hashContenido": "9f02f5248cc0cb87"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-mercedes-benz-safety-gate-10000177"
 }

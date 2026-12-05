@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-05"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -31,14 +31,18 @@
    ],
    "lotes": [
     {
-     "numero": "MNF: 22/2017 EXP:11/2022Y013417"
+     "numero": "MNF: 22/2017 EXP:11/2022"
+    },
+    {
+     "numero": "Y013417"
     }
    ],
    "ean": [
     "7640149080476"
    ],
    "descripcion": "250 ml de crema blanqueadora de piel en un frasco de plástico pequeño, marrón claro/beige con etiquetas rosas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón marrón claro/beige/rosa."
   }
  ],
  "riesgo": {
@@ -97,15 +101,16 @@
    "ref:A12/00083/19",
    "ean:7640149080476",
    "mm:o-tentika:dry-skin",
-   "ml:o-tentika:mnf-22-2017-exp-11-2022y013417"
+   "ml:o-tentika:mnf-22-2017-exp-11-2022",
+   "ml:o-tentika:y013417"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "69d99cc5ef37310e"
+  "enriquecido": true,
+  "hashContenido": "592861b8d6ecdbe2"
  },
  "slug": "producto-aclarador-de-la-piel-o-tentika-safety-gate-10000152"
 }

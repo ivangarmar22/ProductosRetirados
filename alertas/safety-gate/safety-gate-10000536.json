@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-02"
  },
  "categoria": {
   "literal": "Maquinaria",
@@ -31,15 +31,13 @@
    ],
    "lotes": [
     {
-     "numero": "42501660"
-    },
-    {
-     "numero": "Year of production 2018"
+     "numero": "42501660, Year of production 2018"
     }
    ],
    "ean": [],
    "descripcion": "Amoladora angular eléctrica.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Embalado en una caja de cartón."
   }
  ],
  "riesgo": {
@@ -70,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Eslovenia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "GR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -94,16 +94,15 @@
   "claves": [
    "ref:A12/00158/20",
    "mm:raider:rd-ag33",
-   "ml:raider:42501660",
-   "ml:raider:year-of-production-2018"
+   "ml:raider:42501660-year-of-production-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "26f26ba6a3c8f73e"
+  "enriquecido": true,
+  "hashContenido": "1ee42301b0be146f"
  },
  "slug": "amoladora-de-angulo-raider-safety-gate-10000536"
 }

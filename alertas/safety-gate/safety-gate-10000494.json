@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Model series: FD",
     "VIN range: KMHDB51CP8U018757 - KMHDC81TP9U026854"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 03 May 2007 and 08 May 2012."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Hyundai: 91C080.",
-   "fechasTexto": "The affected vehicles were manufactured between 03 May 2007 and 08 May 2012."
+   "fechasTexto": "The affected vehicles were manufactured between 03 May 2007 and 08 May 2012.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "DE",
+   "GR",
+   "IS",
+   "IE",
+   "LU",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +92,16 @@
   "claves": [
    "ref:A12/00129/20",
    "mm:hyundai:model-series-fd",
-   "mm:hyundai:vin-range-kmhdb51cp8u018757-kmhdc81tp9u026854"
+   "mm:hyundai:vin-range-kmhdb51cp8u018757-kmhdc81tp9u026854",
+   "ml:hyundai:the-affected-vehicles-were-manufactured-between-03-may-2007-and-08-may-2012"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c42ba9a12bf57341"
+  "enriquecido": true,
+  "hashContenido": "f6b0e2471d002d72"
  },
  "slug": "coche-de-pasajeros-hyundai-safety-gate-10000494"
 }

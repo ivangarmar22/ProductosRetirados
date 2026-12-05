@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-04"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -32,9 +32,12 @@
      "numero": "213027"
     }
    ],
-   "ean": [],
+   "ean": [
+    "8964000932032"
+   ],
    "descripcion": "Crema para aclarar la piel en un tubo de plástico amarillo con imagen de una pareja india.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón de oro con la imagen de una pareja india."
   }
  ],
  "riesgo": {
@@ -91,15 +94,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00092/19",
+   "ean:8964000932032",
    "ml:seven-herbal:213027"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b7fb4e1ae9e093b4"
+  "enriquecido": true,
+  "hashContenido": "2e20d3f7bf5bad64"
  },
  "slug": "producto-aclarador-de-la-piel-seven-herbal-safety-gate-10000193"
 }

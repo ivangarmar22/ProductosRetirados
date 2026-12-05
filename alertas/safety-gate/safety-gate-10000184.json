@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,18 @@
     "Toyota"
    ],
    "modelos": [
-    "Model code: ASV70",
-    "GSV70",
-    "AXVH71",
-    "Model year: 2019",
+    "Model code: ASV70, GSV70, AXVH71; Model year: 2019",
     "e6*2007/46*0322*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 19 August 2019 and 6 September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Toyota: 19SMD-097.",
-   "fechasTexto": "The affected vehicles were manufactured between 19 August 2019 and 6 September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 19 August 2019 and 6 September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +68,18 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI",
+   "DE",
+   "PL",
+   "RO",
+   "SK",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,19 +89,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00046/19",
-   "mm:toyota:model-code-asv70",
-   "mm:toyota:gsv70",
-   "mm:toyota:axvh71",
-   "mm:toyota:model-year-2019",
-   "mm:toyota:e6-2007-46-0322"
+   "mm:toyota:model-code-asv70-gsv70-axvh71-model-year-2019",
+   "mm:toyota:e6-2007-46-0322",
+   "ml:toyota:the-affected-vehicles-were-manufactured-between-19-august-2019-and-6-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "befe6ebb82f5886f"
+  "enriquecido": true,
+  "hashContenido": "539f552ecc9173bf"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10000184"
 }

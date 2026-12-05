@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-17"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval numbers: none known",
     "Types: UB4x2EB"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2015 to 2018"
+    }
+   ],
    "ean": [],
    "descripcion": "Camión",
-   "fechasTexto": "2015 to 2018"
+   "fechasTexto": "2015 to 2018",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,12 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Suecia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "DK",
+   "EE",
+   "FI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +84,16 @@
   "claves": [
    "ref:A12/00027/20",
    "mm:scania:type-approval-numbers-none-known",
-   "mm:scania:types-ub4x2eb"
+   "mm:scania:types-ub4x2eb",
+   "ml:scania:2015-to-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "80040b7d102e8317"
+  "enriquecido": true,
+  "hashContenido": "5ffc4ab1ea06bb78"
  },
  "slug": "camion-scania-safety-gate-10000379"
 }

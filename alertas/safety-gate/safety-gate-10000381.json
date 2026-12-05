@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,7 +30,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Moto",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -60,7 +61,17 @@
   "ccaa": [],
   "paisNotificante": "Italia",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "EE",
+   "FI",
+   "GR",
+   "LU",
+   "PL",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -73,11 +84,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9f25934d9182f7bf"
+  "enriquecido": true,
+  "hashContenido": "d8816c31287579f6"
  },
  "slug": "moto-moto-guzzi-safety-gate-10000381"
 }

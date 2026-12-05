@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e9*2007/46*6454",
     "Type: K14"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 1 October 2016 and 14 November 2017."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Nissan PY8B3.",
-   "fechasTexto": "The affected vehicles were manufactured between 1 October 2016 and 14 November 2017."
+   "fechasTexto": "The affected vehicles were manufactured between 1 October 2016 and 14 November 2017.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "IS",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "RO",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +94,16 @@
   "claves": [
    "ref:A12/00067/19",
    "mm:nissan:type-approval-number-e9-2007-46-6454",
-   "mm:nissan:type-k14"
+   "mm:nissan:type-k14",
+   "ml:nissan:the-affected-vehicles-were-manufactured-between-1-october-2016-and-14-november-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "b89d5a4b5d06c643"
+  "enriquecido": true,
+  "hashContenido": "8b5b469363b534cf"
  },
  "slug": "coche-de-pasajeros-nissan-safety-gate-10000150"
 }

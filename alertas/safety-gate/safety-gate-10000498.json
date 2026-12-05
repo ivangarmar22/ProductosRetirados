@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-05-14"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -28,19 +28,17 @@
    ],
    "modelos": [
     "Type-approval numbers:",
-    "e2*2007/46*0016*34",
-    "e2*2007/46*0016*35",
-    "e2*2007/46*0016/36",
-    "e2*2007/46*0016*37",
-    "e2*2007/46*0047*28",
-    "e2*2007/46*0047*29",
-    "e2*2007/46*0047*30",
-    "e2*2007/46*0047*31"
+    "e2*2007/46*0016*34, e2*2007/46*0016*35, e2*2007/46*0016/36, e2*2007/46*0016*37, e2*2007/46*0047*28, e2*2007/46*0047*29, e2*2007/46*0047*30, e2*2007/46*0047*31"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 17 September 2018 and 17 October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos fabricados en la planta de Batilly equipados con un airbag de pasajeros.",
-   "fechasTexto": "The affected vehicles were manufactured between 17 September 2018 and 17 October 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 17 September 2018 and 17 October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -81,22 +79,16 @@
   "claves": [
    "ref:A12/00155/20",
    "mm:renault:type-approval-numbers",
-   "mm:renault:e2-2007-46-0016-34",
-   "mm:renault:e2-2007-46-0016-35",
-   "mm:renault:e2-2007-46-0016-36",
-   "mm:renault:e2-2007-46-0016-37",
-   "mm:renault:e2-2007-46-0047-28",
-   "mm:renault:e2-2007-46-0047-29",
-   "mm:renault:e2-2007-46-0047-30",
-   "mm:renault:e2-2007-46-0047-31"
+   "mm:renault:e2-2007-46-0016-34-e2-2007-46-0016-35-e2-2007-46-0016-36-e2-2007-46-0016-37-e2-2007-46-0047-28-e2-2007-46-0047-29-e2-2007-46-0047-30-e2-2007-46-0047-31",
+   "ml:renault:the-affected-vehicles-were-manufactured-between-17-september-2018-and-17-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7959a07d305335b4"
+  "enriquecido": true,
+  "hashContenido": "d104cf2b4a300de6"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-renault-safety-gate-10000498"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-16"
  },
  "categoria": {
   "literal": "Productos químicos",
@@ -32,12 +32,19 @@
    ],
    "lotes": [
     {
-     "numero": "Batch:W128WP002HCY001Exp: 10/31/2021Lot:SS245"
+     "numero": "Batch:W128WP002HCY001"
+    },
+    {
+     "numero": "Exp: 10/31/2021"
+    },
+    {
+     "numero": "Lot:SS245"
     }
    ],
    "ean": [],
    "descripcion": "29,6 ml de tinta amarilla de tatuaje en un frasco de plástico transparente equipado con una boquilla dosificadora y una tapa atornillada.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -84,15 +91,17 @@
    "ref:A12/00094/20",
    "mm:intenze:article-st1004gy",
    "mm:intenze:ref-1037c00416k24090604",
-   "ml:intenze:batch-w128wp002hcy001exp-10-31-2021lot-ss245"
+   "ml:intenze:batch-w128wp002hcy001",
+   "ml:intenze:exp-10-31-2021",
+   "ml:intenze:lot-ss245"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3fdef1e6eed2eb1d"
+  "enriquecido": true,
+  "hashContenido": "e8640373e88367a1"
  },
  "slug": "tinta-de-tatuaje-intenze-safety-gate-10000046"
 }

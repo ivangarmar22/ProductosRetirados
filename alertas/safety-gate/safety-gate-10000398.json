@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2022-07-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e4*2007/46*1018",
     "Type: JF"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 24 July and 14 December 2015."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo de pasajeros con código de recuperación KIA: 191112.",
-   "fechasTexto": "The affected vehicles were manufactured between 24 July and 14 December 2015."
+   "fechasTexto": "The affected vehicles were manufactured between 24 July and 14 December 2015.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,11 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "República de Corea",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "EE",
+   "FI",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +83,16 @@
   "claves": [
    "ref:A12/00056/20",
    "mm:kia:type-approval-number-e4-2007-46-1018",
-   "mm:kia:type-jf"
+   "mm:kia:type-jf",
+   "ml:kia:the-affected-vehicles-were-manufactured-between-24-july-and-14-december-2015"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c6f2e3f8d9f8c445"
+  "enriquecido": true,
+  "hashContenido": "1e3ccc87764cf092"
  },
  "slug": "coche-de-pasajeros-kia-safety-gate-10000398"
 }

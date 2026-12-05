@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-05"
  },
  "categoria": {
   "literal": "Artículos de decoración",
@@ -35,12 +35,13 @@
    ],
    "lotes": [
     {
-     "numero": "The affected products were sold between September and November 2019"
+     "numero": "The affected products were sold between September and November 2019."
     }
    ],
    "ean": [],
    "descripcion": "Velas con mechas de madera, vendidas con diferentes aromas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -76,7 +77,12 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "AT",
+   "IE",
+   "NL",
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -113,11 +119,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9c097fb9ed113166"
+  "enriquecido": true,
+  "hashContenido": "0a82b320ff50d35d"
  },
  "slug": "vela-dw-safety-gate-10000026"
 }

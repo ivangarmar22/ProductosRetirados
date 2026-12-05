@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e4*2007/46*0783*17",
     "Type: KL"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 26 June and 4 September 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de retirada de Jeep: V99.",
-   "fechasTexto": "The affected vehicles were manufactured between 26 June and 4 September 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 26 June and 4 September 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,10 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL",
+   "ES"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +82,16 @@
   "claves": [
    "ref:A12/00044/20",
    "mm:jeep:type-approval-number-e4-2007-46-0783-17",
-   "mm:jeep:type-kl"
+   "mm:jeep:type-kl",
+   "ml:jeep:the-affected-vehicles-were-manufactured-between-26-june-and-4-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "e193ab4ce62522ab"
+  "enriquecido": true,
+  "hashContenido": "037b5f01be3da567"
  },
  "slug": "coche-de-pasajeros-jeep-safety-gate-10000276"
 }

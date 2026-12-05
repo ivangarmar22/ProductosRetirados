@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,17 @@
     "Indian Motorcycle"
    ],
    "modelos": [
-    "Indian Motorcycle Chief",
-    "Springfield",
-    "Chieftain",
-    "Roadmaster",
-    "FTR1200"
+    "Indian Motorcycle Chief, Springfield, Chieftain, Roadmaster, FTR1200"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured from 12/02/2019 to 31/07/2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Motocicleta bajo los códigos de recuperación de Indian Motorcycle: I-19-05 A e I-19-05 B.",
-   "fechasTexto": "The affected vehicles were manufactured from 12/02/2019 to 31/07/2019."
+   "fechasTexto": "The affected vehicles were manufactured from 12/02/2019 to 31/07/2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +67,13 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "PL",
+   "ES",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,19 +83,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00049/20",
-   "mm:indian-motorcycle:indian-motorcycle-chief",
-   "mm:indian-motorcycle:springfield",
-   "mm:indian-motorcycle:chieftain",
-   "mm:indian-motorcycle:roadmaster",
-   "mm:indian-motorcycle:ftr1200"
+   "mm:indian-motorcycle:indian-motorcycle-chief-springfield-chieftain-roadmaster-ftr1200",
+   "ml:indian-motorcycle:the-affected-vehicles-were-manufactured-from-12-02-2019-to-31-07-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "f85ca69ea8138239"
+  "enriquecido": true,
+  "hashContenido": "dbe32d765980ff7c"
  },
  "slug": "moto-indian-motorcycle-safety-gate-10000314"
 }

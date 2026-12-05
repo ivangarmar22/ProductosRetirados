@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-05"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -29,12 +29,19 @@
    "modelos": [],
    "lotes": [
     {
-     "numero": "F:07/17 E:07/19Lot: C2/2185AMAFDRC REG Nº:02-9168"
+     "numero": "F:07/17 E:07/19"
+    },
+    {
+     "numero": "Lot: C2/2185A"
+    },
+    {
+     "numero": "MAFDRC REG Nº:02-9168"
     }
    ],
    "ean": [],
    "descripcion": "300 ml de crema para aclarar la piel en un pequeño frasco de plástico blanco con imagen de la espalda de una mujer desnuda y un tapón de tornillo verde menta.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón blanca con una imagen de la espalda de una mujer desnuda."
   }
  ],
  "riesgo": {
@@ -91,15 +98,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00082/19",
-   "ml:perfect-white:f-07-17-e-07-19lot-c2-2185amafdrc-reg-n-02-9168"
+   "ml:perfect-white:f-07-17-e-07-19",
+   "ml:perfect-white:lot-c2-2185a",
+   "ml:perfect-white:mafdrc-reg-n-02-9168"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "05e3760c8ff5bca4"
+  "enriquecido": true,
+  "hashContenido": "23eb0747f50213b8"
  },
  "slug": "producto-aclarador-de-la-piel-perfect-white-safety-gate-10000130"
 }

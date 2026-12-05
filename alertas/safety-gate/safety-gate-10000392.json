@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-14",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-01"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: E13*26R03/03*8547*00",
     "Type: VHT18"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected units were manufactured between May 2018 and October 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Transportista de bicicletas bajo el código de recuperación de Sawiko: R-VHT18.",
-   "fechasTexto": "The affected units were manufactured between May 2018 and October 2019."
+   "fechasTexto": "The affected units were manufactured between May 2018 and October 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -74,15 +79,16 @@
   "claves": [
    "ref:A12/00071/20",
    "mm:sawiko:type-approval-number-e13-26r03-03-8547-00",
-   "mm:sawiko:type-vht18"
+   "mm:sawiko:type-vht18",
+   "ml:sawiko:the-affected-units-were-manufactured-between-may-2018-and-october-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "013ceaa5e95637a7"
+  "enriquecido": true,
+  "hashContenido": "6aa4dfcb50b779c3"
  },
  "slug": "transportador-de-bicicletas-sawiko-safety-gate-10000392"
 }

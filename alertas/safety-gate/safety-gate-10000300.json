@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-05"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e13*2007/46*1911*"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between from 14/10/2019 to 16/11/2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Ford: 19S42.",
-   "fechasTexto": "The affected vehicles were manufactured between from 14/10/2019 to 16/11/2019."
+   "fechasTexto": "The affected vehicles were manufactured between from 14/10/2019 to 16/11/2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,20 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "IE",
+   "PL",
+   "SK",
+   "SI",
+   "ES",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +90,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00053/20",
-   "mm:ford:e13-2007-46-1911"
+   "mm:ford:e13-2007-46-1911",
+   "ml:ford:the-affected-vehicles-were-manufactured-between-from-14-10-2019-to-16-11-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "90fd8bdbd9081053"
+  "enriquecido": true,
+  "hashContenido": "24e3b5fead4a47f8"
  },
  "slug": "coche-de-pasajeros-ford-safety-gate-10000300"
 }

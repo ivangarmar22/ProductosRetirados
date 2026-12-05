@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-04-26"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e1 * 2001/116 * 0350 *",
     "Type: 4L"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Audi: 90N7.",
-   "fechasTexto": "2019"
+   "fechasTexto": "2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,22 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "PL",
+   "PT",
+   "SK",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +94,16 @@
   "claves": [
    "ref:A12/00070/19",
    "mm:audi:type-approval-number-e1-2001-116-0350",
-   "mm:audi:type-4l"
+   "mm:audi:type-4l",
+   "ml:audi:2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3b461270eed442e8"
+  "enriquecido": true,
+  "hashContenido": "f3d9243df3de2aa9"
  },
  "slug": "coche-de-pasajeros-audi-safety-gate-10000095"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-17"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -30,7 +30,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Guantes de trabajo en piel amarilla y gris.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +65,10 @@
   "ccaa": [],
   "paisNotificante": "Suecia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "NO",
+   "UK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -82,11 +86,11 @@
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "c31f69769ad3ba30"
+  "enriquecido": true,
+  "hashContenido": "08b6ed5664aba308"
  },
  "slug": "guantes-de-trabajo-hestra-safety-gate-10000292"
 }

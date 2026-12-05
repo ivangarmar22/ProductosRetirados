@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,14 +27,18 @@
     "Peugeot"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0624*04+*05",
-    "e2*2007/46*0625*05",
+    "Type-approval numbers: e2*2007/46*0624*04+*05, e2*2007/46*0625*05",
     "Type: E"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 June and 14 July 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Peugeot: JTV.",
-   "fechasTexto": "The affected vehicles were manufactured between 22 June and 14 July 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 22 June and 14 July 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,17 +80,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00009/20",
-   "mm:peugeot:type-approval-numbers-e2-2007-46-0624-04-05",
-   "mm:peugeot:e2-2007-46-0625-05",
-   "mm:peugeot:type-e"
+   "mm:peugeot:type-approval-numbers-e2-2007-46-0624-04-05-e2-2007-46-0625-05",
+   "mm:peugeot:type-e",
+   "ml:peugeot:the-affected-vehicles-were-manufactured-between-22-june-and-14-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "510c95bd9bdf0aaf"
+  "enriquecido": true,
+  "hashContenido": "bee1db7825208d35"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-peugeot-safety-gate-10000265"
 }

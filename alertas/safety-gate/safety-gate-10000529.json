@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-29",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-02-15"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,30 @@
     "Toyota"
    ],
    "modelos": [
-    "- Model Year: 1997~1999",
-    "Celica: 199410002462 0006",
-    "Model code: AT200",
-    "ST202",
-    "ST204",
-    "RAV4: 199510002904 0019",
-    "Model code: SXA10",
-    "SXA11",
-    "SXA15",
-    "SXA16",
-    "Starlet: 199610000485 0010",
-    "Model code: EP91",
-    "Yaris: 199910000254 0001",
-    "Model code: SCP10"
+    "- Model Year: 1997~1999.",
+    "Celica: 199410002462 0006; Model code: AT200, ST202, ST204",
+    "RAV4: 199510002904 0019; Model code: SXA10, SXA11, SXA15, SXA16",
+    "Starlet: 199610000485 0010; Model code: EP91",
+    "Yaris: 199910000254 0001; Model code: SCP10"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "05/06/1997 - 31/08/1999 (RAV4)"
+    },
+    {
+     "numero": "07/07/1997 - 19/07/1999 (Celica)"
+    },
+    {
+     "numero": "15/10/1997 - 23/12/1998 (Starlet)"
+    },
+    {
+     "numero": "18/09/1998 - 31/05/1999 (Yaris)"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros equipado con airbags Takata.",
-   "fechasTexto": "05/06/1997 - 31/08/1999 (RAV4)07/07/1997 - 19/07/1999 (Celica)15/10/1997 - 23/12/1998 (Starlet)18/09/1998 - 31/05/1999 (Yaris)"
+   "fechasTexto": "05/06/1997 - 31/08/1999 (RAV4)07/07/1997 - 19/07/1999 (Celica)15/10/1997 - 23/12/1998 (Starlet)18/09/1998 - 31/05/1999 (Yaris)",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -76,7 +81,21 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Japón",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "HU",
+   "IE",
+   "PL",
+   "RO",
+   "SK",
+   "SI",
+   "ES",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -87,27 +106,22 @@
   "claves": [
    "ref:A12/00160/20",
    "mm:toyota:model-year-1997-1999",
-   "mm:toyota:celica-199410002462-0006",
-   "mm:toyota:model-code-at200",
-   "mm:toyota:st202",
-   "mm:toyota:st204",
-   "mm:toyota:rav4-199510002904-0019",
-   "mm:toyota:model-code-sxa10",
-   "mm:toyota:sxa11",
-   "mm:toyota:sxa15",
-   "mm:toyota:sxa16",
-   "mm:toyota:starlet-199610000485-0010",
-   "mm:toyota:model-code-ep91",
-   "mm:toyota:yaris-199910000254-0001",
-   "mm:toyota:model-code-scp10"
+   "mm:toyota:celica-199410002462-0006-model-code-at200-st202-st204",
+   "mm:toyota:rav4-199510002904-0019-model-code-sxa10-sxa11-sxa15-sxa16",
+   "mm:toyota:starlet-199610000485-0010-model-code-ep91",
+   "mm:toyota:yaris-199910000254-0001-model-code-scp10",
+   "ml:toyota:05-06-1997-31-08-1999-rav4",
+   "ml:toyota:07-07-1997-19-07-1999-celica",
+   "ml:toyota:15-10-1997-23-12-1998-starlet",
+   "ml:toyota:18-09-1998-31-05-1999-yaris"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "7f45e57e7561b40c"
+  "enriquecido": true,
+  "hashContenido": "c6f8092b3d6934f3"
  },
  "slug": "coche-de-pasajeros-toyota-safety-gate-10000529"
 }

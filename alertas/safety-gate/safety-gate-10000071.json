@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-20",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,29 +27,18 @@
     "Bmw"
    ],
    "modelos": [
-    "Type-approval numbers: e1*2007/46*1797",
-    "e1*2007/46*1918",
-    "e1*2007/46*0276",
-    "e1*2007/46*1947",
-    "e1*2007/46*2017",
-    "e1*2007/46*1949",
-    "e1*2007/46*1688",
-    "e1*2007/46*1750",
-    "e1*2007/46*1791",
-    "Types: G3X",
-    "G5X",
-    "7L",
-    "G3L",
-    "G3K",
-    "G4Z",
-    "G5L",
-    "G5K",
-    "G6GT"
+    "Type-approval numbers: e1*2007/46*1797, e1*2007/46*1918, e1*2007/46*0276, e1*2007/46*1947, e1*2007/46*2017, e1*2007/46*1949, e1*2007/46*1688, e1*2007/46*1750, e1*2007/46*1791",
+    "Types: G3X, G5X, 7L, G3L, G3K, G4Z, G5L, G5K, G6GT"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "7 May 2018 to 28 September 2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Coche de pasajeros bajo el código BMW de recuperación 0011370500.",
-   "fechasTexto": "7 May 2018 to 28 September 2019"
+   "fechasTexto": "7 May 2018 to 28 September 2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -79,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "FI",
+   "HU",
+   "IE",
+   "PL",
+   "PT",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -89,31 +86,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00068/19",
-   "mm:bmw:type-approval-numbers-e1-2007-46-1797",
-   "mm:bmw:e1-2007-46-1918",
-   "mm:bmw:e1-2007-46-0276",
-   "mm:bmw:e1-2007-46-1947",
-   "mm:bmw:e1-2007-46-2017",
-   "mm:bmw:e1-2007-46-1949",
-   "mm:bmw:e1-2007-46-1688",
-   "mm:bmw:e1-2007-46-1750",
-   "mm:bmw:e1-2007-46-1791",
-   "mm:bmw:types-g3x",
-   "mm:bmw:g5x",
-   "mm:bmw:g3l",
-   "mm:bmw:g3k",
-   "mm:bmw:g4z",
-   "mm:bmw:g5l",
-   "mm:bmw:g5k",
-   "mm:bmw:g6gt"
+   "mm:bmw:type-approval-numbers-e1-2007-46-1797-e1-2007-46-1918-e1-2007-46-0276-e1-2007-46-1947-e1-2007-46-2017-e1-2007-46-1949-e1-2007-46-1688-e1-2007-46-1750-e1-2007-46-1791",
+   "mm:bmw:types-g3x-g5x-7l-g3l-g3k-g4z-g5l-g5k-g6gt",
+   "ml:bmw:7-may-2018-to-28-september-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "694c51fe6f1e4d66"
+  "enriquecido": true,
+  "hashContenido": "9e4e57c3e339bb36"
  },
  "slug": "coche-de-pasajeros-bmw-safety-gate-10000071"
 }

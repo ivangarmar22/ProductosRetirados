@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-24",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-11"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Type-approval number: Individual approval"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected units were manufactured between August 2005 and May 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Cargadora de ruedas/máquina autopropulsada",
-   "fechasTexto": "The affected units were manufactured between August 2005 and May 2018."
+   "fechasTexto": "The affected units were manufactured between August 2005 and May 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00136/20",
-   "mm:weycor-since-2016-former-atlas:type-approval-number-individual-approval"
+   "mm:weycor-since-2016-former-atlas:type-approval-number-individual-approval",
+   "ml:weycor-since-2016-former-atlas:the-affected-units-were-manufactured-between-august-2005-and-may-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "df1205a1b173dda9"
+  "enriquecido": true,
+  "hashContenido": "4779e3c3275a8295"
  },
  "slug": "cargadora-de-ruedas-maquina-autopropulsada-weycor-since-2016-former-at-safety-gate-10000500"
 }

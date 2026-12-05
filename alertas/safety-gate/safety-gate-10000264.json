@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,18 @@
     "CITROEN"
    ],
    "modelos": [
-    "Type-approval numbers: e2*2007/46*0624*04+*05",
-    "e2*2007/46*0625*05",
-    "e4*2007/46*1241*07",
-    "Types: E",
-    "2"
+    "Type-approval numbers: e2*2007/46*0624*04+*05, e2*2007/46*0625*05, e4*2007/46*1241*07",
+    "Types: E, 2"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 22 June and 15 July 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Citroen: NO LO SÉ.",
-   "fechasTexto": "The affected vehicles were manufactured between 22 June and 15 July 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 22 June and 15 July 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +68,15 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "España",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR",
+   "FR",
+   "IE",
+   "MT",
+   "PT",
+   "SK",
+   "ES"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,18 +86,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00034/20",
-   "mm:citroen:type-approval-numbers-e2-2007-46-0624-04-05",
-   "mm:citroen:e2-2007-46-0625-05",
-   "mm:citroen:e4-2007-46-1241-07",
-   "mm:citroen:types-e"
+   "mm:citroen:type-approval-numbers-e2-2007-46-0624-04-05-e2-2007-46-0625-05-e4-2007-46-1241-07",
+   "mm:citroen:types-e-2",
+   "ml:citroen:the-affected-vehicles-were-manufactured-between-22-june-and-15-july-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "d27fabeeef6db551"
+  "enriquecido": true,
+  "hashContenido": "4113f9dedf26298d"
  },
  "slug": "furgoneta-de-pasajeros-vehiculo-comercial-ligero-citroen-safety-gate-10000264"
 }

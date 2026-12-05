@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-10-22"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,25 +27,18 @@
     "Peugeot"
    ],
    "modelos": [
-    "e2*2007/46*0070*38",
-    "e2*2007/46*0070*40",
-    "e2*2007/46*0070*41",
-    "e2*2007/46*0070*42",
-    "e2*2007/46*0070*43",
-    "e2 *2007/46*0070*44",
-    "e2*2007/46*0070*45",
-    "e2/2007/46*0070*46",
-    "e2*2007/46*0071*14",
-    "e2/2007/46*0071*18",
-    "e2*2007/46*00701*19",
-    "e2/2007/46*0224*09",
-    "e2*2007/46*0224*10",
-    "e2*2007/46*0224*11"
+    "e2*2007/46*0070*38, e2*2007/46*0070*40, e2*2007/46*0070*41, e2*2007/46*0070*42, e2*2007/46*0070*43, e2 *2007/46*0070*44, e2*2007/46*0070*45, e2/2007/46*0070*46, e2*2007/46*0071*14, e2/2007/46*0071*18",
+    "e2*2007/46*00701*19, e2/2007/46*0224*09, e2*2007/46*0224*10, e2*2007/46*0224*11"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "301 FROM 06/09/2017 TO 29/03/2019 - VIN: VF3DDHMRPHJ793927 to VF3DDHMRPKJ641509"
+    }
+   ],
    "ean": [],
    "descripcion": "2008I del 07/12/2017 al 08/03/2019 — VIN: VF3CUHMRPHY179596 a VF3CUHMRPK054432 208I del 01/02/2017 al 12/04/2019 — VIN: VF3CCHMRPHT048291 a VF3CCHMMPKW050685 301 DE 06/09/2017 TO 29/03/2019 — VIN: VF3DDHMRPHJ793927 a VF3DDHMRPKJ641509",
-   "fechasTexto": "301 FROM 06/09/2017 TO 29/03/2019 - VIN: VF3DDHMRPHJ793927 to VF3DDHMRPKJ641509"
+   "fechasTexto": "301 FROM 06/09/2017 TO 29/03/2019 - VIN: VF3DDHMRPHJ793927 to VF3DDHMRPKJ641509",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -75,7 +68,20 @@
   "ccaa": [],
   "paisNotificante": "Francia",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "HU",
+   "IE",
+   "MT",
+   "PL",
+   "PT",
+   "SK",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -85,28 +91,17 @@
  "dedup": {
   "claves": [
    "ref:A12/00066/20",
-   "mm:peugeot:e2-2007-46-0070-38",
-   "mm:peugeot:e2-2007-46-0070-40",
-   "mm:peugeot:e2-2007-46-0070-41",
-   "mm:peugeot:e2-2007-46-0070-42",
-   "mm:peugeot:e2-2007-46-0070-43",
-   "mm:peugeot:e2-2007-46-0070-44",
-   "mm:peugeot:e2-2007-46-0070-45",
-   "mm:peugeot:e2-2007-46-0070-46",
-   "mm:peugeot:e2-2007-46-0071-14",
-   "mm:peugeot:e2-2007-46-0071-18",
-   "mm:peugeot:e2-2007-46-00701-19",
-   "mm:peugeot:e2-2007-46-0224-09",
-   "mm:peugeot:e2-2007-46-0224-10",
-   "mm:peugeot:e2-2007-46-0224-11"
+   "mm:peugeot:e2-2007-46-0070-38-e2-2007-46-0070-40-e2-2007-46-0070-41-e2-2007-46-0070-42-e2-2007-46-0070-43-e2-2007-46-0070-44-e2-2007-46-0070-45-e2-2007-46-0070-46-e2-2007-46-0071-14-e2-2007-46-0071-18",
+   "mm:peugeot:e2-2007-46-00701-19-e2-2007-46-0224-09-e2-2007-46-0224-10-e2-2007-46-0224-11",
+   "ml:peugeot:301-from-06-09-2017-to-29-03-2019-vin-vf3ddhmrphj793927-to-vf3ddhmrpkj641509"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8cc9407b271ec890"
+  "enriquecido": true,
+  "hashContenido": "e8dc04686426a379"
  },
  "slug": "coche-de-pasajeros-peugeot-safety-gate-10000377"
 }

@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-17",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-02"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -31,14 +31,21 @@
    ],
    "lotes": [
     {
-     "numero": "B.Nº.001Exp Date. JUL.2021Mfg Date. AUG.2018"
+     "numero": "B.Nº.001"
+    },
+    {
+     "numero": "Exp Date. JUL.2021"
+    },
+    {
+     "numero": "Mfg Date. AUG.2018"
     }
    ],
    "ean": [
     "8906043560117"
    ],
    "descripcion": "Potencia para teñir el cabello, embalado en una bolsita de plástico opaco en varios colores.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una caja de cartón estampada con una etiqueta adhesiva y un folleto."
   }
  ],
  "riesgo": {
@@ -85,15 +92,17 @@
    "ref:A12/00044/19",
    "ean:8906043560117",
    "mm:henna-vital:black-siyah-henna",
-   "ml:henna-vital:b-n-001exp-date-jul-2021mfg-date-aug-2018"
+   "ml:henna-vital:b-n-001",
+   "ml:henna-vital:exp-date-jul-2021",
+   "ml:henna-vital:mfg-date-aug-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "8dbd358e2a6d6422"
+  "enriquecido": true,
+  "hashContenido": "d8f7a4d2e7def653"
  },
  "slug": "tinte-para-el-cabello-henna-vital-safety-gate-10000011"
 }

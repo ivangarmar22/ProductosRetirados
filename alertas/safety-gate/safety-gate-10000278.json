@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-24"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -31,10 +31,15 @@
     "Type-approval number: e1*2007/46*1829*03",
     "Type: F2A"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured from 16 October to 30 November 2018."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación de Mercedes-Benz: 9190203.",
-   "fechasTexto": "The affected vehicles were manufactured from 16 October to 30 November 2018."
+   "fechasTexto": "The affected vehicles were manufactured from 16 October to 30 November 2018.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -64,7 +69,20 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Alemania",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "PT",
+   "SK",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,15 +94,16 @@
    "ref:A12/00040/20",
    "mm:mercedes-benz:model-series-br177",
    "mm:mercedes-benz:type-approval-number-e1-2007-46-1829-03",
-   "mm:mercedes-benz:type-f2a"
+   "mm:mercedes-benz:type-f2a",
+   "ml:mercedes-benz:the-affected-vehicles-were-manufactured-from-16-october-to-30-november-2018"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "417260cb0d5095a3"
+  "enriquecido": true,
+  "hashContenido": "b92b6cad201758d2"
  },
  "slug": "coche-de-pasajeros-mercedes-benz-safety-gate-10000278"
 }

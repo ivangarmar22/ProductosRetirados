@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-02"
  },
  "categoria": {
   "literal": "Ropa, textiles y artículos de moda",
@@ -24,7 +24,8 @@
   {
    "nombre": "Conjunto de ropa para niños",
    "marcas": [
-    "4-OK, EBITA GIRL"
+    "4-OK",
+    "EBITA GIRL"
    ],
    "modelos": [
     "199123"
@@ -32,7 +33,8 @@
    "lotes": [],
    "ean": [],
    "descripcion": "Conjunto de ropa infantil compuesto por sudadera y pantalón para niñas de 6 años. El jersey es una prenda de terciopelo en color puce y tiene una capucha con cordones en la zona del cuello. Los pantalones son de color negro con pequeñas estrellas.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "Este conjunto viene sin paquete."
   }
  ],
  "riesgo": {
@@ -62,7 +64,9 @@
   "ccaa": [],
   "paisNotificante": "Chipre",
   "paisOrigen": "Turquía",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "GR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -77,15 +81,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00039/19",
-   "mm:4-ok-ebita-girl:199123"
+   "mm:4-ok:199123",
+   "mm:ebita-girl:199123"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "37a9d3f555a65f88"
+  "enriquecido": true,
+  "hashContenido": "2d51f20260585c88"
  },
  "slug": "conjunto-de-ropa-para-ninos-4-ok-ebita-girl-safety-gate-10000017"
 }

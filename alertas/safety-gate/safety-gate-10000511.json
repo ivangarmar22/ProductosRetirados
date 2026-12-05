@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-22",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-07-02"
  },
  "categoria": {
   "literal": "Cosméticos",
@@ -27,10 +27,7 @@
     "Nubian Kids"
    ],
    "modelos": [
-    "SPF 50",
-    "rakytnikový olej",
-    "vitamin E",
-    "D-Panthenol"
+    "SPF 50; rakytnikový olej; vitamin E; D-Panthenol"
    ],
    "lotes": [
     {
@@ -41,7 +38,8 @@
     "8586000081949"
    ],
    "descripcion": "200 ml de loción solar para niños con factor de protección SPF 50 (alta protección UVA/UVB) y resistente al agua y la arena.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "El producto se vende en una botella de plástico blanco con boquilla de pulverización."
   }
  ],
  "riesgo": {
@@ -71,7 +69,9 @@
   "ccaa": [],
   "paisNotificante": "Chequia",
   "paisOrigen": "Eslovaquia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "SK"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -95,19 +95,16 @@
   "claves": [
    "ref:A12/00123/20",
    "ean:8586000081949",
-   "mm:nubian-kids:spf-50",
-   "mm:nubian-kids:rakytnikovy-olej",
-   "mm:nubian-kids:vitamin-e",
-   "mm:nubian-kids:d-panthenol",
+   "mm:nubian-kids:spf-50-rakytnikovy-olej-vitamin-e-d-panthenol",
    "ml:nubian-kids:0403190318a"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "fff0a57abba3b877"
+  "enriquecido": true,
+  "hashContenido": "83b3d600fc2640b2"
  },
  "slug": "protector-solar-para-bebes-nubian-kids-safety-gate-10000511"
 }

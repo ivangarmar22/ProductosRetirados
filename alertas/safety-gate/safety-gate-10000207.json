@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-12-10"
  },
  "categoria": {
   "literal": "Artículos de pirotecnia",
@@ -31,14 +31,21 @@
    ],
    "lotes": [
     {
-     "numero": "10 CT-19431/2717 CT-19411/279 CT-19365/27"
+     "numero": "10 CT-19431/27"
+    },
+    {
+     "numero": "17 CT-19411/27"
+    },
+    {
+     "numero": "9 CT-19365/27"
     }
    ],
    "ean": [
     "8034094610199"
    ],
    "descripcion": "Fuegos artificiales",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": "5 piezas en una bolsa de plástico con etiqueta de cartón."
   }
  ],
  "riesgo": {
@@ -71,7 +78,9 @@
   "ccaa": [],
   "paisNotificante": "Países Bajos",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "IT"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -92,15 +101,17 @@
    "ref:A12/00073/19",
    "ean:8034094610199",
    "mm:di-blasio-elio-fireworks:2106",
-   "ml:di-blasio-elio-fireworks:10-ct-19431-2717-ct-19411-279-ct-19365-27"
+   "ml:di-blasio-elio-fireworks:10-ct-19431-27",
+   "ml:di-blasio-elio-fireworks:17-ct-19411-27",
+   "ml:di-blasio-elio-fireworks:9-ct-19365-27"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "9dc44f5326e14e87"
+  "enriquecido": true,
+  "hashContenido": "9e0d5ae9dd4d09b0"
  },
  "slug": "fuegos-artificiales-di-blasio-elio-fireworks-safety-gate-10000207"
 }

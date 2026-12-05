@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-27"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -27,16 +27,21 @@
     "Seat"
    ],
    "modelos": [
-    "Model year: 2015 (710*)",
-    "2016 (711*)",
-    "e1*2007/46*0402*09",
-    "e1*2007/46*0402*11",
-    "e1*2007/46*0402*12"
+    "Model year: 2015 (710*), 2016 (711*)",
+    "e1*2007/46*0402*09, e1*2007/46*0402*11, e1*2007/46*0402*12"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured from 16/01/2015 to 10/12/2015."
+    },
+    {
+     "numero": "VIN's: - from VSSZZZ7NZFV515214 to 525502; - from VSSZZZ7NZGV500011 to 716689."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de retirada del asiento 69Z6.",
-   "fechasTexto": "The affected vehicles were manufactured from 16/01/2015 to 10/12/2015.VIN's: - from VSSZZZ7NZFV515214 to 525502; - from VSSZZZ7NZGV500011 to 716689."
+   "fechasTexto": "The affected vehicles were manufactured from 16/01/2015 to 10/12/2015.VIN's: - from VSSZZZ7NZFV515214 to 525502; - from VSSZZZ7NZGV500011 to 716689.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -66,7 +71,22 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Portugal",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "BG",
+   "HR",
+   "DK",
+   "EE",
+   "FI",
+   "FR",
+   "GR",
+   "HU",
+   "IE",
+   "LU",
+   "PL",
+   "SK",
+   "SI",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -76,19 +96,18 @@
  "dedup": {
   "claves": [
    "ref:A12/00148/20",
-   "mm:seat:model-year-2015-710",
-   "mm:seat:2016-711",
-   "mm:seat:e1-2007-46-0402-09",
-   "mm:seat:e1-2007-46-0402-11",
-   "mm:seat:e1-2007-46-0402-12"
+   "mm:seat:model-year-2015-710-2016-711",
+   "mm:seat:e1-2007-46-0402-09-e1-2007-46-0402-11-e1-2007-46-0402-12",
+   "ml:seat:the-affected-vehicles-were-manufactured-from-16-01-2015-to-10-12-2015",
+   "ml:seat:vin-s-from-vsszzz7nzfv515214-to-525502-from-vsszzz7nzgv500011-to-716689"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "3d341c71c64ade87"
+  "enriquecido": true,
+  "hashContenido": "9ada8319dabf422f"
  },
  "slug": "coche-de-pasajeros-seat-safety-gate-10000514"
 }

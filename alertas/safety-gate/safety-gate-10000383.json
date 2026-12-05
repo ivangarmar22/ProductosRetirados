@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-16",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-11-04"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "Ranger XP 1000"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 9 August and 4 December 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículo todo terreno bajo el código de recuperación Polaris: R-19-05.",
-   "fechasTexto": "The affected vehicles were manufactured between 9 August and 4 December 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 9 August and 4 December 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,10 @@
   "ccaa": [],
   "paisNotificante": "Reino Unido",
   "paisOrigen": "Estados Unidos",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "DK",
+   "SE"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +80,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00022/20",
-   "mm:polaris:ranger-xp-1000"
+   "mm:polaris:ranger-xp-1000",
+   "ml:polaris:the-affected-vehicles-were-manufactured-between-9-august-and-4-december-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "74acb8fb64d480f9"
+  "enriquecido": true,
+  "hashContenido": "6ea870c430281d40"
  },
  "slug": "vehiculo-todo-terreno-polaris-safety-gate-10000383"
 }

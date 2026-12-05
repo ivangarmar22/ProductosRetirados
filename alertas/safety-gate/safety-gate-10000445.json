@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-28",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2023-06-07"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -30,10 +30,15 @@
     "Type-approval number: e3*2007/46*0064*52",
     "Type: 312"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "The affected vehicles were manufactured between 16 January and 11 May 2019."
+    }
+   ],
    "ean": [],
    "descripcion": "Automóvil de pasajeros bajo el código de recuperación Fiat: 6266.",
-   "fechasTexto": "The affected vehicles were manufactured between 16 January and 11 May 2019."
+   "fechasTexto": "The affected vehicles were manufactured between 16 January and 11 May 2019.",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -63,7 +68,9 @@
   "ccaa": [],
   "paisNotificante": "Alemania",
   "paisOrigen": "Italia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "PL"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -74,15 +81,16 @@
   "claves": [
    "ref:A12/00152/20",
    "mm:fiat:type-approval-number-e3-2007-46-0064-52",
-   "mm:fiat:type-312"
+   "mm:fiat:type-312",
+   "ml:fiat:the-affected-vehicles-were-manufactured-between-16-january-and-11-may-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "4b05496eaf57c38f"
+  "enriquecido": true,
+  "hashContenido": "fd93737d1caf2216"
  },
  "slug": "coche-de-pasajeros-fiat-safety-gate-10000445"
 }

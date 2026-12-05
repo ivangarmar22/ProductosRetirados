@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-21",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-06-15"
  },
  "categoria": {
   "literal": "Juguetes",
@@ -27,15 +27,15 @@
     "Ty"
    ],
    "modelos": [
-    "0718/15626",
-    "Topaz"
+    "0718/15626; Topaz"
    ],
    "lotes": [],
    "ean": [
     "008421366668"
    ],
    "descripcion": "Juguete suave en forma de unicornio sin embalaje pero con una etiqueta adherida al juguete.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -69,7 +69,11 @@
   "ccaa": [],
   "paisNotificante": "Polonia",
   "paisOrigen": "República Popular China",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "HU",
+   "LT",
+   "SI"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -94,16 +98,15 @@
   "claves": [
    "ref:A12/00013/20",
    "ean:008421366668",
-   "mm:ty:0718-15626",
-   "mm:ty:topaz"
+   "mm:ty:0718-15626-topaz"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "a8cb3c5b3c633502"
+  "enriquecido": true,
+  "hashContenido": "54a10e718c538aff"
  },
  "slug": "juguete-suave-ty-safety-gate-10000394"
 }

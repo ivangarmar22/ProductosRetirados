@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2019-12-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2020-04-01"
  },
  "categoria": {
   "literal": "Equipos de ocio y deporte",
@@ -32,12 +32,16 @@
    ],
    "lotes": [
     {
-     "numero": "JLM20170220128MFG Year: 2017"
+     "numero": "JLM20170220128"
+    },
+    {
+     "numero": "MFG Year: 2017"
     }
    ],
    "ean": [],
    "descripcion": "Motocicleta de motocross pequeña (bicicleta sucia) destinada a niños o personas menores de 90 kg de peso.",
-   "fechasTexto": null
+   "fechasTexto": null,
+   "envase": null
   }
  ],
  "riesgo": {
@@ -91,15 +95,16 @@
    "ref:A11/00003/19",
    "mm:x-pro:firefly-49cc-orange",
    "mm:x-pro:kxd708a",
-   "ml:x-pro:jlm20170220128mfg-year-2017"
+   "ml:x-pro:jlm20170220128",
+   "ml:x-pro:mfg-year-2017"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "1d06a77ae532f220"
+  "enriquecido": true,
+  "hashContenido": "c253f019bde75402"
  },
  "slug": "motocross-de-motocross-x-pro-safety-gate-10000230"
 }

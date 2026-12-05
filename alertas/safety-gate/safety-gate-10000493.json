@@ -13,7 +13,7 @@
  "fechas": {
   "publicacion": "2020-01-23",
   "publicacionWeb": null,
-  "modificacion": null
+  "modificacion": "2021-05-28"
  },
  "categoria": {
   "literal": "Vehículos de motor",
@@ -29,10 +29,15 @@
    "modelos": [
     "e2*2007/46*0006"
    ],
-   "lotes": [],
+   "lotes": [
+    {
+     "numero": "04/09/2019 to 11/10/2019"
+    }
+   ],
    "ean": [],
    "descripcion": "Vehículos comerciales ligeros fabricados en Maubeuge bajo el código de retirada de Nissan PN0C0.",
-   "fechasTexto": "04/09/2019 to 11/10/2019"
+   "fechasTexto": "04/09/2019 to 11/10/2019",
+   "envase": null
   }
  ],
  "riesgo": {
@@ -62,7 +67,9 @@
   "ccaa": [],
   "paisNotificante": "Portugal",
   "paisOrigen": "Francia",
-  "paisesDetectado": [],
+  "paisesDetectado": [
+   "FR"
+  ],
   "autoridadNotificante": null,
   "literal": null
  },
@@ -72,15 +79,16 @@
  "dedup": {
   "claves": [
    "ref:A12/00130/20",
-   "mm:nissan:e2-2007-46-0006"
+   "mm:nissan:e2-2007-46-0006",
+   "ml:nissan:04-09-2019-to-11-10-2019"
   ]
  },
  "procedencia": {
-  "formato": "xml",
+  "formato": "json-api",
   "extraccion": "campo-estructurado",
   "consultadoEn": "2026-11-06",
-  "enriquecido": false,
-  "hashContenido": "11d11c9ee5d51165"
+  "enriquecido": true,
+  "hashContenido": "7b20b762b89ad902"
  },
  "slug": "vehiculo-comercial-ligero-nissan-safety-gate-10000493"
 }
