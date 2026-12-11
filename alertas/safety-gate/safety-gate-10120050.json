@@ -1,0 +1,106 @@
+{
+ "id": "safety-gate-10120050",
+ "fuente": "safety-gate",
+ "idFuente": "10120050",
+ "referenciaOficial": "SR/03588/26",
+ "urlOficial": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120050",
+ "tipoAviso": "alerta",
+ "alertaBase": null,
+ "titulo": "Cargador de batería · GEARLASSO · Vehicle Battery Charger",
+ "nombreVisible": "Cargador de batería GEARLASSO",
+ "motivo": "Incendio",
+ "resumen": null,
+ "fechas": {
+  "publicacion": "2026-12-03",
+  "publicacionWeb": null,
+  "modificacion": "2026-12-03"
+ },
+ "categoria": {
+  "literal": "Aparatos y equipos eléctricos",
+  "normalizada": "electricos"
+ },
+ "publico": "consumidores",
+ "productos": [
+  {
+   "nombre": "Vehicle Battery Charger",
+   "marcas": [
+    "GEARLASSO"
+   ],
+   "modelos": [
+    "10006902"
+   ],
+   "lotes": [
+    {
+     "numero": "10006902"
+    }
+   ],
+   "ean": [],
+   "descripcion": "Cargador de batería portátil, destinado a su uso con vehículos eléctricos.",
+   "fechasTexto": null,
+   "envase": null
+  }
+ ],
+ "riesgo": {
+  "tipos": [
+   "Incendio"
+  ],
+  "tipoNormalizado": [
+   "incendio"
+  ],
+  "descripcion": "El cable de alimentación del producto tiene una resistencia excesiva, lo que puede hacer que el cable se sobrecaliente. La clavija de alimentación tampoco cumple con los requisitos dimensionales y no se suministra con un enlace de fusible adecuado, lo que podría provocar que la clavija se sobrecaliente o explote. El producto no cumple los requisitos de la Directiva sobre baja tensión.",
+  "nivelLiteral": "Riesgo grave",
+  "alergenos": []
+ },
+ "medidas": [
+  {
+   "texto": "Importación rechazada en la frontera",
+   "fecha": null
+  }
+ ],
+ "recomendacion": null,
+ "hacer": [
+  "Comprueba si la marca, el modelo o el lote coinciden con tu producto.",
+  "Si coincide, deja de usarlo y contacta con la tienda o con el fabricante."
+ ],
+ "hacerOrigen": "general",
+ "distribucion": {
+  "ccaa": [],
+  "paisNotificante": "Reino Unido en lo que respecta a Irlanda del Norte",
+  "paisOrigen": "República Popular China",
+  "paisesDetectado": [],
+  "autoridadNotificante": null,
+  "literal": null
+ },
+ "empresas": [
+  {
+   "rol": "vendedor-online",
+   "nombre": "Amazon()"
+  }
+ ],
+ "imagenes": [
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247650",
+   "nombreFichero": null
+  },
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11247651",
+   "nombreFichero": null
+  }
+ ],
+ "documentos": [],
+ "dedup": {
+  "claves": [
+   "ref:SR/03588/26",
+   "mm:gearlasso:10006902",
+   "ml:gearlasso:10006902"
+  ]
+ },
+ "procedencia": {
+  "formato": "json-api",
+  "extraccion": "campo-estructurado",
+  "consultadoEn": "2026-12-11",
+  "enriquecido": true,
+  "hashContenido": "db73f90f2ddcc1c0"
+ },
+ "slug": "cargador-de-bateria-gearlasso-safety-gate-10120050"
+}
