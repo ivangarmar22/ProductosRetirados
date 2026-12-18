@@ -1,0 +1,120 @@
+{
+ "id": "safety-gate-10119995",
+ "fuente": "safety-gate",
+ "idFuente": "10119995",
+ "referenciaOficial": "SR/03653/26",
+ "urlOficial": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10119995",
+ "tipoAviso": "alerta",
+ "alertaBase": null,
+ "titulo": "Asistencia eléctrica para paddleboard de pie · Decathlon · Electric Assistance Kayak SUP and Electric assist battery",
+ "nombreVisible": "Asistencia eléctrica para paddleboard de pie Decathlon",
+ "motivo": "Incendio",
+ "resumen": null,
+ "fechas": {
+  "publicacion": "2026-12-09",
+  "publicacionWeb": null,
+  "modificacion": "2026-12-17"
+ },
+ "categoria": {
+  "literal": "Equipos de ocio y deporte",
+  "normalizada": "ocio"
+ },
+ "publico": "consumidores",
+ "productos": [
+  {
+   "nombre": "Electric Assistance Kayak SUP and Electric assist battery",
+   "marcas": [
+    "Decathlon"
+   ],
+   "modelos": [
+    "Battery model - 8853862",
+    "Electric Assistance SUP model - 8771733"
+   ],
+   "lotes": [
+    {
+     "numero": "Battery item code - 5094260"
+    },
+    {
+     "numero": "Electric Assistance SUP item code - 4682119"
+    }
+   ],
+   "ean": [
+    "3583784325974",
+    "3608390815586"
+   ],
+   "descripcion": "Un motor de asistencia eléctrica recargable y un sistema de batería de iones de litio diseñado para proporcionar propulsión accionada para kayaks Decathlon compatibles y tablas de remo de pie (SUP). Período de venta: 01/11/2022 a 12/10/2026.",
+   "fechasTexto": null,
+   "envase": null
+  }
+ ],
+ "riesgo": {
+  "tipos": [
+   "Incendio"
+  ],
+  "tipoNormalizado": [
+   "incendio"
+  ],
+  "descripcion": "El agua puede infiltrarse en la batería, causando sobrecalentamiento y fuga térmica. Esto podría conducir a incendios o posibles explosiones. El producto no cumple el Reglamento relativo a la seguridad general de los productos.",
+  "nivelLiteral": "Riesgo grave",
+  "alergenos": []
+ },
+ "medidas": [
+  {
+   "texto": "Retirada del producto de manos de los usuarios finales",
+   "fecha": null
+  }
+ ],
+ "recomendacion": null,
+ "hacer": [
+  "Comprueba si la marca, el modelo o el lote coinciden con tu producto.",
+  "Si coincide, deja de usarlo y contacta con la tienda o con el fabricante."
+ ],
+ "hacerOrigen": "general",
+ "distribucion": {
+  "ccaa": [],
+  "paisNotificante": "Reino Unido en lo que respecta a Irlanda del Norte",
+  "paisOrigen": "República Popular China",
+  "paisesDetectado": [
+   "BG",
+   "EE"
+  ],
+  "autoridadNotificante": null,
+  "literal": null
+ },
+ "empresas": [],
+ "imagenes": [
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249225",
+   "nombreFichero": null
+  },
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249226",
+   "nombreFichero": null
+  }
+ ],
+ "documentos": [
+  {
+   "url": "https://www.decathlon.co.uk/lp/c/product-recall",
+   "nombre": "Aviso de retirada"
+  }
+ ],
+ "dedup": {
+  "claves": [
+   "ref:SR/03653/26",
+   "ean:3583784325974",
+   "ean:3608390815586",
+   "mm:decathlon:battery-model-8853862",
+   "mm:decathlon:electric-assistance-sup-model-8771733",
+   "ml:decathlon:battery-item-code-5094260",
+   "ml:decathlon:electric-assistance-sup-item-code-4682119"
+  ]
+ },
+ "procedencia": {
+  "formato": "json-api",
+  "extraccion": "campo-estructurado",
+  "consultadoEn": "2026-12-18",
+  "enriquecido": true,
+  "hashContenido": "150b073ec1dc1299"
+ },
+ "slug": "asistencia-electrica-para-paddleboard-de-pie-decathlon-safety-gate-10119995"
+}

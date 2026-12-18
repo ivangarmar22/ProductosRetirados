@@ -1,0 +1,101 @@
+{
+ "id": "safety-gate-10120153",
+ "fuente": "safety-gate",
+ "idFuente": "10120153",
+ "referenciaOficial": "SR/03660/26",
+ "urlOficial": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120153",
+ "tipoAviso": "alerta",
+ "alertaBase": null,
+ "titulo": "Vehículo comercial ligero · Nissan · INTERSTAR",
+ "nombreVisible": "Vehículo comercial ligero Nissan",
+ "motivo": "Incendio, Lesiones",
+ "resumen": null,
+ "fechas": {
+  "publicacion": "2026-12-09",
+  "publicacionWeb": null,
+  "modificacion": "2026-12-14"
+ },
+ "categoria": {
+  "literal": "Vehículos de motor",
+  "normalizada": "vehiculos"
+ },
+ "publico": "consumidores",
+ "productos": [
+  {
+   "nombre": "INTERSTAR",
+   "marcas": [
+    "Nissan"
+   ],
+   "modelos": [
+    "e2*2018/858*00082",
+    "e2*2018/858*00083"
+   ],
+   "lotes": [
+    {
+     "numero": "03.09.2025 - 19.01.2026"
+    }
+   ],
+   "ean": [],
+   "descripcion": "Vehículo comercial ligero.",
+   "fechasTexto": "03.09.2025 - 19.01.2026",
+   "envase": null
+  }
+ ],
+ "riesgo": {
+  "tipos": [
+   "Incendio",
+   "Lesiones"
+  ],
+  "tipoNormalizado": [
+   "incendio",
+   "lesiones"
+  ],
+  "descripcion": "El tubo de aire de salida del turbocompresor puede romperse mientras el vehículo está en uso, causando una pérdida de potencia del motor y activando una advertencia en el panel de instrumentos. Esto podría aumentar el riesgo de un accidente. Además, si el vehículo continúa siendo conducido, los gases comprimidos calientes que escapan de la tubería dañada podrían causar un incidente térmico, aumentando el riesgo de incendio. El producto incumple el Reglamento sobre la homologación y la vigilancia del mercado de los vehículos de motor y sus remolques y de los sistemas, componentes y unidades técnicas independientes destinados a dichos vehículos.",
+  "nivelLiteral": "Riesgo grave",
+  "alergenos": []
+ },
+ "medidas": [
+  {
+   "texto": "Retirada del producto de manos de los usuarios finales",
+   "fecha": null
+  }
+ ],
+ "recomendacion": null,
+ "hacer": [
+  "Comprueba si la marca, el modelo o el lote coinciden con tu producto.",
+  "Si coincide, deja de usarlo y contacta con la tienda o con el fabricante."
+ ],
+ "hacerOrigen": "general",
+ "distribucion": {
+  "ccaa": [],
+  "paisNotificante": "Francia",
+  "paisOrigen": "Francia",
+  "paisesDetectado": [],
+  "autoridadNotificante": null,
+  "literal": null
+ },
+ "empresas": [],
+ "imagenes": [
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249426",
+   "nombreFichero": null
+  }
+ ],
+ "documentos": [],
+ "dedup": {
+  "claves": [
+   "ref:SR/03660/26",
+   "mm:nissan:e2-2018-858-00082",
+   "mm:nissan:e2-2018-858-00083",
+   "ml:nissan:03-09-2025-19-01-2026"
+  ]
+ },
+ "procedencia": {
+  "formato": "json-api",
+  "extraccion": "campo-estructurado",
+  "consultadoEn": "2026-12-18",
+  "enriquecido": true,
+  "hashContenido": "233c96f11a7c0029"
+ },
+ "slug": "vehiculo-comercial-ligero-nissan-safety-gate-10120153"
+}

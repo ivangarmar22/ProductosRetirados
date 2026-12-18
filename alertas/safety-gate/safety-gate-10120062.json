@@ -1,0 +1,100 @@
+{
+ "id": "safety-gate-10120062",
+ "fuente": "safety-gate",
+ "idFuente": "10120062",
+ "referenciaOficial": "SR/03702/26",
+ "urlOficial": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120062",
+ "tipoAviso": "alerta",
+ "alertaBase": null,
+ "titulo": "Cargador · vhbw · AC/DC ADAPTER",
+ "nombreVisible": "Cargador vhbw",
+ "motivo": "Choque eléctrico",
+ "resumen": null,
+ "fechas": {
+  "publicacion": "2026-12-11",
+  "publicacionWeb": null,
+  "modificacion": "2026-12-11"
+ },
+ "categoria": {
+  "literal": "Aparatos y equipos eléctricos",
+  "normalizada": "electricos"
+ },
+ "publico": "consumidores",
+ "productos": [
+  {
+   "nombre": "AC/DC ADAPTER",
+   "marcas": [
+    "vhbw"
+   ],
+   "modelos": [
+    "XTD-0501000"
+   ],
+   "lotes": [],
+   "ean": [
+    "4251605291331"
+   ],
+   "descripcion": "Cargador con entrada de tensión: Salida de CA de 100-240 V: 5 V DC Potencia o corriente de entrada: 0,8 A Resultado: 1000 mA. Protección contra descargas eléctricas. Equipos de clase II",
+   "fechasTexto": null,
+   "envase": null
+  }
+ ],
+ "riesgo": {
+  "tipos": [
+   "Choque eléctrico"
+  ],
+  "tipoNormalizado": [
+   "electrico"
+  ],
+  "descripcion": "El aislamiento eléctrico del producto y las distancias de separación son insuficientes. Además, los conductores internos no están correctamente fijados. El usuario podría tener acceso a partes activas y recibir una descarga eléctrica. El producto no cumple los requisitos de la Directiva sobre baja tensión.",
+  "nivelLiteral": "Riesgo grave",
+  "alergenos": []
+ },
+ "medidas": [
+  {
+   "texto": "Retirada del producto del mercado online",
+   "fecha": null
+  }
+ ],
+ "recomendacion": null,
+ "hacer": [
+  "Comprueba si la marca, el modelo o el lote coinciden con tu producto.",
+  "Si coincide, deja de usarlo y contacta con la tienda o con el fabricante."
+ ],
+ "hacerOrigen": "general",
+ "distribucion": {
+  "ccaa": [],
+  "paisNotificante": "Francia",
+  "paisOrigen": "República Popular China",
+  "paisesDetectado": [],
+  "autoridadNotificante": null,
+  "literal": null
+ },
+ "empresas": [
+  {
+   "rol": "vendedor-online",
+   "nombre": "Other(FNAC (46763666))"
+  }
+ ],
+ "imagenes": [
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249269",
+   "nombreFichero": null
+  }
+ ],
+ "documentos": [],
+ "dedup": {
+  "claves": [
+   "ref:SR/03702/26",
+   "ean:4251605291331",
+   "mm:vhbw:xtd-0501000"
+  ]
+ },
+ "procedencia": {
+  "formato": "json-api",
+  "extraccion": "campo-estructurado",
+  "consultadoEn": "2026-12-18",
+  "enriquecido": true,
+  "hashContenido": "815495e0d2e0360e"
+ },
+ "slug": "cargador-vhbw-safety-gate-10120062"
+}
