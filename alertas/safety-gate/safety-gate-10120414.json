@@ -1,0 +1,106 @@
+{
+ "id": "safety-gate-10120414",
+ "fuente": "safety-gate",
+ "idFuente": "10120414",
+ "referenciaOficial": "SR/03965/26",
+ "urlOficial": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120414",
+ "tipoAviso": "alerta",
+ "alertaBase": null,
+ "titulo": "Coche de pasajeros · Ford · EDGE",
+ "nombreVisible": "Coche de pasajeros Ford",
+ "motivo": "Lesiones",
+ "resumen": null,
+ "fechas": {
+  "publicacion": "2026-12-22",
+  "publicacionWeb": null,
+  "modificacion": "2026-12-22"
+ },
+ "categoria": {
+  "literal": "Vehículos de motor",
+  "normalizada": "vehiculos"
+ },
+ "publico": "consumidores",
+ "productos": [
+  {
+   "nombre": "EDGE",
+   "marcas": [
+    "Ford"
+   ],
+   "modelos": [
+    "e1*2007/46*1524*00",
+    "e1*2007/46*1524*01",
+    "e1*2007/46*1524*02"
+   ],
+   "lotes": [
+    {
+     "numero": "14.08.2015 - 14.12.2017"
+    }
+   ],
+   "ean": [],
+   "descripcion": "Coche de pasajeros, equipado con airbags Takata.",
+   "fechasTexto": "14.08.2015 - 14.12.2017",
+   "envase": null
+  }
+ ],
+ "riesgo": {
+  "tipos": [
+   "Lesiones"
+  ],
+  "tipoNormalizado": [
+   "cuerpo-extrano",
+   "lesiones"
+  ],
+  "descripcion": "El propulsor del airbag del conductor puede deteriorarse con el tiempo. Si los airbags se despliegan, podría resultar en fragmentos del inflador que lesionen a los ocupantes del vehículo. El producto no cumple los requisitos establecidos en el Reglamento sobre la homologación y la vigilancia del mercado de los vehículos de motor y sus remolques y de los sistemas, componentes y unidades técnicas independientes destinados a dichos vehículos.",
+  "nivelLiteral": "Riesgo grave",
+  "alergenos": []
+ },
+ "medidas": [
+  {
+   "texto": "Solicitud para dejar de conducir",
+   "fecha": null
+  },
+  {
+   "texto": "Retirada del producto de manos de los usuarios finales",
+   "fecha": null
+  }
+ ],
+ "recomendacion": null,
+ "hacer": [
+  "Comprueba si la marca, el modelo o el lote coinciden con tu producto.",
+  "Si coincide, deja de usarlo y contacta con la tienda o con el fabricante."
+ ],
+ "hacerOrigen": "general",
+ "distribucion": {
+  "ccaa": [],
+  "paisNotificante": "Francia",
+  "paisOrigen": "Alemania",
+  "paisesDetectado": [],
+  "autoridadNotificante": null,
+  "literal": null
+ },
+ "empresas": [],
+ "imagenes": [
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11249009",
+   "nombreFichero": null
+  }
+ ],
+ "documentos": [],
+ "dedup": {
+  "claves": [
+   "ref:SR/03965/26",
+   "mm:ford:e1-2007-46-1524-00",
+   "mm:ford:e1-2007-46-1524-01",
+   "mm:ford:e1-2007-46-1524-02",
+   "ml:ford:14-08-2015-14-12-2017"
+  ]
+ },
+ "procedencia": {
+  "formato": "json-api",
+  "extraccion": "campo-estructurado",
+  "consultadoEn": "2026-12-25",
+  "enriquecido": true,
+  "hashContenido": "2fff99b97094a87d"
+ },
+ "slug": "coche-de-pasajeros-ford-safety-gate-10120414"
+}

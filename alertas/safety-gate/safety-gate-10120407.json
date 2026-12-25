@@ -1,0 +1,104 @@
+{
+ "id": "safety-gate-10120407",
+ "fuente": "safety-gate",
+ "idFuente": "10120407",
+ "referenciaOficial": "SR/03968/26",
+ "urlOficial": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120407",
+ "tipoAviso": "alerta",
+ "alertaBase": null,
+ "titulo": "Coche de pasajeros · Fiat · GRANDE PANDA BEV/MHEV",
+ "nombreVisible": "Coche de pasajeros Fiat",
+ "motivo": "Lesiones",
+ "resumen": null,
+ "fechas": {
+  "publicacion": "2026-12-22",
+  "publicacionWeb": null,
+  "modificacion": "2026-12-22"
+ },
+ "categoria": {
+  "literal": "Vehículos de motor",
+  "normalizada": "vehiculos"
+ },
+ "publico": "consumidores",
+ "productos": [
+  {
+   "nombre": "GRANDE PANDA BEV/MHEV",
+   "marcas": [
+    "Fiat"
+   ],
+   "modelos": [
+    "BEV: e2*2018/858*00035*05*00",
+    "MHEV: e2*2018/858*00035*08*00"
+   ],
+   "lotes": [
+    {
+     "numero": "BEV: 23.09.2023 - 16.10.2024"
+    },
+    {
+     "numero": "MHEV: 19.03.2025 - 17.04.2025"
+    }
+   ],
+   "ean": [],
+   "descripcion": "Coche de pasajeros.",
+   "fechasTexto": "BEV: 23.09.2023 - 16.10.2024MHEV: 19.03.2025 - 17.04.2025",
+   "envase": null
+  }
+ ],
+ "riesgo": {
+  "tipos": [
+   "Lesiones"
+  ],
+  "tipoNormalizado": [
+   "microbiologico",
+   "lesiones"
+  ],
+  "descripcion": "Los vehículos podrán estar equipados con airbags o software de control de airbags que no cumplan las especificaciones del fabricante. Como resultado, los airbags no pueden desplegarse según lo previsto en caso de colisión, lo que aumenta el riesgo de lesiones a los ocupantes del vehículo. El producto incumple el Reglamento sobre la homologación y la vigilancia del mercado de los vehículos de motor y sus remolques y de los sistemas, componentes y unidades técnicas independientes destinados a dichos vehículos.",
+  "nivelLiteral": "Riesgo grave",
+  "alergenos": []
+ },
+ "medidas": [
+  {
+   "texto": "Retirada del producto de manos de los usuarios finales",
+   "fecha": null
+  }
+ ],
+ "recomendacion": null,
+ "hacer": [
+  "Comprueba si la marca, el modelo o el lote coinciden con tu producto.",
+  "Si coincide, deja de usarlo y contacta con la tienda o con el fabricante."
+ ],
+ "hacerOrigen": "general",
+ "distribucion": {
+  "ccaa": [],
+  "paisNotificante": "Francia",
+  "paisOrigen": "Francia",
+  "paisesDetectado": [],
+  "autoridadNotificante": null,
+  "literal": null
+ },
+ "empresas": [],
+ "imagenes": [
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11248889",
+   "nombreFichero": null
+  }
+ ],
+ "documentos": [],
+ "dedup": {
+  "claves": [
+   "ref:SR/03968/26",
+   "mm:fiat:bev-e2-2018-858-00035-05-00",
+   "mm:fiat:mhev-e2-2018-858-00035-08-00",
+   "ml:fiat:bev-23-09-2023-16-10-2024",
+   "ml:fiat:mhev-19-03-2025-17-04-2025"
+  ]
+ },
+ "procedencia": {
+  "formato": "json-api",
+  "extraccion": "campo-estructurado",
+  "consultadoEn": "2026-12-25",
+  "enriquecido": true,
+  "hashContenido": "c428d9da1c531d97"
+ },
+ "slug": "coche-de-pasajeros-fiat-safety-gate-10120407"
+}

@@ -1,0 +1,110 @@
+{
+ "id": "safety-gate-10120236",
+ "fuente": "safety-gate",
+ "idFuente": "10120236",
+ "referenciaOficial": "SR/03921/26",
+ "urlOficial": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120236",
+ "tipoAviso": "alerta",
+ "alertaBase": null,
+ "titulo": "Hervidor eléctrico · Woolworth · Kettle",
+ "nombreVisible": "Hervidor eléctrico Woolworth",
+ "motivo": "Quemaduras, Incendio",
+ "resumen": null,
+ "fechas": {
+  "publicacion": "2026-12-21",
+  "publicacionWeb": null,
+  "modificacion": "2026-12-21"
+ },
+ "categoria": {
+  "literal": "Aparatos y equipos eléctricos",
+  "normalizada": "electricos"
+ },
+ "publico": "consumidores",
+ "productos": [
+  {
+   "nombre": "Kettle",
+   "marcas": [
+    "Woolworth"
+   ],
+   "modelos": [
+    "PK-1001"
+   ],
+   "lotes": [
+    {
+     "numero": "411390/00 – 11"
+    }
+   ],
+   "ean": [
+    "2000013806352"
+   ],
+   "descripcion": "Hervidor en color negro con unas dimensiones aproximadas de 25 cm × 20 cm × 13 cm.",
+   "fechasTexto": null,
+   "envase": null
+  }
+ ],
+ "riesgo": {
+  "tipos": [
+   "Quemaduras",
+   "Incendio"
+  ],
+  "tipoNormalizado": [
+   "incendio"
+  ],
+  "descripcion": "El corte de seguridad del producto es insuficiente cuando el hervidor hierve seco. Como consecuencia, puede sobrecalentarse y prenderse fuego causando quemaduras al usuario. El producto no cumple con los requisitos de la Directiva de Baja Tensión ni con la norma europea 60335-2.",
+  "nivelLiteral": "Riesgo grave",
+  "alergenos": []
+ },
+ "medidas": [
+  {
+   "texto": "Retirada del producto de manos de los usuarios finales",
+   "fecha": null
+  },
+  {
+   "texto": "Suspensión de la venta del producto",
+   "fecha": null
+  }
+ ],
+ "recomendacion": null,
+ "hacer": [
+  "Comprueba si la marca, el modelo o el lote coinciden con tu producto.",
+  "Si coincide, deja de usarlo y contacta con la tienda o con el fabricante."
+ ],
+ "hacerOrigen": "general",
+ "distribucion": {
+  "ccaa": [],
+  "paisNotificante": "Alemania",
+  "paisOrigen": "República Popular China",
+  "paisesDetectado": [],
+  "autoridadNotificante": null,
+  "literal": null
+ },
+ "empresas": [],
+ "imagenes": [
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250224",
+   "nombreFichero": null
+  }
+ ],
+ "documentos": [
+  {
+   "url": "https://woolworth.de/fileadmin/media/downloads/Rueckrufe/DE_Wasserkocher_A4.pdf",
+   "nombre": "Aviso de retirada"
+  }
+ ],
+ "dedup": {
+  "claves": [
+   "ref:SR/03921/26",
+   "ean:2000013806352",
+   "mm:woolworth:pk-1001",
+   "ml:woolworth:411390-00-11"
+  ]
+ },
+ "procedencia": {
+  "formato": "json-api",
+  "extraccion": "campo-estructurado",
+  "consultadoEn": "2026-12-25",
+  "enriquecido": true,
+  "hashContenido": "aae67c398eb6eb49"
+ },
+ "slug": "hervidor-electrico-woolworth-safety-gate-10120236"
+}

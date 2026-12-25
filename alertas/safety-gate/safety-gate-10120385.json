@@ -1,0 +1,101 @@
+{
+ "id": "safety-gate-10120385",
+ "fuente": "safety-gate",
+ "idFuente": "10120385",
+ "referenciaOficial": "SR/03969/26",
+ "urlOficial": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120385",
+ "tipoAviso": "alerta",
+ "alertaBase": null,
+ "titulo": "Coche de pasajeros · Alfa Romeo · Tonale MHEV",
+ "nombreVisible": "Coche de pasajeros Alfa Romeo",
+ "motivo": "Incendio",
+ "resumen": null,
+ "fechas": {
+  "publicacion": "2026-12-22",
+  "publicacionWeb": null,
+  "modificacion": "2026-12-22"
+ },
+ "categoria": {
+  "literal": "Vehículos de motor",
+  "normalizada": "vehiculos"
+ },
+ "publico": "consumidores",
+ "productos": [
+  {
+   "nombre": "Tonale MHEV",
+   "marcas": [
+    "Alfa Romeo"
+   ],
+   "modelos": [
+    "e3*2018/858*00061*11*00",
+    "e3*2018/858*00061*12*00",
+    "e3*2018/858*00061*13*00"
+   ],
+   "lotes": [
+    {
+     "numero": "02.12.2025 - 29.04.2026"
+    }
+   ],
+   "ean": [],
+   "descripcion": "Coche de pasajeros.",
+   "fechasTexto": "02.12.2025 - 29.04.2026",
+   "envase": null
+  }
+ ],
+ "riesgo": {
+  "tipos": [
+   "Incendio"
+  ],
+  "tipoNormalizado": [
+   "incendio"
+  ],
+  "descripcion": "Una rama del arnés de cableado delantero excesivamente larga puede hacer que el cableado del módulo de actuador de frenado electrónico (EBAM) se frote contra los cables de la batería adyacentes, lo que podría dañar el aislamiento del cable. Esto puede provocar el contacto entre el cable de batería positivo de 12 V y el cable de tierra EBAM, causando un cortocircuito y sobrecalentamiento, lo que podría provocar un incendio en el compartimiento del motor. El producto incumple el Reglamento sobre la homologación y la vigilancia del mercado de los vehículos de motor y sus remolques y de los sistemas, componentes y unidades técnicas independientes destinados a dichos vehículos.",
+  "nivelLiteral": "Riesgo grave",
+  "alergenos": []
+ },
+ "medidas": [
+  {
+   "texto": "Retirada del producto de manos de los usuarios finales",
+   "fecha": null
+  }
+ ],
+ "recomendacion": null,
+ "hacer": [
+  "Comprueba si la marca, el modelo o el lote coinciden con tu producto.",
+  "Si coincide, deja de usarlo y contacta con la tienda o con el fabricante."
+ ],
+ "hacerOrigen": "general",
+ "distribucion": {
+  "ccaa": [],
+  "paisNotificante": "Italia",
+  "paisOrigen": "Italia",
+  "paisesDetectado": [],
+  "autoridadNotificante": null,
+  "literal": null
+ },
+ "empresas": [],
+ "imagenes": [
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11248766",
+   "nombreFichero": null
+  }
+ ],
+ "documentos": [],
+ "dedup": {
+  "claves": [
+   "ref:SR/03969/26",
+   "mm:alfa-romeo:e3-2018-858-00061-11-00",
+   "mm:alfa-romeo:e3-2018-858-00061-12-00",
+   "mm:alfa-romeo:e3-2018-858-00061-13-00",
+   "ml:alfa-romeo:02-12-2025-29-04-2026"
+  ]
+ },
+ "procedencia": {
+  "formato": "json-api",
+  "extraccion": "campo-estructurado",
+  "consultadoEn": "2026-12-25",
+  "enriquecido": true,
+  "hashContenido": "76ff2e17f52c0a3a"
+ },
+ "slug": "coche-de-pasajeros-alfa-romeo-safety-gate-10120385"
+}

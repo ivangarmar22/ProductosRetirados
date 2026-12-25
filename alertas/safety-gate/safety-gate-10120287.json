@@ -1,0 +1,135 @@
+{
+ "id": "safety-gate-10120287",
+ "fuente": "safety-gate",
+ "idFuente": "10120287",
+ "referenciaOficial": "SR/03867/26",
+ "urlOficial": "https://ec.europa.eu/safety-gate-alerts/screen/webReport/alertDetail/10120287",
+ "tipoAviso": "alerta",
+ "alertaBase": null,
+ "titulo": "Coche de pasajeros · Bmw · 1, 2, 3, 4, 5, X1, X3, X4, X5, X6, Z4",
+ "nombreVisible": "Coche de pasajeros Bmw",
+ "motivo": "Incendio",
+ "resumen": null,
+ "fechas": {
+  "publicacion": "2026-12-22",
+  "publicacionWeb": null,
+  "modificacion": "2026-12-23"
+ },
+ "categoria": {
+  "literal": "Vehículos de motor",
+  "normalizada": "vehiculos"
+ },
+ "publico": "consumidores",
+ "productos": [
+  {
+   "nombre": "1, 2, 3, 4, 5, X1, X3, X4, X5, X6, Z4",
+   "marcas": [
+    "Bmw"
+   ],
+   "modelos": [
+    "e1*2007/46*0215*, e1*2007/46*0508*, e1*2007/46*0363*, e1*2007/46*0455*, e1*2007/46*0421*, e1*2007/46*0412*, e1*2007/46*0454*",
+    "e1*2007/46*0283*, e1*2007/46*0273*, e1*2007/46*0277*, e1*2007/46*0512*, e1*2007/46*0314*, e1*2007/46*0315*, e24*2007/46*0022*, e1*2007/46*0316*, e1*2007/46*0559*, e1*2007/46*0275*, e1*2007/46*0373*"
+   ],
+   "lotes": [
+    {
+     "numero": "01.12.2009 - 16.05.2019"
+    }
+   ],
+   "ean": [],
+   "descripcion": "Coche de pasajeros.",
+   "fechasTexto": "01.12.2009 - 16.05.2019",
+   "envase": null
+  }
+ ],
+ "riesgo": {
+  "tipos": [
+   "Incendio"
+  ],
+  "tipoNormalizado": [
+   "incendio"
+  ],
+  "descripcion": "El material del conector eléctrico de la bomba de agua podría degradarse, con el resultado de que el conector está sellado incorrectamente. Esto puede permitir que la humedad penetre en el conector y cause un cortocircuito, lo que puede provocar un sobrecalentamiento local y un incendio del vehículo. Incluso cuando un vehículo está estacionado y apagado, no se puede descartar un incendio de vehículo. El producto incumple el Reglamento sobre la homologación y la vigilancia del mercado de los vehículos de motor y sus remolques y de los sistemas, componentes y unidades técnicas independientes destinados a dichos vehículos.",
+  "nivelLiteral": "Riesgo grave",
+  "alergenos": []
+ },
+ "medidas": [
+  {
+   "texto": "Retirada del producto de manos de los usuarios finales",
+   "fecha": null
+  }
+ ],
+ "recomendacion": null,
+ "hacer": [
+  "Comprueba si la marca, el modelo o el lote coinciden con tu producto.",
+  "Si coincide, deja de usarlo y contacta con la tienda o con el fabricante."
+ ],
+ "hacerOrigen": "general",
+ "distribucion": {
+  "ccaa": [],
+  "paisNotificante": "Alemania",
+  "paisOrigen": "Alemania",
+  "paisesDetectado": [
+   "FR",
+   "PT"
+  ],
+  "autoridadNotificante": null,
+  "literal": null
+ },
+ "empresas": [],
+ "imagenes": [
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250306",
+   "nombreFichero": null
+  },
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250307",
+   "nombreFichero": null
+  },
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250308",
+   "nombreFichero": null
+  },
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250309",
+   "nombreFichero": null
+  },
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250310",
+   "nombreFichero": null
+  },
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250311",
+   "nombreFichero": null
+  },
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250312",
+   "nombreFichero": null
+  },
+  {
+   "urlOrigen": "https://ec.europa.eu/safety-gate-alerts/public/api/notification/image/11250313",
+   "nombreFichero": null
+  }
+ ],
+ "documentos": [
+  {
+   "url": "https://www.bmw.de/rueckrufe",
+   "nombre": "Aviso de retirada"
+  }
+ ],
+ "dedup": {
+  "claves": [
+   "ref:SR/03867/26",
+   "mm:bmw:e1-2007-46-0215-e1-2007-46-0508-e1-2007-46-0363-e1-2007-46-0455-e1-2007-46-0421-e1-2007-46-0412-e1-2007-46-0454",
+   "mm:bmw:e1-2007-46-0283-e1-2007-46-0273-e1-2007-46-0277-e1-2007-46-0512-e1-2007-46-0314-e1-2007-46-0315-e24-2007-46-0022-e1-2007-46-0316-e1-2007-46-0559-e1-2007-46-0275-e1-2007-46-0373",
+   "ml:bmw:01-12-2009-16-05-2019"
+  ]
+ },
+ "procedencia": {
+  "formato": "json-api",
+  "extraccion": "campo-estructurado",
+  "consultadoEn": "2026-12-25",
+  "enriquecido": true,
+  "hashContenido": "8d3f2b717f0af2d9"
+ },
+ "slug": "coche-de-pasajeros-bmw-safety-gate-10120287"
+}
